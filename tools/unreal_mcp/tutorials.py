@@ -5,7 +5,8 @@ has come, at most one every 7 s, each once per play session (seen ids live in BP
   move, look, run, flashlight (start) - interact (near a door / breaker / counter / choice) - throw (has a bottle)
   - aim, fire, reload, swap shoulder (has the pistol) - punch (a Hollow within 18 m) - backpack, workbench (items)
   - map (found a floor plan) - journal (first journal entry).
-iOS (touch-first): no prompts at all; the touch HUD is added instead (AddTouchHUD is owned by this script).
+iOS (touch-first): no prompts at all; the touch HUD is added instead (AddTouchHUD is owned by this script), plus
+MobileLightFix (exposure + camera fill light, because the iOS profile has no global illumination).
 BP_Max.Notify also turns 'E / (Y)' hints into 'USE' on iOS. Refuses to run during PIE."""
 from menu_common import *
 BT = 'editor_toolset.toolsets.blueprint.BlueprintTools'; A = 'editor_toolset.toolsets.asset.AssetTools'
@@ -122,11 +123,24 @@ fn(MAX, 'TutorialTick', '''(fn TutorialTick ()
     (for e (Actor|GetAllActorsOfClass "/Game/HollowKin/Blueprints/AI/BP_HollowDrone.BP_HollowDrone_C")
       (if (< (Transformation|GetDistanceTo self e) 1800.0) (Variables|Default|SetTutEnemy true)))
     %s))''' % (NEAR('BP_Door', 'Floors'), NEAR('BP_Breaker', 'Floors'), NEAR('BP_Dial', 'Floors'), NEAR('BP_Choice', 'Interactables'), chain))
+# iPad: the iOS device profile has no global illumination (r.DynamicGlobalIlluminationMethod=0), so anything not hit
+# directly by a lamp is black. Compensate: exposure offset + a soft shadowless fill light riding on the camera.
+EXPO, FILL_I, FILL_R = 1.6, 900.0, 1400.0
+fn(MAX, 'MobileLightFix', '''(fn MobileLightFix ()
+  (Development|ExecuteConsoleCommand :Command "r.ExposureOffset %s")
+  (bind cam (Utilities|Casting|CastToSceneComponent (Actor|GetComponentByClass :ComponentClass "/Script/Engine.CameraComponent")))
+  (bind fill (Utilities|Casting|CastToPointLightComponent (Game|AddComponentbyClass self "/Script/Engine.PointLightComponent")))
+  (Transformation|AttachComponentToComponent fill cam "None" "SnapToTarget" "SnapToTarget" "SnapToTarget")
+  (Rendering|Components|Light|SetIntensity :self fill :NewIntensity %s)
+  (Rendering|Lighting|SetAttenuationRadius :self fill :NewRadius %s)
+  (Rendering|Components|Light|SetCastShadows :self fill :bNewValue false)
+  (Rendering|Components|Light|SetLightColor :self fill :NewLightColor (Math|Color|MakeColor 0.75 0.85 0.95 1.0)))''' % (EXPO, FILL_I, FILL_R))
 # level start: iOS gets the touch HUD, everything else the tutorial prompts (first one after 4 s)
 fn(MAX, 'AddTouchHUD', '''(fn AddTouchHUD ()
   (if (Utilities|String|EqualExactly(String) (Game|GetPlatformName) "IOS")
     (UserInterface|Viewport|AddToViewport (UserInterface|CreateWidget "/Game/HollowKin/UI/HUD/WBP_TouchHUD.WBP_TouchHUD_C" (Game|GetPlayerController 0)) 5)
     (Game|Player|ActivateTouchInterface :self (Game|GetPlayerController 0) :NewTouchInterface "/Game/HollowKin/UI/Touch/TI_HollowKin.TI_HollowKin")
+    (CallFunction|MobileLightFix)
     (else
       (Variables|Default|SetNextTutT (+ (Utilities|Time|GetGameTimeinSeconds) 4.0))
       (Utilities|Time|SetTimerbyFunctionName :Object self :FunctionName "TutorialTick" :Time 1.0 :bLooping true))))''')

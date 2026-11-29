@@ -261,7 +261,7 @@ def clinic_stairs(label, k, z, rooms):
     else:
         top = sy1 - 35 - n * run
         out.append(dict(name='%s_Walkway' % label, mat='concrete_floor', x=fx1, y=top, z=z - 20, sx=sx1 - fx1, sy=sy1 - top, sz=20))
-        out.append(dict(name='%s_Rail' % label, mat='clean_rail', x=fx1 - 5, y=top + 60, z=z, sx=5, sy=sy1 - top - 60, sz=100))
+        out.append(dict(name='%s_Rail' % label, mat='clean_rail', x=fx1 - 5, y=top + 110, z=z, sx=5, sy=sy1 - top - 110, sz=100))   # 1.1 m gap at the top of the flight (60 cm was too tight)
         out.append(dict(name='%s_RailDoor' % label, mat='clean_rail', x=sx0, y=sy1 - 40, z=z, sx=fx1 - sx0, sy=5, sz=100))
     return out
 
@@ -361,8 +361,14 @@ def wc_boxes(label, z, r, side):
     stall_d = 150
     ys = back + inward * stall_d
     lo, hi = min(back, ys), max(back, ys)
-    for px in (x0 + 105, x0 + 210):       # stall partitions
-        b.append(dict(name='%s_WCPart' % label, mat='metal', x=px, y=lo, z=z, sx=4, sy=hi - lo, sz=190))
+    for px in (x0 + 105, x0 + 210):       # stall partitions (raised 15 cm like real cubicles)
+        b.append(dict(name='%s_WCPart' % label, mat='metal', x=px - 4, y=lo, z=z + 15, sx=8, sy=hi - lo, sz=185))
+    front = ys if side > 0 else ys - 8      # stall fronts: a panel each side of a 60 cm door opening, plus a top rail
+    for sx0 in (x0, x0 + 105, x0 + 210):
+        sx1 = min(sx0 + 105, x1)
+        b.append(dict(name='%s_WCFrontL' % label, mat='metal', x=sx0, y=front, z=z + 15, sx=22, sy=8, sz=185))
+        b.append(dict(name='%s_WCFrontR' % label, mat='metal', x=sx0 + 82, y=front, z=z + 15, sx=max(4, sx1 - sx0 - 82), sy=8, sz=185))
+    b.append(dict(name='%s_WCRail' % label, mat='metal', x=x0, y=front, z=z + 200, sx=min(315, x1 - x0), sy=8, sz=6))
     sy0 = y0 + 230 if side > 0 else y1 - 230 - 120          # shower cabin by the side wall, mid-room
     b.append(dict(name='%s_ShowerA' % label, mat='glass', x=x1 - 115, y=sy0, z=z, sx=4, sy=120, sz=200))
     b.append(dict(name='%s_ShowerB' % label, mat='glass', x=x1 - 115, y=sy0, z=z, sx=115, sy=4, sz=200))
@@ -373,7 +379,9 @@ def wc_furnish(x0, y0, x1, y1, side):
     back = y1 - 45 if side > 0 else y0 + 45; face = 180 if side > 0 else 0
     f = [('toilet', x0 + 55, back, face), ('toilet', x0 + 160, back, face), ('toilet', x0 + 265, back, face)]
     sinky = (y0 + y1) / 2 + side * 120
-    f += [('sink', x0 + 30, sinky, 90), ('sink', x0 + 30, sinky + 90, 90), ('mirror', x0 + 2, sinky + 45, 90), ('wastebin', x1 - 40, (y0 + y1) / 2 - side * 200, 0)]
+    # meshes face local +Y from a back edge at y=0 (washstand 86 deep, mirror 74 wide): yaw 270 puts the back on the west
+    # wall and the front into the room (yaw 90 pushed the sinks 56 cm through the wall; fixed 2026-11-29)
+    f += [('sink', x0 + 3, sinky, 270), ('sink', x0 + 3, sinky + 95, 270), ('mirror', x0 + 2, sinky + 47 + 37, 270), ('wastebin', x1 - 40, (y0 + y1) / 2 - side * 200, 0)]
     return f
 
 def stair_down(label, z, r, open_):
@@ -509,7 +517,7 @@ def build(mapname):
         elif label != 'B15': skip = {label + '_StairE_Floor'}
         for b in S.build():
             b = dict(b); b['z'] += z; b['name'] = label + '_' + b['name']
-            if b['name'] in skip: continue
+            if b['name'] in skip or b['name'].replace(label + '_' + label + '_', label + '_', 1) in skip: continue   # names carry the label twice (G_G_StairW_Ceiling); the skip list never matched before 2026-11-29
             if clean:
                 b['mat'] = {'wall': 'clean_wall', 'ceiling': 'clean_ceiling'}.get(b['mat'], 'clean_floor' if b['mat'].endswith('_floor') else b['mat'])
             out['boxes'].append(b)

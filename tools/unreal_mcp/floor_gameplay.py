@@ -150,7 +150,7 @@ ev(SW, '''(event EventBeginPlay
   (Rendering|Components|TextRender|SetText :self t :Value (select (== (Variables|Default|GetIdx) 0) "I" (select (== (Variables|Default|GetIdx) 1) "II" "III")))
   (Rendering|Components|TextRender|SetWorldSize :self t :Value 40.0)
   (Transformation|SetRelativeLocation :self t :NewLocation (Math|Vector|MakeVector 0.0 0.0 6.0))
-  (Transformation|SetRelativeRotation :self t :NewRotation (Math|Rotator|MakeRotator 90.0 0.0 0.0))
+  (Transformation|SetRelativeRotation :self t :NewRotation (Math|Rotator|MakeRotator :Roll 0.0 :Pitch 90.0 :Yaw 0.0))
   (bind l (Utilities|Casting|CastToPointLightComponent (Game|AddComponentbyClass self "/Script/Engine.PointLightComponent")))
   (Transformation|SetRelativeLocation :self l :NewLocation (Math|Vector|MakeVector 0.0 0.0 40.0))
   (Rendering|Components|Light|SetIntensity :self l :NewIntensity 80.0)

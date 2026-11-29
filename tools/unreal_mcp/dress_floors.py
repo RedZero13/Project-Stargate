@@ -40,7 +40,26 @@ def tag(a, L, lbl, folder):
     call(AT, 'add_tag', {'actor': a, 'tag': 'Dress_' + L}); call(AT, 'add_tag', {'actor': a, 'tag': 'Dress'})
     call(AT, 'set_label', {'actor': a, 'label': lbl}); call(S, 'set_actor_folder', {'actor': a, 'folder_path': 'Floors/%s/Lived' % L + folder})
 n = [0]
+# Wall art (tools/make_wallart.py -> import_wallart.py): a thin canvas (engine cube) with MI_Art_<name>. The old
+# 'poster' / 'board' kinds (the same few boards everywhere) now pick art in rotation (2026-11-29).
+ART = {'art_paint': ['paint_hills_dawn', 'paint_hills_dusk', 'paint_hills_green', 'paint_sea', 'paint_forest', 'paint_night', 'paint_flowers'],
+       'art_notice': ['notice_hands', 'notice_quiet', 'notice_firstaid', 'notice_heart', 'notice_evac'],
+       'art_lantern': ['lantern_wellness', 'lantern_calm', 'lantern_staff'],
+       'art_kid': ['kid_house', 'kid_lantern', 'kid_window', 'kid_dog']}
+ART_REMAP = {'poster': 'art_notice', 'poster2': 'art_paint', 'board': 'art_notice', 'board2': 'art_paint'}
+art_i = {}
+def art_pick(group):
+    if group == 'art_notice' and m != 'clinic' and art_i.get('mix', 0) % 2: group = 'art_lantern'
+    art_i['mix'] = art_i.get('mix', 0) + 1
+    lst = ART[group]; i = art_i.get(group, 0); art_i[group] = i + 1
+    name = lst[i % len(lst)]
+    w, h = (61, 82) if name == 'paint_flowers' else (110, 83) if group == 'art_paint' else (64, 48) if group == 'art_kid' else (60, 80)
+    return name, w, h
 def prop(L, kind, x, y, z, wall=None, yaw=0.0):
+    kind = ART_REMAP.get(kind, kind)
+    if kind.startswith('art_'):
+        name, aw, ah = art_pick(kind)
+        PROPS[kind] = ('/Engine/BasicShapes/Cube.Cube', 165 - ah / 2, 0)      # canvas centre about 1.65 m up
     """wall: (axis 'y', plane value, normal sign) -> back of the prop touches the wall plane, front faces the normal."""
     mesh, wh, yo = PROPS[kind]
     if wall:
@@ -48,6 +67,12 @@ def prop(L, kind, x, y, z, wall=None, yaw=0.0):
     a = call(S, 'add_to_scene_from_asset', {'asset_path': mesh, 'name': '%s_L%d' % (L, n[0]), 'xform': {'location': {'x': x, 'y': y, 'z': z + 400}, 'rotation': {'pitch': 0, 'yaw': yaw, 'roll': 0}}})
     a = a.get('returnValue') if isinstance(a, dict) else None
     if not a: return
+    if kind.startswith('art_'):
+        call(AT, 'set_actor_transform', {'actor': a, 'xform': {'location': {'x': x, 'y': y, 'z': z + 400}, 'rotation': {'pitch': 0, 'yaw': yaw, 'roll': 0},
+             'scale': {'x': aw / 100.0, 'y': 0.025, 'z': ah / 100.0}}, 'worldspace': True})
+        smc = [c for c in call(AT, 'get_components', {'actor': a})['returnValue'] if 'StaticMeshComponent' in c['refPath']][0]
+        call(O, 'set_properties', {'instance': smc, 'values': json.dumps({'OverrideMaterials': [{'refPath': '/Game/HollowKin/Materials/Art/MI_Art_%s.MI_Art_%s' % (name, name)}],
+                                                                           'CastShadow': False})})
     bb = call(AT, 'get_actor_bounds', {'actor': a})['returnValue']
     nz = z + 400 + ((z + wh) - bb['min']['z'] if wh is not None else z - bb['min']['z'] + 0.5 - 0) - 0 if False else None
     nz = (z + 400) + ((z + (wh if wh is not None else 0)) - bb['min']['z'])
@@ -55,8 +80,10 @@ def prop(L, kind, x, y, z, wall=None, yaw=0.0):
     if wall:
         plane, sgn = wall[1], wall[2]
         ny = y + ((plane + 1 - bb['min']['y']) if sgn > 0 else (plane - 1 - bb['max']['y']))
-    call(AT, 'set_actor_transform', {'actor': a, 'xform': {'location': {'x': x, 'y': ny, 'z': nz}, 'rotation': {'pitch': 0, 'yaw': yaw, 'roll': 0}}, 'worldspace': True})
-    tag(a, L, '%s_%s_%d' % (L, kind, n[0]), ''); n[0] += 1
+    xf = {'location': {'x': x, 'y': ny, 'z': nz}, 'rotation': {'pitch': 0, 'yaw': yaw, 'roll': 0}}
+    if kind.startswith('art_'): xf['scale'] = {'x': aw / 100.0, 'y': 0.025, 'z': ah / 100.0}
+    call(AT, 'set_actor_transform', {'actor': a, 'xform': xf, 'worldspace': True})
+    tag(a, L, '%s_%s_%d' % (L, (name if kind.startswith('art_') else kind), n[0]), ''); n[0] += 1
 def decal(L, cat, x, y, z, size, pitch=-90, yaw=0, depth=30):
     a = call(S, 'add_to_scene_from_class', {'actor_type': {'refPath': '/Script/Engine.DecalActor'}, 'name': '%s_D%d' % (L, n[0]),
         'xform': {'location': {'x': x, 'y': y, 'z': z}, 'rotation': {'pitch': pitch, 'yaw': yaw, 'roll': 0}}})['returnValue']
@@ -85,7 +112,7 @@ for fl in floors:
                   if solid(x, wy - nrm * 13) and solid(x - 60, wy - nrm * 13) and solid(x + 60, wy - nrm * 13)]
             for i, x in enumerate(xs):
                 if i % 9 == 2: prop(L, 'bench', x, wy, z, wall=('y', wy, nrm))
-                elif i % 9 == 5: prop(L, rnd.choice(['poster', 'poster2', 'board']), x, wy, z, wall=('y', wy, nrm))
+                elif i % 9 == 5: prop(L, rnd.choice(['art_notice', 'art_paint', 'art_paint']), x, wy, z, wall=('y', wy, nrm))
                 elif i % 9 == 7: prop(L, 'extbox' if nrm > 0 else 'firept', x, wy, z, wall=('y', wy, nrm))
                 elif i % 9 == 0 and i: prop(L, 'ac', x, wy, z, wall=('y', wy, nrm))
             if xs and nrm > 0 and ci == 0: prop(L, 'exit', xs[-1], wy, z, wall=('y', wy, nrm))
@@ -105,12 +132,12 @@ for fl in floors:
     WALL = {
         'reception': ['board', 'clock', 'poster'], 'waiting': ['poster', 'clock', 'poster2', 'ac'], 'opd': ['calendar', 'clock'],
         'emergency': ['board2', 'clock', 'ac', 'speaker'], 'pharmacy': ['board', 'clock'], 'break': ['calendar', 'clock', 'board2'],
-        'maternity': ['poster2', 'clock', 'poster', 'ac'], 'nicu': ['board', 'clock', 'ac'], 'suite': ['poster', 'ac'], 'lounge': ['poster2', 'clock', 'poster'],
-        'recreation': ['poster', 'board', 'clock', 'poster2'], 'commonward': ['board2', 'clock', 'ac', 'poster'], 'isoward': ['board', 'clock', 'speaker'],
+        'maternity': ['poster2', 'clock', 'poster', 'ac'], 'nicu': ['art_kid', 'clock', 'ac'], 'suite': ['poster', 'ac'], 'lounge': ['poster2', 'clock', 'poster'],
+        'recreation': ['art_kid', 'art_kid', 'clock', 'art_kid'], 'commonward': ['board2', 'clock', 'ac', 'poster'], 'isoward': ['art_kid', 'clock', 'speaker'],
         'ward': ['poster', 'clock', 'ac'], 'private': ['poster2', 'clock'], 'icu': ['board', 'clock', 'ac'], 'recovery': ['clock', 'ac'],
         'ot': ['clock', 'speaker'], 'scrub': [], 'xray': ['board2', 'clock'], 'mri': ['clock', 'board'], 'control': ['calendar', 'clock'],
         'lab': ['board2', 'clock'], 'blood': ['board', 'clock'], 'cold': ['clock'], 'morgue': ['clock', 'board2'], 'autopsy': ['clock'],
-        'viewing': ['poster', 'clock'], 'testing': ['board', 'clock', 'speaker'], 'observe': ['calendar', 'clock'], 'iso': ['speaker'],
+        'viewing': ['poster', 'clock'], 'testing': ['board', 'clock', 'speaker'], 'observe': ['calendar', 'clock'], 'iso': ['art_kid', 'speaker'],
         'nurse': ['board', 'clock', 'calendar'], 'doctor': ['calendar', 'clock', 'board2'], 'office': ['calendar', 'clock', 'board2'],
         'records': ['clock'], 'security': ['board', 'clock'], 'store': [], 'storage': [], 'plant': ['vent'], 'wc': [], 'sluice': []}
     FLOOR = {

@@ -86,7 +86,7 @@ w(MB + ':EventGraph', """(event EventBeginPlay
   (Rendering|Components|TextRender|SetHorizontalAlignment :self t :Value "EHTA_Center")
   (Rendering|Components|TextRender|SetTextRenderColor :self t :Value (Math|Color|MakeColor 0.2 0.9 0.4 1.0))
   (Transformation|SetRelativeLocation :self t :NewLocation (Math|Vector|MakeVector 0.0 -8.0 205.0))
-  (Transformation|SetRelativeRotation :self t :NewRotation (Math|Rotator|MakeRotator 0.0 -90.0 0.0)))""")
+  (Transformation|SetRelativeRotation :self t :NewRotation (Math|Rotator|MakeRotator :Roll 0.0 :Pitch 0.0 :Yaw -90.0)))""")
 w(MB + ':EventGraph', """(event EventTick (DeltaSeconds)
   (bind m %s
     (:then
