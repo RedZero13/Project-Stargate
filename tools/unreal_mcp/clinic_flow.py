@@ -15,6 +15,6 @@ r = call(BT, 'write_graph_dsl', {'graph': {'refPath': SFX + ':WingIntro'}, 'code
   (if (Utilities|String|Contains lvl "Wards")
     (Class|BPMax|SetObjectiveNote m "Each floor's lift down is at the east end of the corridor. Find what powers it on this floor."))
   (if (Utilities|String|Contains lvl "Clinic")
-    (Class|BPMax|SetObjectiveNote m "Find a way down to the basements. The lift is at the east end of the corridor.")))'''})
+    (Class|BPMax|SetObjectiveNote m "The lift here is out of order. Take the stairs at the west end of the corridor up to the first floor.")))'''})
 print('WingIntro', r)
 print(call(BT, 'compile_blueprint', {'blueprint': {'refPath': SFX}, 'warnings_as_errors': False}))

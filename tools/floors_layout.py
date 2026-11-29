@@ -433,8 +433,11 @@ def build(mapname):
             for (fx, fy, gap) in stat:
                 out['furnish'] += [dict(kind='liftframe', x=fx, y=fy, z=z, yaw=0), dict(kind='liftdoorL', x=fx, y=fy + gap, z=z, yaw=0),
                                    dict(kind='liftdoorR', x=fx, y=fy - gap, z=z, yaw=0)]
-            for part in ('liftframe', 'liftdoorL', 'liftdoorR'):
-                out['furnish'].append(dict(kind=part, x=22, y=0, z=z, yaw=180))
+            # 2026-11-29: no fake lift on the clinic's west wall (on G it is the main entrance from the street, and F1 has
+            # no lift there); G gets the clinic's double entrance doors instead (SM_Door_04_v01: 223 cm wide along x,
+            # origin 35 cm off centre -> yaw 90, y -35, flush with the wall at x 0)
+            if label == 'G':
+                out['furnish'].append(dict(kind='entrance', x=10, y=-35, z=z, yaw=90))
         else:
             rooms['CabE'] = (ex + 725, -125, ex + 950, 125, H, 'concrete')
             doors['CabE'] = (ex + 700, -100, ex + 725, 100)

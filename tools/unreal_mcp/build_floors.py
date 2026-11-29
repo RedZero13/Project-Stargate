@@ -27,6 +27,7 @@ KINDS = {
     # own Blender props (tools/blender, import_props.py)
     'clinicstair': 'K:SM_HK_ClinicStair', 'sconce': 'K:SM_HK_WallSconce', 'pendant': 'K:SM_HK_PendantLamp', 'hkdesk': 'K:SM_HK_ReceptionDesk',
     'safe': 'K:SM_HK_WallSafe', 'tape': 'K:SM_HK_TapeBarricade', 'ceilfall': 'K:SM_HK_CeilingCollapse', 'ivstand': 'K:SM_HK_IVStand', 'pcurtain': 'K:SM_HK_PrivacyCurtain',
+    'entrance': 'SM_Door_04_v01',
     'sign_nursery': 'SM_Sign_Text_Nursery', 'sign_lab': 'SM_Sign_Text_Laboratory', 'sign_reception': 'SM_Sign_Text_Reception',
 }
 ON_DESK = {'monitor', 'micro'}          # sit on a desk (75 cm) instead of the floor
