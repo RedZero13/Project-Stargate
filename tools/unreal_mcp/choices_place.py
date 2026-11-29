@@ -45,9 +45,9 @@ def echo(label, x, y, z, vo, text):
 POSE = lambda p: {'PoseAnim': {'refPath': '/Game/DeadBodies_Poses_nikoff/Animations/%s.%s' % (p, p)}}
 # ------------------------------------------------------------ City
 load('City/Lvl_City')
-put(CHO, 'CH_Paramedic', 7120, -560, 0, props={'Prompt': 'kneel by the paramedic', 'Question': "LEO VARGAS, the badge says. Still breathing. 'I drove her in. Your sister. Three weeks ago... If you see a little girl called Sofi... tell her Daddy's sorry he was late.'  His eyes find the health gel in your hand.",
+put(CHO, 'CH_Paramedic', 7120, -560, 0, props={'Prompt': 'kneel by the paramedic', 'Question': "LEO VARGAS, the badge says. Still breathing. 'I drove her in. Your sister. Three weeks ago. She held my hand the whole way. If you find a little girl called Sofi... tell her Daddy's sorry. Tell her I was coming.'  His eyes find the health gel in your hand.",
     'OptA': 'Give him your health gel', 'OptB': 'Search his pockets',
-    'ResA': "PARAMEDIC:  'Service lift... first floor. The drawing on the nurse glass... tells you the order.'  He points at the clinic, then he is gone.",
+    'ResA': "PARAMEDIC:  'Lift... first floor. Service lift. The kid's drawing, on the nurses' glass... that's the order. Trust me.'  He points at the clinic, then he is gone.",
     'ResB': "Gauze, a lighter, a crumpled photo of a little girl. He stops breathing while you look at it.",
     'FlagA': 'paramedic_saved', 'FlagB': 'paramedic_robbed', 'BondA': 10.0, 'TaintB': 8.0, 'GelsA': -1, 'GelsB': 1, 'VoiceA': VO('paramedic'), 'VoiceQ': VO('leo_2')})
 # ------------------------------------------------------------ Clinic
@@ -58,10 +58,10 @@ gate('C_HollowParamedic_Gate', r['x'], r['y'], g['z'] + 50, 'C_paramedic', need=
 f1 = FL['clinic']['F1']; r = room('clinic', 'F1', 'office', 'suite')
 put(CHO, 'CH_Nurse', r['x'], r['y'], f1['z'], props={'Prompt': 'answer the knocking', 'Question': "Knocking from inside the locked office. A woman's voice: 'Please. They locked me in when it started. I'm not one of them. Please.'",
     'OptA': 'Unlock the door', 'OptB': 'Leave her. It could be a trap.',
-    'ResA': "NURSE OKAFOR:  'Thank God. There's a med kit in the B2 nurse station, take it. And whatever you do, don't trust the quiet floors.'",
+    'ResA': "NURSE OKAFOR:  'Oh, thank God. Thank God. There's a med kit in the nurses' station on B2. Take it. And if a floor ever goes quiet... don't trust it.'",
     'ResB': "The knocking follows you down the corridor. Then it stops, all at once.",
     'FlagA': 'nurse_freed', 'FlagB': 'nurse_left', 'BondA': 10.0, 'TaintB': 6.0, 'VoiceA': VO('nurse_okafor')})
-echo('Echo_F1', r['x'] - 250, r['y'], f1['z'], 'echo_2', "'The nurse knows the way out. Let her go.'")
+echo('Echo_F1', r['x'] - 250, r['y'], f1['z'], 'echo_2', "'The nurse knows the way out. Let her go, Max.'")
 # ------------------------------------------------------------ Wards
 load('Wards/Lvl_Wards')
 b2 = FL['wards']['B2']; r = room('wards', 'B2', 'nurse')
@@ -75,27 +75,27 @@ gate('C_Okafor_Gate', r['x'], r['y'], b3['z'], 'C_okafor', need='nurse_left')
 b5 = FL['wards']['B5']; r = room('wards', 'B5', 'recovery', 'plant')
 put(B + 'Props/BP_DeadNurse.BP_DeadNurse', 'C_OkaforB5', r['x'] + 70, r['y'], b5['z'], yaw=180, props=POSE('AS_DeadBody_Pose_Sit_03'), tags=('C_okaforB5',))
 put(CHO, 'CH_OkaforB5', r['x'] - 30, r['y'], b5['z'], props={'Prompt': 'talk to Nurse Okafor', 'VoiceQ': VO('okafor_b5'),
-    'Question': "NURSE OKAFOR, hiding behind the recovery beds:  'You came back down. I owe you the truth. I sedated them. Every night, the little ones. They paid for my boy's treatment, and I told myself they were just sick children. Can you forgive that?'",
+    'Question': "NURSE OKAFOR, hiding behind the recovery beds:  'You came back for me. Then I owe you the truth. I put them to sleep. Every night. The little ones. Lantern paid for my son's treatment, and I told myself they were just sick children. Can you forgive that? Because I can't.'",
     'OptA': 'Forgive her', 'OptB': "Tell her you can't",
-    'ResA': "OKAFOR:  'Then I'll help you carry them out. Every one of them. I'll be at the bottom when you need me.'",
-    'ResB': "OKAFOR:  'No. You're right. I don't deserve it.'  When you look back, she is gone.",
+    'ResA': "OKAFOR:  'Then I'll carry them out. Every one of them, with my own hands. When you get to the bottom... I'll be there.'",
+    'ResB': "OKAFOR:  'No. ...No, you're right. I don't get to ask you that.'  When you look back, she is gone.",
     'FlagA': 'forgave_okafor', 'FlagB': 'condemned_okafor', 'BondA': 10.0, 'TaintB': 5.0, 'VoiceA': VO('okafor_forgive'), 'VoiceB': VO('okafor_condemn')}, tags=('C_okaforB5',))
 gate('C_OkaforB5_Gate', r['x'], r['y'], b5['z'], 'C_okaforB5', need='nurse_freed')
 # Jaz calls when the Wards begin
 put(EV, 'C_JazWards', 400, 0, b2['z'], props={'Radius': 350.0, 'Seconds': 8.0, 'Voice': VO('jaz_wards'),
-    'Msg': "JAZ:  'Max, you're in the wards. I wrote the dosing schedules for those children. I need you to know that before you trust anything else I say.'"})
+    'Msg': "JAZ:  'Max. You're in the wards now. Before you trust another word I say, you need to know something. I wrote the dosing schedules. For those children. Me.'"})
 b4 = FL['wards']['B4']; r = room('wards', 'B4', 'records', 'nurse', 'store')
 put(CHO, 'CH_Medicine', r['x'], r['y'], b4['z'], props={'Prompt': 'open the medicine cabinet', 'Question': "A cabinet labelled PAEDIATRIC - L-SERIES. Gels, sedatives, small doses. Six names on the shelf tags. One of them is EMILIA.",
     'OptA': 'Take the medicine', 'OptB': 'Leave it for the children',
     'ResA': "You fill your pockets. Two health gels and a sedative. The empty shelf looks wrong.",
     'ResB': "You close the cabinet. Whoever gets them out of here will need it more than you.",
     'FlagA': 'took_meds', 'FlagB': 'left_meds', 'GelsA': 2, 'BondB': 15.0})
-echo('Echo_B4', r['x'] - 250, r['y'], b4['z'], 'echo_1', "'Max... the medicine on this floor. Leave it. It's for us.'")
+echo('Echo_B4', r['x'] - 250, r['y'], b4['z'], 'echo_1', "'Max... the medicine on this floor. Leave it. We need it more than you do.'")
 b8 = FL['wards']['B8']; r = room('wards', 'B8', 'security', 'control')
 put(B + 'Props/BP_DeadSoldier.BP_DeadSoldier', 'C_GuardHale', r['x'] + 60, r['y'], b8['z'], yaw=90, props=POSE('AS_DeadBody_Pose_Sit_01'))
 put(CHO, 'CH_Guard', r['x'] - 40, r['y'], b8['z'], props={'Prompt': 'check the wounded guard', 'Question': "A Halvorsen guard, bleeding from a bite on his arm. SGT. HALE on the badge. He raises his hands. 'You're not one of them. Help me. Please.'",
     'OptA': 'Bandage him (one health gel)', 'OptB': 'Take his ammunition',
-    'ResA': "SGT. HALE:  'You're not one of them. Okay. My squad's on B9. I'll tell them to hold fire. Ammo cache by the lift. Go.'",
+    'ResA': "SGT. HALE:  'Easy. Easy. You're not one of them. ...Alright. My squad's on B9. I'll tell them to hold fire. There's ammo by the lift. Don't make me regret this.'",
     'ResB': "You strip his magazines. He swears at you, then reaches for his radio.",
     'FlagA': 'guard_spared', 'FlagB': 'guard_robbed', 'BondA': 5.0, 'GelsA': -1, 'AmmoB': 12, 'TaintB': 10.0, 'VoiceA': VO('guard_hale')})
 # ------------------------------------------------------------ Deep Labs
@@ -107,22 +107,22 @@ for i in range(2):
     put(DR, 'C_HaleSquad%d' % i, 1600 + i * 300, 150 - i * 300, 220, props={'Ranged': True}, tags=('C_squad',))
 gate('C_HaleSquad_Gate', 1600, 0, 100, 'C_squad', need='guard_robbed')
 put(EV, 'C_JazDeep', 600, 0, 0, props={'Radius': 400.0, 'Seconds': 8.0, 'Voice': VO('jaz_deep'),
-    'Msg': "JAZ:  'Emilia's cell is L-03. The others are Noor, Theo, Mila, Sofi and Ivy. I gave them names, because nobody else would.'"})
+    'Msg': "JAZ:  'Her cell's L-03. The others are Noor, Theo, Mila, Sofi and Ivy. I named them myself... because nobody else ever bothered to.'"})
 # Hale again on B12 (only if he was spared): turning
 b12 = FL['deep']['B12']; r = room('deep', 'B12', 'plant', 'lab', 'testing')
 put(B + 'Props/BP_DeadSoldier.BP_DeadSoldier', 'C_HaleB12', r['x'] + 70, r['y'], b12['z'], yaw=270, props=POSE('AS_DeadBody_Pose_Sit_01'), tags=('C_haleB12',))
 put(CHO, 'CH_HaleB12', r['x'] - 30, r['y'], b12['z'], props={'Prompt': 'go to Sgt. Hale', 'VoiceQ': VO('hale_b12'),
-    'Question': "SGT. HALE, slumped against the wall, grey-lipped:  'Hey. Hunt. Told you I'd hold them off... the bite's spreading. I can feel it in my teeth. I don't want to become one of those things.'",
+    'Question': "SGT. HALE, slumped against the wall, grey-lipped:  'Hunt. Heh. Told you I'd hold the line. The bite's spreading. I can feel it in my teeth, man. I don't... I don't want to be one of those things.'",
     'OptA': 'End it quickly', 'OptB': 'Leave him one bullet',
-    'ResA': "HALE:  'Thank you. Find your sister.'  One shot. The corridor is very quiet afterwards.",
-    'ResB': "HALE:  'One bullet's enough. Go. Whatever's coming down that corridor goes through me first.'  Later, far behind you: a burst of gunfire, a roar, then nothing.",
+    'ResA': "HALE:  'Thanks, kid. ...Go find your sister.'  One shot. The corridor is very quiet afterwards.",
+    'ResB': "HALE:  'One round's all I need. Go. Whatever comes down that corridor goes through me first.'  Later, far behind you: a burst of gunfire, a roar, then nothing.",
     'FlagA': 'hale_mercy', 'FlagB': 'hale_stand', 'TaintA': 5.0, 'BondB': 5.0, 'AmmoB': -1, 'KillTagB': 'B12Exp',
     'VoiceA': VO('hale_mercy'), 'VoiceB': VO('hale_stand')}, tags=('C_haleB12',))
 gate('C_HaleB12_Gate', r['x'], r['y'], b12['z'], 'C_haleB12', need='guard_spared')
 # NG+ only: Jaz tells the truth on B15
 b15 = FL['deep']['B15']
 put(EV, 'C_JazReveal', 900, 0, b15['z'], props={'Radius': 350.0, 'Seconds': 9.0, 'Voice': VO('jaz_reveal'),
-    'Msg': "JAZ:  'My name is Jasmine Halvorsen. Doctor Halvorsen is my father. Every door you've opened tonight... I should have opened years ago.'"}, tags=('C_reveal',))
+    'Msg': "JAZ:  'My name's Jasmine Halvorsen. Doctor Halvorsen... is my father. Every door you opened tonight, I should have opened years ago.'"}, tags=('C_reveal',))
 gate('C_JazReveal_Gate', 900, 0, b15['z'], 'C_reveal', need='NG+')
 b11 = FL['deep']['B11']; r = room('deep', 'B11', 'control', 'observe')
 put(CHO, 'CH_Terminal', r['x'], r['y'], b11['z'], props={'Prompt': 'use the research terminal', 'Question': "PROJECT LANTERN - FULL ARCHIVE. Names, doses, deaths. Jaz's number is still in your phone.",
@@ -130,7 +130,7 @@ put(CHO, 'CH_Terminal', r['x'], r['y'], b11['z'], props={'Prompt': 'use the rese
     'ResA': "UPLOAD COMPLETE.  Somewhere above you an alarm starts to scream, and something answers it.",
     'ResB': "The archive is gone. Nobody can ever do this again from these notes. Nobody will ever know, either.",
     'FlagA': 'evidence', 'FlagB': 'wiped', 'SpawnA': 2, 'TaintB': -10.0})
-echo('Echo_B11', r['x'] - 250, r['y'], b11['z'], 'echo_3', "'Tell everyone, Max. Send them everything.'")
+echo('Echo_B11', r['x'] - 250, r['y'], b11['z'], 'echo_3', "'Tell them. Tell everyone what they did to us.'")
 b14 = FL['deep']['B14']; r = room('deep', 'B14', 'icu', 'isoward')
 put(CHO, 'CH_Sedated', r['x'], r['y'], b14['z'], props={'Prompt': 'look at the sedated patients', 'Question': "Adults strapped to the beds, drips still running. Some of them are still people. Some of them are not, any more.",
     'OptA': 'Wake them up', 'OptB': 'Let them sleep',

@@ -97,11 +97,11 @@ w(PHONE + ':EventGraph', '''(event EventBeginPlay
     (Class|BPMax|ShowNote m "NEW OBJECTIVE  (top left of the screen).  Walk up to the clinic door to go inside." 6.0)
     (Utilities|FlowControl|Delay 6.5)
     %(m1)s))''' % {'o1': OBJ1, 'o2': OBJ2,
-    'j1': SAY("JAZ:  Max Hunt? Don't hang up. My name is Jaz. I used to work for Project LANTERN.", 'jaz_1', '6.0'),
-    'j2': SAY("JAZ:  Your sister is alive. Emilia. They never put her in foster care. She's under St. Brigid's clinic, at the end of this street.", 'jaz_2', '8.0'),
-    'j3': SAY("JAZ:  They're shutting the place down tonight, and they'll erase everything down there. Her too. The front door is open. Go. Now.", 'jaz_3', '7.5'),
-    'mp': SAY("MAX:  ...Em?   (The line goes dead.)", 'max_phone', '3.0'),
-    'm1': SAY("MAX:  Six days since that letter. And now a stranger calls me at midnight. Okay. Okay, Em. I'm coming.", 'max_city_1', '6.5')})
+    'j1': SAY("JAZ:  Max Hunt? Don't, please, don't hang up. You don't know me. My name's Jaz. I worked for the people who have your sister.", 'jaz_1', '6.9'),
+    'j2': SAY("JAZ:  Emilia's alive. She never made it to that foster home, Max. She's under St. Brigid's. The clinic. At the end of your street.", 'jaz_2', '8.0'),
+    'j3': SAY("JAZ:  They're cleaning it out tonight. The files, the drives... the kids. All of it. The front door's unlocked. I made sure. Please. Go.", 'jaz_3', '7.5'),
+    'mp': SAY("MAX:  Wait. Em's alive? Hello? ...Hello?   (The line goes dead.)", 'max_phone', '3.2'),
+    'm1': SAY("MAX:  Six days staring at that letter. 'We regret to inform you.' And now some stranger says she's two blocks away. Okay. Okay, Em. Hold on.", 'max_city_1', '8.8')})
 print(call(BT, 'compile_blueprint', {'blueprint': {'refPath': PHONE}, 'warnings_as_errors': False}))
 # ---------------- placements ----------------
 for a in call(S, 'find_actors', {'name': '', 'tag': 'CityEvents', 'collision_channels': []})['returnValue']:
@@ -131,18 +131,18 @@ for i in range(4):
 for i, k in enumerate(['SM_Image_Board_02_v01', 'SM_Board_04_v01', 'SM_Image_Board_05_v01', 'SM_Board_01_v01', 'SM_Image_Board_02_v01']):
     put(HH + k + '.' + k, 'PR_Poster%d' % i, -2250 + i * 230, -1490, 110 + (i % 2) * 30, yaw=180)
 put(EV, 'PR_Posters', -1800, -1150, 0, props={'Radius': 520.0, 'Seconds': 7.0, 'Voice': SO('max_city_2'),
-    'Msg': "MISSING.  MISSING.  MISSING.  A fence papered with faded posters of children. Every one says 'last seen in state care'."})
+    'Msg': "A fence papered with MISSING posters, curling in the rain. Children, all of them. Every one says 'last seen in state care'.     MAX:  Missing. Missing. God... they're all kids. Every one of them came out of state care. Same as Em."})
 # 3) the child in the gown (cutscene), gone afterwards
 put(B + 'Props/BP_Child.BP_Child', 'PR_GownChild', 3600, -1650, 2, yaw=180, tags=('PrologueGhost',))
 put(B + 'Interactables/BP_Cutscene.BP_Cutscene', 'CS_City_Child', 1500, -800, 100, props={'Radius': 320.0, 'Hold': 4.2,
     'CamOffset': {'x': -250, 'y': 150, 'z': 110}, 'LookOffset': {'x': 2100, 'y': -850, 'z': 60},
     'Line1': "Under the last working streetlight: a small figure in a hospital gown. Barefoot in the rain. Watching you.",
-    'Line2': "MAX:  Hey! Hey, wait! ...Em?", 'Voice2': SO('max_city_3'),
+    'Line2': "MAX:  Hey! Hey, wait! Wait. Em's alive? Hello? ...Hello?", 'Voice2': SO('max_city_3'),
     'Line3': "You blink. The street is empty. Only small wet footprints, leading toward the clinic."})
 put(EV, 'PR_ChildGone', 1500, -800, 0, props={'Radius': 320.0, 'HideTag': 'PrologueGhost'})
 # 4) Jaz calls back
 put(EV, 'PR_JazCall2', 4500, -800, 0, props={'Radius': 400.0, 'Seconds': 6.0, 'Voice': SO('jaz_4'),
-    'Msg': "JAZ:  Max, it's Jaz. Whatever you just saw out there, don't follow it. Get inside the clinic. Now."})
+    'Msg': "JAZ:  Max, it's me again. Whatever you just saw out there, don't follow it. I mean it. Get inside. Please."})
 # 5) crashed ambulance
 put(V + 'SK_veh_Van_01.SK_veh_Van_01', 'PR_Ambulance', 7300, -250, 0, yaw=35)
 put(B + 'Props/BP_DeadNurse.BP_DeadNurse', 'PR_Paramedic', 7050, -620, 0, yaw=200,
@@ -153,5 +153,5 @@ put(EV, 'PR_AmbulanceNote', 7200, -700, 0, props={'Radius': 450.0, 'Seconds': 7.
     'Msg': "An ambulance, nose-first into a lamp post. The back doors hang open. The stretcher is empty. The straps were cut from the inside."})
 # 6) the door
 put(EV, 'PR_Door', 7950, -800, 0, props={'Radius': 380.0, 'Seconds': 4.0, 'Voice': SO('max_city_4'),
-    'Msg': "MAX:  St. Brigid's. Every light on, and nobody home."})
+    'Msg': "MAX:  St. Brigid's. Every light's on... and nobody's home."})
 print(call(A, 'save_assets', {'asset_paths': []}))

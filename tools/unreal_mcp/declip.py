@@ -15,7 +15,8 @@ floors = json.load(open(os.path.join(HERE, 'floors_%s.json' % m)))
 src = open(os.path.join(HERE, 'dress_floors.py')).read()
 DRESS_WH = {k: (None if v == 'None' else int(v)) for k, v in re.findall(r"'(\w+)': \(P\('[^']+'\), (None|-?\d+)", src)}
 FIXED_WORDS = ('lift', 'sign', 'Breaker', 'Dial', 'CellConsole', 'Generator', 'Keycard', 'Switch', 'Hint', 'Emilia', 'Child',
-               'EndingTrigger', 'monitor', 'micro', 'cam', 'mug', 'Cutscene', 'CS_')
+               'EndingTrigger', 'monitor', 'micro', 'cam', 'mug', 'Cutscene', 'CS_',
+               'clinicstair', 'sconce', 'Sconce', 'paint_', 'notice_', 'lantern_', 'kid_', 'Flashback', 'FB_')   # built-to-fit stair, wall lamps, wall art: never moved (2026-11-29)
 def rect_rooms(fl):
     rs = [(r['x0'], r['y0'], r['x1'], r['y1']) for r in fl['rooms'] + fl.get('cores', [])]
     rs.append((850, -200, 4750, 200))                    # corridor (WEST-350 .. EAST+350, 4 m wide)

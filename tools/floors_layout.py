@@ -207,6 +207,7 @@ def dressing(label, z, rooms, doors, clean, rnd, cor):
         w, d = x1 - x0, y1 - y0
         nx = max(1, int(w // 300)); ny = max(1, int(d // 300))
         if rid in ('StairW', 'StairE', 'WC1', 'WC2', 'CabE', 'CabW'): nx = ny = 1
+        if rid == 'StairW' and label == 'G': continue   # clinic G stairwell is open to F1: no ceiling, so no ceiling panel
         for i in range(nx):
             for j in range(ny):
                 cx = x0 + (i + 0.5) * w / nx; cy = y0 + (j + 0.5) * d / ny
@@ -249,20 +250,13 @@ def clinic_stairs(label, k, z, rooms):
     sx0, sy0, sx1, sy1 = rooms['StairW'][:4]           # x WEST-350..WEST-25, y -925..-225
     fx1 = sx0 + 200                                     # flight is 2 m wide on the west side
     n = 19; run = 32; ybot = sy1 - 35                   # first step just inside the door
+    # 2026-11-29: the steps, landing, F1 walkway and rails are now one model (tools/blender/clinic_stair.py, a wooden
+    # dogleg stair placed as furnish 'clinicstair' at the core's door-side west corner). Only the gap between the
+    # storeys is closed here.
     if k == 0:
-        for i in range(n):
-            out.append(dict(name='%s_Step%d' % (label, i), mat='concrete_floor', x=sx0, y=ybot - (i + 1) * run, z=z,
-                            sx=fx1 - sx0, sy=run, sz=round(dz * (i + 1) / n)))
-        top = ybot - n * run
-        out.append(dict(name='%s_StairTop' % label, mat='concrete_floor', x=sx0, y=sy0, z=z, sx=sx1 - sx0, sy=top - sy0, sz=dz))  # solid block under the landing
         for (bx, by, bsx, bsy) in ((sx0 - 25, sy0 - 25, sx1 - sx0 + 50, 25), (sx0 - 25, sy1, sx1 - sx0 + 50, 25),
-                                   (sx0 - 25, sy0, 25, sy1 - sy0), (sx1, sy0, 25, sy1 - sy0)):   # close the gap between the storeys
+                                   (sx0 - 25, sy0, 25, sy1 - sy0), (sx1, sy0, 25, sy1 - sy0)):
             out.append(dict(name='%s_StairFill' % label, mat='wall', x=bx, y=by, z=z + 450, sx=bsx, sy=bsy, sz=40))
-    else:
-        top = sy1 - 35 - n * run
-        out.append(dict(name='%s_Walkway' % label, mat='concrete_floor', x=fx1, y=top, z=z - 20, sx=sx1 - fx1, sy=sy1 - top, sz=20))
-        out.append(dict(name='%s_Rail' % label, mat='clean_rail', x=fx1 - 5, y=top + 110, z=z, sx=5, sy=sy1 - top - 110, sz=100))   # 1.1 m gap at the top of the flight (60 cm was too tight)
-        out.append(dict(name='%s_RailDoor' % label, mat='clean_rail', x=sx0, y=sy1 - 40, z=z, sx=fx1 - sx0, sy=5, sz=100))
     return out
 
 # ---------------------------------------------------------------------------------------------------------------
@@ -523,6 +517,13 @@ def build(mapname):
             out['boxes'].append(b)
         if mapname == 'clinic':
             out['boxes'] += clinic_stairs(label, k, z, rooms)
+            if label == 'G':
+                sx0_, sy0_, sx1_, sy1_ = rooms['StairW'][:4]
+                out['furnish'].append(dict(kind='clinicstair', x=sx0_, y=sy1_, z=z, yaw=0))
+                for (wx, wy, wyaw, wdz) in ((sx0_ + 1, sy1_ - 300, 90, 185), (sx1_ - 1, sy1_ - 330, 270, 420), (sx0_ + 140, sy0_ + 1, 180, 410)):
+                    out['furnish'].append(dict(kind='sconce', x=wx, y=wy, z=z, yaw=wyaw, dz=wdz))   # warm wall lamps up the stairwell
+                    out['lights'].append(dict(name='%s_LSconce%d' % (label, int(wdz)), x=wx + (60 if wyaw == 90 else -60 if wyaw == 270 else 0),
+                                              y=wy + (60 if wyaw == 180 else 0), z=z + wdz + 20, i=180, r=1.0, g=0.78, b=0.5, rad=520))
             if label == 'G':
                 cx0, cy0, cx1, cy1 = rooms['CabE'][:4]
                 for (bx, by, bsx, bsy) in ((cx0 - 25, cy0 - 25, cx1 - cx0 + 50, 25), (cx0 - 25, cy1, cx1 - cx0 + 50, 25),

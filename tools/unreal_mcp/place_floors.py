@@ -70,7 +70,7 @@ for k, fl in enumerate(floors):
         a = put(B + 'Interactables/BP_Cutscene.BP_Cutscene', 'CS_F1_Wrong', st['x1'] - 60, -100, z + 100, folder='Story', props={
             'Radius': 200.0, 'Hold': 4.5, 'CamOffset': {'x': -300, 'y': -200, 'z': 120}, 'LookOffset': {'x': 1500, 'y': 0, 'z': 60},
             'Line1': "The first floor. Every light is on. Every bed is made. Every IV drip is still running into an empty bed.",
-            'Line2': "MAX:  Where is everyone? ...Emilia was brought here. I saw the ambulance.", 'Voice2': {'refPath': '/Game/HollowKin/Audio/VO/VO_max_f1.VO_max_f1'},
+            'Line2': "MAX:  Hello? ...Anyone? They brought her here. I know they did. I saw the ambulance.", 'Voice2': {'refPath': '/Game/HollowKin/Audio/VO/VO_max_f1.VO_max_f1'},
             'Line3': "Far down the corridor, a small figure stands in the dark doorway of the NICU. When you blink, it is gone.",
             'Objective': "F1: the service lift at the east end goes down to the basements. Find the switch order and step on the three floor switches."})
         call(AT, 'add_tag', {'actor': a, 'tag': 'Cutscene'}) if a else None
