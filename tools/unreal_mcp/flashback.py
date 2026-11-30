@@ -39,6 +39,32 @@ voice_chain = ''
 for i in range(6, 0, -1):
     play = '(Utilities|IsValid %s (:"Is Valid" (Audio|PlaySound2D :Sound %s :VolumeMultiplier 1.0)))' % (G('Voice%d' % i), G('Voice%d' % i))
     voice_chain = '(if (== st %d) %s%s)' % (i, play, (' (else %s)' % voice_chain) if voice_chain else '')
+
+# HUD off during a memory (owner 2026-11-30 test: the objective box, crosshair, ammo ring, touch buttons and tutorial
+# cards stayed on screen). Render opacity, except the ammo ring (its per-frame update resets opacity): collapsed, then SetRingShown(HasPistol) on exit.
+call(BT, 'add_function_graph', {'blueprint': {'refPath': FB}, 'graph_name': 'FBHud'}); call(BT, 'add_function_param', {'graph': {'refPath': FB + ':FBHud'}, 'param_name': 'Show', 'param_type': 'bool', 'input_param': True})
+w(FB + ':FBHud', '''(fn FBHud (Show)
+  (bind a (select Show 1.0 0.0))
+  (bind m %s
+    (:then
+      (for fxw (Widget|GetAllWidgetsOfClass :WidgetClass "/Game/HollowKin/UI/Diegetic/WBP_ScreenFX.WBP_ScreenFX_C" :TopLevelOnly true)
+        (bind fx (Utilities|Casting|CastToWBP_ScreenFX fxw)
+          (:then
+            (Widget|SetRenderOpacity :self (Class|WBPScreenFX|GetObjBox :self fx) :InOpacity a)
+            (Widget|SetRenderOpacity :self (Class|WBPScreenFX|GetCross :self fx) :InOpacity a)
+            (if Show
+              (Class|WBPScreenFX|SetRingShown :self fx :Shown (Class|BPMax|GetHasPistol :self m))
+              (else (Widget|SetVisibility :self (Class|WBPScreenFX|GetWeaponHUD :self fx) :InVisibility "Collapsed"))))
+          (:CastFailed)))
+      (Class|BPMax|SetCinematic :self m :bCinematic (not Show))
+      (Class|BPMax|SetNextTutT :self m :NextTutT (+ (Utilities|Time|GetGameTimeinSeconds) (select Show 6.0 9999.0)))
+      (for w (Widget|GetAllWidgetsOfClass :WidgetClass "/Game/HollowKin/UI/HUD/WBP_TouchHUD.WBP_TouchHUD_C" :TopLevelOnly true)
+        (Widget|SetRenderOpacity :self w :InOpacity a))
+      (for w (Widget|GetAllWidgetsOfClass :WidgetClass "/Game/HollowKin/UI/HUD/WBP_Tutorial.WBP_Tutorial_C" :TopLevelOnly true)
+        (Widget|SetRenderOpacity :self w :InOpacity a))
+      (for w (Widget|GetAllWidgetsOfClass :WidgetClass "/Game/HollowKin/UI/HUD/WBP_HUD.WBP_HUD_C" :TopLevelOnly true)
+        (Widget|SetRenderOpacity :self w :InOpacity a)))
+    (:CastFailed)))''' % MAXC)
 fn('FBEnter', '''(fn FBEnter ()
   (bind cam (Utilities|Casting|CastToCameraActor (Game|SpawnActorfromClass :Class "/Script/Engine.CameraActor" :SpawnTransform (Math|Transform|MakeTransform %(c)s (Math|Rotator|FindLookatRotation %(c)s %(l)s)))))
   (Variables|Default|SetCam cam)
@@ -72,6 +98,7 @@ fn('FBExit', '''(fn FBExit ()
       (Input|EnableInput :self m :PlayerController (Game|GetPlayerController 0))
       (Class|BPMax|SetDmgMul :self m :DmgMul (Variables|Default|GetSavedMul))
       (Class|BPMax|HKLog :self m :Msg "FLASHBACK end")
+      (CallFunction|FBHud :Show true)
       %s
       (Actor|DestroyActor :self (Variables|Default|GetCam)))
     (:CastFailed)))''' % (MAXC, FADE('1.0', '0.0', '1.2')))
@@ -87,6 +114,7 @@ w(FB + ':EventGraph', '''(event EventTick (DeltaSeconds)
             (Input|DisableInput :self m :PlayerController (Game|GetPlayerController 0))
             (Variables|Default|SetSavedMul (Class|BPMax|GetDmgMul :self m))
             (Class|BPMax|SetDmgMul :self m :DmgMul 0.0)
+            (CallFunction|FBHud :Show false)
             %(fout)s
             (Utilities|Time|SetTimerbyFunctionName :Object self :FunctionName "FBEnter" :Time 0.9 :bLooping false)))
         (:CastFailed)))))''' % {'l': G('MemLook'), 'm': MAXC, 'fout': FADE('0.0', '1.0', '0.8')})

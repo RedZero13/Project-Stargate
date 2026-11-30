@@ -14,7 +14,7 @@ faster.
 | # | Where it triggers | Memory | Whose | Set / mood |
 |---|-------------------|--------|-------|------------|
 | 1 | B1, first sight of the Hollow Child | **The Carousel.** Millbrook county fair. Em is six, on a painted horse; Max, twelve, keeps losing sight of her as it turns, and panics every time until she comes round again. | Max | Carousel in red fog, string lights, empty fairground. The carousel slows; the horses' eyes catch the light wrong. |
-| 2 | B4, the paediatric ward | **The Night Train.** After their mother's funeral. Em (nine) asleep on Max's shoulder; a social worker across the aisle with a folder. Max promises nobody is splitting them up. | Max | One train carriage at night, rain on the windows, flickering cabin strip lights, passing signal lights. |
+| 2 | B3, the paediatric ward | **The Night Train.** After their mother's funeral. Em (nine) asleep on Max's shoulder; a social worker across the aisle with a folder. Max promises nobody is splitting them up. | Max | One train carriage at night, rain on the windows, flickering cabin strip lights, passing signal lights. |
 | 3 | B8, after Hale | **The Letter.** Six days ago. Max at a kitchen table, the state letter, the phone he doesn't call. He signed the custody papers at eighteen because he couldn't feed them both. | Max | Small kitchen, one hanging bulb, rain, the letter in the light. |
 | 4 | B10, the drawing on the wall | **The Man With the Torch.** Emilia in her cell, drawing. The figure in her picture is her brother. A nurse's shadow at the door. | Emilia | A white cell, a dark figure in the corner, crayons, a single slit of corridor light. |
 | 5 | B13, the children's dorm | **Lights Out.** The children whispering in the dark about who will come for them. Sofi says her dad is coming. Em says hers is "my brother, he always finds me." | Emilia | Five beds, five pairs of faintly glowing eyes, a nurse's torch sweeping the room. |
@@ -50,3 +50,11 @@ faster.
 **6 · Always**
 - EM (15, quiet): "You looked so scared every time I went round. I used to go round again just so you'd look at me like that."
 - EM: "Always, Max. You said always."
+
+## Built (2026-11-30)
+`tools/unreal_mcp/place_flashbacks.py` builds each set off-map in its level (black enclosure, dressing, practical
+lights, local fog, a bounded grade volume) and places a `BP_Flashback` trigger on Max's path: carousel at the Hollow
+Child (Containment Wing), train mid-corridor B3, letter B8, cell B10, dorm B13, "Always" B15. During a memory the HUD,
+touch buttons, ammo ring and tutorial cards are hidden (`BP_Flashback.FBHud`, `BP_Max.bCinematic`). All six were
+played in PIE: voices, subtitles and the return to Max work. Characters are the pack figures (BP_Child / BP_Emilia),
+standing; MetaHumans and posed (sitting/sleeping) characters are still to come.

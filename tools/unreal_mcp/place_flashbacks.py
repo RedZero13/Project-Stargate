@@ -93,7 +93,7 @@ class Set:
                    'bOverride_ColorSaturation': True, 'colorSaturation': V((sat, sat, sat)), 'bOverride_ColorContrast': True, 'colorContrast': V((con, con, con)),
                    'bOverride_VignetteIntensity': True, 'vignetteIntensity': 0.85, 'bOverride_FilmGrainIntensity': True, 'filmGrainIntensity': 0.35,
                    'bOverride_BloomIntensity': True, 'bloomIntensity': 1.4, 'bOverride_SceneFringeIntensity': True, 'sceneFringeIntensity': 1.5,
-                   'bOverride_WhiteTemp': True, 'whiteTemp': temp, 'bOverride_AutoExposureBias': True, 'autoExposureBias': ev,
+                   'bOverride_WhiteTemp': True, 'whiteTemp': temp, 'bOverride_AutoExposureBias': True, 'autoExposureBias': ev + 1.0,   # +1 stop: the first PIE test read too dark
                    'bOverride_DepthOfFieldFstop': True, 'depthOfFieldFstop': 2.0, 'bOverride_DepthOfFieldFocalDistance': True, 'depthOfFieldFocalDistance': 450.0})
         call(O, 'set_properties', {'instance': a, 'values': json.dumps({'Settings': st, 'bUnbound': False, 'Priority': 50.0, 'BlendRadius': 10.0})})
     def spin(self, a, yaw_rate):
@@ -112,9 +112,9 @@ def carousel_set(s, cold=False):
         a = 2 * math.pi * k / 10; x, y = 1050 * math.cos(a), 1050 * math.sin(a)
         s.mesh(CUBE, 'Pole%d' % k, x, y, 210, scale=(0.08, 0.08, 4.2), mats=[BLACK])
         s.light('Bulb%d' % k, x, y, 430, bulb, 6.0 if cold else 9.0, 900, scatter=4.0, shadows=False)
-    s.light('Key', 0, 0, 1500, col, 260.0, 2600, spot=(-90, 0, 38), scatter=5.0)
+    s.light('Key', 0, 0, 1500, col, 520.0 if not cold else 300.0, 2600, spot=(-90, 0, 38), scatter=5.0)
     s.light('Rim', -1500, 900, 300, col, 120.0, 2400, spot=(-5, -30, 30), scatter=5.0)
-    s.fog(W, W, 1800, col, ext=0.9 if cold else 1.4, emissive=0.04)
+    s.fog(W, W, 1800, col, ext=0.9 if cold else 1.4, emissive=0.04 if cold else 0.12)   # red haze glows (first test read too faint)
     s.grade(W, W, 1800, (1.1, 0.75, 0.75) if not cold else (0.75, 0.9, 1.15), (1.1, 0.85, 0.8) if not cold else (0.85, 0.95, 1.1), sat=0.75, ev=0.5,
             temp=4800.0 if not cold else 9000.0)
     who = EMILIA if cold else CHILD          # the one left watching: young Max (red), then Emilia (blue)
@@ -134,7 +134,7 @@ def train_set(s):
         elif it.get('light'):
             L = it['light']; c = L.get('LightColor') or {'r': 1, 'g': 1, 'b': 1}
             spot = (r['pitch'], r['yaw'], L.get('OuterConeAngle') or 60) if it['class'].endswith('SpotLight') else None
-            fl = 0.55 if i % 4 else 0.12            # a few strip lights nearly dead
+            fl = 0.2 if i % 4 else 0.04             # night: strip lights dim, a few nearly dead (first PIE test read as daytime)
             s.light('l%d' % i, *args, (c['r'], c['g'] * 0.97, c['b']), (L.get('Intensity') or 10) * fl, L.get('AttenuationRadius') or 500, spot=spot, scatter=2.0, shadows=False)
         elif it.get('decal'):
             a = s.cls('/Script/Engine.DecalActor', 'd%d' % i, *args, pitch=r['pitch'], yaw=r['yaw'], scale=(sc['x'], sc['y'], sc['z']))
@@ -145,7 +145,7 @@ def train_set(s):
             if a and (sc['x'], sc['y'], sc['z']) != (1, 1, 1): call(AT, 'set_actor_transform', {'actor': a, 'worldspace': True, 'xform': {'location': {'x': s.o[0] + args[0], 'y': s.o[1] + args[1], 'z': s.o[2] + args[2]}, 'rotation': r, 'scale': sc}})
     s.light('Night', 1100, 0, oz + 230, (0.45, 0.6, 1.0), 4.0, 900, scatter=2.0)
     s.fog(5200, 2000, 1000, (0.35, 0.45, 0.6), ext=0.25)
-    s.grade(5200, 2000, 1000, (0.8, 0.95, 1.12), (1.05, 1.0, 0.9), sat=0.7, ev=0.3, temp=7600.0)
+    s.grade(5200, 2000, 1000, (0.72, 0.9, 1.15), (0.95, 0.97, 1.05), sat=0.55, ev=-0.8, temp=9500.0)
     s.actor(EMILIA, 'Em', 300, 120, oz - 46, yaw=180.0, scale=0.88)       # in the window seat, half lost in the dark
     return (760, -20, oz + 95), (-300, 60, oz + 60)
 
@@ -174,9 +174,9 @@ def torch_set(s):
     s.mesh(HH + 'SM_Bed_01_v03', 'Bed', 210, -200, 0, yaw=90.0)
     s.light('Slit', -W / 2 + 10, -120, 120, (0.95, 0.95, 1.0), 40.0, 700, spot=(0, 0, 6), scatter=6.0)
     s.light('Drawing', 0, 0, 280, (1.0, 0.9, 0.75), 6.0, 400, spot=(-55, 90, 30), scatter=2.0)
-    s.light('Fill', 0, -100, 250, (0.75, 0.82, 1.0), 6.0, 600, scatter=0.0, shadows=False)
+    s.light('Fill', 0, -100, 250, (0.75, 0.82, 1.0), 20.0, 600, scatter=0.0, shadows=False)   # white cell should read white
     s.fog(W, W, 300, (0.8, 0.85, 0.9), ext=0.6)
-    s.grade(W, W, 300, (0.85, 0.95, 1.05), (1.0, 1.0, 1.0), sat=0.4, con=1.25, ev=0.0, temp=7000.0)
+    s.grade(W, W, 300, (0.85, 0.95, 1.05), (1.0, 1.0, 1.0), sat=0.4, con=1.25, ev=0.5, temp=7000.0)
     return (0, -150, 120), (0, W / 2, 150)
 
 def dorm_set(s):
