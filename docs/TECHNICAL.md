@@ -155,13 +155,13 @@ Run with `python3 <script>` from `tools/unreal_mcp`, editor open. Grouped by are
 
 | Area | Scripts |
 |------|---------|
-| Floors (generate/rebuild) | `floors_layout.py` (in `tools/`), `build_floors.py <map> <Lvl>`, `dress_floors.py <map>`, `place_floors.py <map>`, `declip.py <map>`, `rebuild_map.py <map>`, `rebuild_all.sh` (`MAPS="wards deep"`), `solid_props.py`, `solid_props2.py`, `clean_materials.py` |
+| Floors (generate/rebuild) | `floors_layout.py` (in `tools/`), `build_floors.py <map> <Lvl>`, `dress_floors.py <map>`, `place_floors.py <map>`, `declip.py <map>`, `furniture_fix.py` (in-place: full furniture meshes), `props_pass.py` (settle desk items, clutter stops blocking Max), `rebuild_map.py <map>`, `rebuild_all.sh` (`MAPS="wards deep"`), `solid_props.py`, `solid_props2.py`, `clean_materials.py` |
 | Floor gameplay | `floor_gameplay.py`, `lift_doors.py`, `puzzles2.py`, `floors_links.py`, `deep_relink.py`, `clinic_flow.py` |
-| Story | `cutscenes.py`, `place_cutscenes.py`, `phone_call.py`, `prologue_events.py`, `choices.py`, `choices_place.py`, `endings6.py`, `vo_hookup.py` |
-| Player | `inventory_logic.py`, `fire_fix.py`, `gameplay_fixes2.py`, `torch_and_gun.py`, `apply_settings_max.py`, `tickfx.py`, `wing_objectives.py`, `fix_restart_torch.py`, `deep_links.py` (carry), `debug_tools.py` |
+| Story | `flashback.py` (BP_Flashback), `place_flashbacks.py` (memory sets + triggers), `dump_set.py` (copy a reference map's layout), `cutscenes.py`, `place_cutscenes.py`, `phone_call.py`, `prologue_events.py`, `choices.py`, `choices_place.py`, `endings6.py`, `vo_hookup.py` |
+| Player | `aim_assist.py`, `inventory_logic.py`, `fire_fix.py`, `gameplay_fixes2.py`, `torch_and_gun.py`, `apply_settings_max.py`, `tickfx.py`, `wing_objectives.py`, `fix_restart_torch.py`, `deep_links.py` (carry), `debug_tools.py` |
 | AI | `enemy_anims.py`, `guards.py`, `nurses.py`, `hazard_fix.py`, `fix_looks.py`, `child_look.py`, `soldier_fix.py` |
 | Progress | `progress_system.py`, `achievements_data.py`, `achievement_hooks.py`, `chapter_select.py`, `journal_map.py` |
-| UI | `build_title*.py`, `build_options*.py`, `build_backpack*.py`, `build_credits.py`, `build_achievements.py` (+ `../make_trophies.py`, `import_trophies.py`), `fix_menu_fonts.py`, `audit_ui.py`, `build_loading.py`, `build_hud_ring.py`, `build_objective.py`, `build_msg.py`, `menu_fit.py`, `menu_dedupe.py`, `bigger_buttons.py`, `controller.py`, `touch_hud.py`, `touch_sticks.py`, `tutorials.py` |
+| UI | `build_title*.py`, `build_options*.py`, `build_backpack*.py`, `build_credits.py`, `build_achievements.py` (+ `../make_trophies.py`, `import_trophies.py`), `fix_menu_fonts.py`, `audit_ui.py`, `build_loading.py`, `build_hud_ring.py`, `build_objective.py`, `build_msg.py`, `menu_fit.py`, `menu_dedupe.py`, `bigger_buttons.py`, `controller.py`, `touch_hud.py`, `touch_sticks.py`, `touch_look.py`, `touch_layout.py`, `touch_menus.py`, `ammo_display.py`, `tutorials.py` |
 | Window / input | `fit_window.py`, `fullscreen_fix3.py`, `input_prefs.py`, `build_look_imcs.py`, `backpack_hooks.py` |
 | Levels (hand-built) | `build_slice.py`, `dress_slice.py`, `place_*.py`, `build_city.py`, `city_night.py`, `city_colliders.py`, `lighting_pass.py`, `light_south.py` |
 | Testing | `scan_runtime.py` (play-mode scan for visible mannequins / grey engine shapes), `scan_placeholders.py`, `fix_placeholders.py`, `apply_choices_parts.py`, `playtest_full.py`, `test_route.py`, `collect_positions.py`, `pie_probe.py`, `capview.py`, `playtest_log.py` |
@@ -204,7 +204,13 @@ Enhanced Input: GASP `IMC_Sandbox` (movement, look, sprint, crouch, jump/travers
 
 Menus: the first button takes focus on the first pad press; D-pad/stick navigates, A presses, B/Menu/View close
 (`controller.py`). Sensitivity / invert-Y swap in one of ten small `IMC_Look_*` contexts (`build_look_imcs.py`).
-iPad: on-screen sticks (`Config/IOS/IOSInput.ini`) + `WBP_TouchHUD` buttons, or any Bluetooth controller.
+iPad (2026-11-30 redesign): one floating move stick in the lower-left (`touch_sticks.py`, recentres under the thumb,
+radial dead zone 0.3 on IA_Move); look = swipe on the right part of the screen (`touch_look.py`, BP_Max.TouchLook,
+~200 degrees per screen width, ~120 while aiming); action buttons in a thumb arc bottom-right (`touch_hud.py`); on iOS
+the ammo ring moves under the top-right pills and subtitles to the upper centre (`touch_layout.py`); menus have CLOSE
+buttons and hide key hints (`touch_menus.py`). Any Bluetooth controller also works.
+Aim assist (`aim_assist.py`, all platforms, only while aiming the pistol, never at Hollow Children): 0.22 s snap onto
+the nearest target within 30 degrees when the gun comes up, then a gentle pull inside 12 degrees (touch) / 6 (other).
 
 ### 6.3 Enemies (`BP_HollowDrone`)
 One class with variants: melee Hollow (Whisper mesh), **guard** (`Ranged`: Survival body + tactical outfit + AK,
@@ -349,7 +355,14 @@ library (FabToolset can install them) before the project opens cleanly.
 - `playtest_full.py`: reading Max's position in PIE through ActorTools returns zeros after a teleport, and E key
   presses do not reach the game, so lift rides and breaker/counter puzzles are not verified by the script (2026-11-28).
 - The editor viewport captures are dark; judge lighting in PIE or a build.
-- Floating/clipping props: `declip.py` handles most; report leftovers with screenshots.
+- Floating/clipping props: `declip.py` handles most; report leftovers with screenshots. 2026-11-30: beds, desks,
+  cabinets and barriers had been single mesh PARTS (invisible fragments: 'empty rooms', floating desk monitors);
+  `build_floors.KINDS` now uses the complete meshes and centres every prop by its bounds; `furniture_fix.py` repaired
+  the existing levels and `props_pass.py` settles desk items and takes small clutter out of Max's collision.
+- iPad renderer: movable spotlights (the torch) need `r.Mobile.EnableMovableSpotlights` (DefaultEngine.ini); no
+  global illumination on iOS, so MobileLightFix lifts exposure (r.ExposureOffset 2.4) and adds a camera fill light.
+  Not yet verified on the device after the 2026-11-30 changes.
+- Aim assist and swipe-look are compiled and run without errors in PIE but are not tested by hand (PIE input).
 - `read_graph_dsl` loses some literal pins (e.g. Notify messages) — keep scripts as the source of truth.
 - Placeholder pieces still in: storybook prologue art, MetaHumans (Max/Emilia use pack characters), facial animation,
   lip-sync, full adaptive music. See ROADMAP status.

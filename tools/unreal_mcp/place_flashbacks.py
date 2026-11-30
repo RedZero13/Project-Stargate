@@ -142,7 +142,7 @@ def train_set(s):
         elif it['class'].startswith('/Game/'):
             bp = it['class'][:-2] if it['class'].endswith('_C') else it['class']
             a = s.actor(bp.rsplit('.', 1)[0] + '.' + bp.rsplit('.', 1)[1], 'b%d' % i, *args, yaw=r['yaw'])
-            if a and (sc['x'], sc['y'], sc['z']) != (1, 1, 1): call(AT, 'set_actor_transform', {'actor': a, 'transform': {'location': {'x': s.o[0] + args[0], 'y': s.o[1] + args[1], 'z': s.o[2] + args[2]}, 'rotation': r, 'scale': sc}})
+            if a and (sc['x'], sc['y'], sc['z']) != (1, 1, 1): call(AT, 'set_actor_transform', {'actor': a, 'worldspace': True, 'xform': {'location': {'x': s.o[0] + args[0], 'y': s.o[1] + args[1], 'z': s.o[2] + args[2]}, 'rotation': r, 'scale': sc}})
     s.light('Night', 1100, 0, oz + 230, (0.45, 0.6, 1.0), 4.0, 900, scatter=2.0)
     s.fog(5200, 2000, 1000, (0.35, 0.45, 0.6), ext=0.25)
     s.grade(5200, 2000, 1000, (0.8, 0.95, 1.12), (1.05, 1.0, 0.9), sat=0.7, ev=0.3, temp=7600.0)

@@ -164,7 +164,7 @@ def furnish(t, x0, y0, x1, y1, side):
         out.append(('bedside', x1 - 80, back, face))
     elif t == 'suite':
         out += [('bed', cx + 40, by, 90 if side < 0 else 270), ('bedside', cx + 170, back, face), ('booth', x0 + 90, cy + side * 40, 90),
-                ('rtable', x0 + 120, front - side * -40, 0), ('cabinet', x1 - 70, front, 90), ('pot', x1 - 70, back, 0), ('monitor', x0 + 90, back, face)]
+                ('rtable', x0 + 120, front - side * -40, 0), ('cabinet', x1 - 70, front, 90), ('pot', x1 - 70, back, 0), ('monitor', cx + 170, back, face)]   # on the bedside table (2026-11-30: was over nothing)
     elif t == 'opd':
         out += [('desk', cx + 40, back + (-side) * 40, face), ('chair', cx + 40, back + (-side) * 110, face + 180), ('rchair', cx + 40, back + (-side) * 220, face),
                 ('treat', x0 + 100, cy, 90), ('curtain', x0 + 200, cy, 90), ('washstand', x1 - 60, front, 270), ('monitor', cx + 40, back + (-side) * 30, face)]
@@ -175,7 +175,7 @@ def furnish(t, x0, y0, x1, y1, side):
         for i in range(max(1, int(w // 300))):
             tx = x0 + 150 + i * 280
             out += [('rtable', tx, cy, 0), ('rchair', tx - 70, cy, 90), ('rchair', tx + 70, cy, 270)]
-        out += [('shelves', x0 + 120, back, face), ('booth', x1 - 110, back + (-side) * 60, face), ('pot', x1 - 60, front, 0), ('monitor', cx, back, face)]
+        out += [('shelves', x0 + 120, back, face), ('booth', x1 - 110, back + (-side) * 60, face), ('pot', x1 - 60, front, 0), ('desk', cx, back + (-side) * 40, face), ('monitor', cx, back + (-side) * 30, face)]   # TV on a desk (was floating)
     elif t == 'lounge':
         out += [('booth', x0 + 110, back + (-side) * 60, face), ('booth', x1 - 110, back + (-side) * 60, face), ('rtable', cx, cy, 0),
                 ('pot', x0 + 60, front, 0), ('pot', x1 - 60, front, 0), ('shelves', cx, back, face), ('mug', cx, cy, 0)]

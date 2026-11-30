@@ -12,14 +12,17 @@ MATS = dict(MATS, **{k: CM + v + '.' + v for k, v in {'clean_wall': 'M_Clean_Wal
     'clean_ceiling': 'M_Clean_Ceiling', 'clean_yellow': 'M_Clean_Yellow', 'clean_teal': 'M_Clean_Teal', 'clean_rail': 'M_Clean_Rail',
     'led': 'M_LED_Panel', 'led_dim': 'M_LED_Dim', 'window': 'M_LED_Dim'}.items()})
 HH = '/Game/Horror_Hospital/Meshes/'
+# 2026-11-30: bed / cabinet / desk / barrier used to point at single mesh PARTS (_p03 etc.: a 17 cm bed fragment, a 10 cm
+# cabinet knob, a 20 cm drawer) - rooms looked empty and desk monitors floated. Now the complete meshes; their pivots are
+# off-centre, so placement centres every prop on its layout point by its real bounds (TEMPLATE below).
 KINDS = {
-    'bed': 'SM_Bed_01_p03', 'iv': 'SM_IVstand_01_v02', 'stretcher': 'SM_Stretcher_02_v01', 'treat': 'SM_Treatment_Table_06_v01',
+    'bed': 'SM_Bed_01_v03', 'iv': 'SM_IVstand_01_v02', 'stretcher': 'SM_Stretcher_02_v01', 'treat': 'SM_Treatment_Table_06_v01',
     'wheelchair': 'SM_Wheel_Chair_01_v01', 'xray': 'SM_Fluoragrapht_01_v01', 'angio': 'SM_Angiography_Scanner_01_v1',
     'angiomon': 'SM_Angiography_Monitors_01_v1', 'anesth': 'SM_Anesthesia_Machine_01_v01', 'bloodtest': 'SM_Blood_Test_Machine_v01',
     'fume': 'SM_Fume_Cupboard_v02', 'micro': 'SM_Pathology_Microscope_01_v01', 'fridge': 'SM_Fridge_Tall_01_v3', 'rack': 'SM_Rack_06_v01',
     'wastebin': 'SM_Medical_Waste_Bin_02_v01', 'curtain': 'SM_Curtain_01_v5', 'bedside': 'SM_Bedside_Table_04_p01',
-    'cabinet': 'SM_Cabinet_01_p3', 'desk': 'SM_Desk_01_p02', 'chair': 'SM_Office_Chair_01_v01', 'monitor': 'SM_Computer_Monitor_01_v01',
-    'barrier': 'SM_Medical_Barrier_01_p02', 'dentist': 'SM_Dentist_Chair_01_v01', 'scanmon': 'SM_Scanner_Monitor_01_v1',
+    'cabinet': 'SM_Cabinet_01_v1', 'desk': 'SM_Desk_01_v01', 'chair': 'SM_Office_Chair_01_v01', 'monitor': 'SM_Computer_Monitor_01_v01',
+    'barrier': 'SM_Medical_Barrier_01_v01', 'dentist': 'SM_Dentist_Chair_01_v01', 'scanmon': 'SM_Scanner_Monitor_01_v1',
     'beddev': 'SM_Bed_Devices_01_v01', 'bloodcab': 'SM_Blood_Cabinet_01_v01', 'cam': 'SM_Security_Cam_01_v01', 'lift': 'SM_Lift_02_p02', 'liftframe': 'SM_Lift_01_p01', 'toilet': 'SM_Toilet_01_v1', 'sink': 'SM_Washstand_01_v1', 'mirror': 'SM_Mirror_01_v1', 'box3': 'SM_Box_01_v01', 'cart': 'R:SM_UtilityCart', 'micro2': 'SM_Pathology_Microscope_01_v01', 'liftdoorL': 'SM_Lift_01_p02', 'liftdoorR': 'SM_Lift_01_p03',
     'reception': 'SM_Reception_02_v01', 'bench': 'SM_Bench_01_v01', 'disinf': 'SM_Disinfector_03_v01', 'cylinder': 'SM_Cylinder_01_v01',
     'tray': 'SM_Tray_02_v02', 'washstand': 'SM_Washstand_02_v1',
@@ -30,7 +33,7 @@ KINDS = {
     'entrance': 'SM_Door_04_v01',
     'sign_nursery': 'SM_Sign_Text_Nursery', 'sign_lab': 'SM_Sign_Text_Laboratory', 'sign_reception': 'SM_Sign_Text_Reception',
 }
-ON_DESK = {'monitor', 'micro'}          # sit on a desk (75 cm) instead of the floor
+ON_DESK = {'monitor', 'micro'}          # sit on a desk (SM_Desk_01_v01 top at 91 cm) instead of the floor
 WALL = {'cam'}                          # mounted high
 MIRROR = {'mirror'}                     # over the sinks
 TEMPLATE = r'''
@@ -72,7 +75,9 @@ def run():
                 "xform": {"location": {"x": f["x"], "y": f["y"], "z": f["z"] + 200}, "rotation": {"pitch": 0, "yaw": f["yaw"], "roll": 0}}})["returnValue"]
             bb = T("editor_toolset.toolsets.actor.ActorTools.get_actor_bounds", {"actor": a})["returnValue"]
             dz = f["z"] + f["lift"] - bb["min"]["z"]
-            T("editor_toolset.toolsets.actor.ActorTools.set_actor_transform", {"actor": a, "xform": {"location": {"x": f["x"], "y": f["y"], "z": f["z"] + 200 + dz},
+            ddx = f["x"] - (bb["min"]["x"] + bb["max"]["x"]) / 2; ddy = f["y"] - (bb["min"]["y"] + bb["max"]["y"]) / 2   # centre on the layout point
+            if f["kind"] in ("liftframe", "liftdoorL", "liftdoorR", "lift", "entrance", "clinicstair", "sconce", "mirror", "cam") or f["kind"].startswith("sign"): ddx = ddy = 0.0
+            T("editor_toolset.toolsets.actor.ActorTools.set_actor_transform", {"actor": a, "xform": {"location": {"x": f["x"] + ddx, "y": f["y"] + ddy, "z": f["z"] + 200 + dz},
                 "rotation": {"pitch": 0, "yaw": f["yaw"], "roll": 0}}, "worldspace": True})
             tagit(a, "Props", "%%s_%%s_%%d" %% (LABEL, f["kind"], i)); n += 1
         except Exception as e:
@@ -88,10 +93,10 @@ def floor_data(d, fl):
     for f in d['furnish']:
         if f['z'] != z: continue
         k = f['kind']
-        lift = 75 if k in ON_DESK else 230 if k in WALL else 115 if k in MIRROR else f.get('dz', 0)   # 'dz': height above the floor (signs, sconces)
+        lift = 91 if k in ON_DESK else 230 if k in WALL else 115 if k in MIRROR else f.get('dz', 0)   # 'dz': height above the floor (signs, sconces)
         mk = KINDS[k]
         mesh = ('/Game/RestaurantScene/Meshes/%s.%s' % (mk[2:], mk[2:])) if mk.startswith('R:') else ('/Game/HollowKin/Props/%s.%s' % (mk[2:], mk[2:])) if mk.startswith('K:') else HH + mk + '.' + mk
-        g = dict(f, mesh=mesh, lift=(75 if k == 'mug' else lift))
+        g = dict(f, mesh=mesh, lift=(80 if k == 'mug' else lift))
         if k.startswith('sign'):
             g['lift'] = 0; g['z'] = f['z']        # signs keep their own height (z already +250 in the layout)
         furn.append(g)
