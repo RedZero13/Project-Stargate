@@ -1,7 +1,9 @@
 """iPad touch controls (redesigned 2026-11-28): WBP_TouchHUD.
-- Move / look: the virtual sticks of TI_HollowKin (touch_sticks.py), bottom-left and bottom-right corners.
-- Action buttons: round, semi-transparent, teal ring, grouped above the right stick for the right thumb:
-  FIRE (large), AIM, RELOAD, USE, JUMP - all outside the right stick's touch zone.
+- Move: the floating stick of TI_HollowKin (touch_sticks.py), lower-left. Look: swipe on the right side (touch_look.py).
+- Action buttons (2026-11-30, after the right stick was dropped): an arc in the bottom-right corner around the resting
+  right thumb - FIRE (large) in the corner, AIM to its left, RELOAD above, USE above-left, JUMP further left. Each
+  button is at least its own radius + 25 apart from the next so a thumb never hits two; the ammo ring moved up
+  under the pills on iOS (touch_layout.py).
 - Small pills along the top right: TORCH, BAG, MAP, PAUSE.
 Buttons fire on touch-down and never take focus. BP_Max.AddTouchHUD (tutorials.py) adds this widget and activates the
 sticks, only on iOS. Re-runnable (deletes and rebuilds the widget)."""
@@ -33,13 +35,11 @@ def style(fill_a, ring_a, round_=True):
     return {'normal': b(PANEL, fill_a), 'hovered': b(PANEL, fill_a), 'pressed': b(TEAL, 0.55), 'disabled': b(PANEL, fill_a),
             'normalPadding': {'left': 0, 'top': 0, 'right': 0, 'bottom': 0}, 'pressedPadding': {'left': 0, 'top': 0, 'right': 0, 'bottom': 0}}
 # name, label, action, anchor (x,y), offset of the button centre from the anchor, size (w,h), round, font size
-# Layout (anchor bottom-right unless noted): the right stick owns x -380..-80, y -380..-80 (touch_sticks.py), so every
-# button sits outside that square. FIRE above it, RELOAD above-right, AIM above-left, USE and JUMP to its left.
-BTN = [('TFire', 'FIRE', '(Class|BPMax|FirePistol :self m)', (1, 1), (-235, -520), (170, 170), True, 26),
-       ('TAim', 'AIM', '(Class|BPMax|SetAiming :self m :bAiming (not (Class|BPMax|GetAiming :self m)))', (1, 1), (-465, -485), (125, 125), True, 21),
-       ('TReload', 'RELOAD', '(Class|BPMax|ReloadPistol :self m)', (1, 1), (-80, -655), (105, 105), True, 16),
-       ('TUse', 'USE', '(Class|BPMax|Interact :self m)', (1, 1), (-505, -255), (125, 125), True, 22),
-       ('TJump', 'JUMP', '(Character|Jump :self m)', (1, 1), (-505, -100), (115, 100), True, 19),
+BTN = [('TFire', 'FIRE', '(Class|BPMax|FirePistol :self m)', (1, 1), (-190, -215), (180, 180), True, 26),
+       ('TAim', 'AIM', '(Class|BPMax|SetAiming :self m :bAiming (not (Class|BPMax|GetAiming :self m)))', (1, 1), (-425, -160), (130, 130), True, 21),
+       ('TReload', 'RELOAD', '(Class|BPMax|ReloadPistol :self m)', (1, 1), (-150, -455), (110, 110), True, 16),
+       ('TUse', 'USE', '(Class|BPMax|Interact :self m)', (1, 1), (-395, -385), (128, 128), True, 22),
+       ('TJump', 'JUMP', '(Character|Jump :self m)', (1, 1), (-625, -115), (112, 112), True, 19),
        ('TTorch', 'TORCH', '(Class|BPMax|ToggleFlashlight :self m)', (1, 0), (-470, 60), (120, 56), False, 17),
        ('TBag', 'BAG', '(Class|BPMax|OpenCaseItems :self m)', (1, 0), (-340, 60), (110, 56), False, 17),
        ('TMap', 'MAP', '(Class|BPMax|OpenMap :self m)', (1, 0), (-215, 60), (110, 56), False, 17),

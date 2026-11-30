@@ -125,7 +125,7 @@ fn(MAX, 'TutorialTick', '''(fn TutorialTick ()
     %s))''' % (NEAR('BP_Door', 'Floors'), NEAR('BP_Breaker', 'Floors'), NEAR('BP_Dial', 'Floors'), NEAR('BP_Choice', 'Interactables'), chain))
 # iPad: the iOS device profile has no global illumination (r.DynamicGlobalIlluminationMethod=0), so anything not hit
 # directly by a lamp is black. Compensate: exposure offset + a soft shadowless fill light riding on the camera.
-EXPO, FILL_I, FILL_R = 1.6, 900.0, 1400.0
+EXPO, FILL_I, FILL_R = 2.4, 2600.0, 1900.0   # 2026-11-30: still too dark on the iPad (was 1.6 / 900 / 1400)
 fn(MAX, 'MobileLightFix', '''(fn MobileLightFix ()
   (Development|ExecuteConsoleCommand :Command "r.ExposureOffset %s")
   (bind cam (Utilities|Casting|CastToSceneComponent (Actor|GetComponentByClass :ComponentClass "/Script/Engine.CameraComponent")))
@@ -141,6 +141,10 @@ fn(MAX, 'AddTouchHUD', '''(fn AddTouchHUD ()
     (UserInterface|Viewport|AddToViewport (UserInterface|CreateWidget "/Game/HollowKin/UI/HUD/WBP_TouchHUD.WBP_TouchHUD_C" (Game|GetPlayerController 0)) 5)
     (Game|Player|ActivateTouchInterface :self (Game|GetPlayerController 0) :NewTouchInterface "/Game/HollowKin/UI/Touch/TI_HollowKin.TI_HollowKin")
     (CallFunction|MobileLightFix)
+    (Variables|Default|SetLookFinger -1)
+    (Utilities|Time|SetTimerbyFunctionName :Object self :FunctionName "TouchLook" :Time 0.008 :bLooping true)
+    (Utilities|IsValid (Variables|Default|GetScreenFXRef)
+      (:"Is Valid" (Class|WBPScreenFX|TouchLayout :self (Variables|Default|GetScreenFXRef))))
     (else
       (Variables|Default|SetNextTutT (+ (Utilities|Time|GetGameTimeinSeconds) 4.0))
       (Utilities|Time|SetTimerbyFunctionName :Object self :FunctionName "TutorialTick" :Time 1.0 :bLooping true))))''')
