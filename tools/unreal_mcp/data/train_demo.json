@@ -1,0 +1,7796 @@
+[
+ {
+  "label": "Floor",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 5.99560546875,
+    "y": 0,
+    "z": -243
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 0,
+    "roll": 0
+   },
+   "scale": {
+    "x": 4.83419942855835,
+    "y": -3.4672627449035645,
+    "z": -1.3342005014419556
+   }
+  },
+  "mesh": "/Engine/MapTemplates/SM_Template_Map_Floor.SM_Template_Map_Floor",
+  "mats": [
+   "/Game/SubwayTrain/Materials/Masters/MM_Basic_Gray.MM_Basic_Gray"
+  ]
+ },
+ {
+  "label": "endwall_2",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -900,
+    "y": 139.90805053710938,
+    "z": -41.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 89.9996795654297,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_int_wall_end_01.SM_int_wall_end_01",
+  "mats": [
+   "None",
+   "/Game/SubwayTrain/Materials/Instances/MI_Metal_02.MI_Metal_02",
+   "None"
+  ]
+ },
+ {
+  "label": "chair_22",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 200,
+    "y": -110.09194946289062,
+    "z": -46.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 90.00021362304688,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_chair_01b.SM_chair_01b",
+  "mats": []
+ },
+ {
+  "label": "chair_01",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 450,
+    "y": 139.90805053710938,
+    "z": -46.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 0,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_chair_01a.SM_chair_01a",
+  "mats": []
+ },
+ {
+  "label": "chair_2",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 400,
+    "y": 139.90805053710938,
+    "z": -46.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 0,
+    "roll": -0.6125093698501587
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_chair_01b.SM_chair_01b",
+  "mats": []
+ },
+ {
+  "label": "chair_3",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 350,
+    "y": 139.90805053710938,
+    "z": -46.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 0,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_chair_01a.SM_chair_01a",
+  "mats": []
+ },
+ {
+  "label": "chair_10",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 750,
+    "y": 139.90805053710938,
+    "z": -46.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 0,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_chair_01b.SM_chair_01b",
+  "mats": []
+ },
+ {
+  "label": "chair_11",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 700,
+    "y": 139.90805053710938,
+    "z": -46.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 0,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_chair_01a.SM_chair_01a",
+  "mats": []
+ },
+ {
+  "label": "chair_12",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 650,
+    "y": 139.90805053710938,
+    "z": -46.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 0,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_chair_01a.SM_chair_01a",
+  "mats": []
+ },
+ {
+  "label": "chair_13",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 650,
+    "y": -160.09146118164062,
+    "z": -46.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 179.9999542236328,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_chair_01b.SM_chair_01b",
+  "mats": []
+ },
+ {
+  "label": "chair_16",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 600,
+    "y": -160.09146118164062,
+    "z": -46.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 179.9999542236328,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_chair_01b.SM_chair_01b",
+  "mats": []
+ },
+ {
+  "label": "chair_17",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 100,
+    "y": 139.90805053710938,
+    "z": -46.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 0,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_chair_01a.SM_chair_01a",
+  "mats": []
+ },
+ {
+  "label": "chair_18",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 50,
+    "y": 139.90805053710938,
+    "z": -46.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 0,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_chair_01a.SM_chair_01a",
+  "mats": []
+ },
+ {
+  "label": "chair_25",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 300.00018310546875,
+    "y": -160.09230041503906,
+    "z": -46.488975524902344
+   },
+   "rotation": {
+    "pitch": -0.17926025390624997,
+    "yaw": -179.9996337890625,
+    "roll": -0.690338134765625
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_chair_01b.SM_chair_01b",
+  "mats": []
+ },
+ {
+  "label": "chair_26",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 350,
+    "y": -160.09194946289062,
+    "z": -46.332550048828125
+   },
+   "rotation": {
+    "pitch": -0.17925830185413355,
+    "yaw": -179.9996337890625,
+    "roll": -0.6903371810913085
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_chair_01a.SM_chair_01a",
+  "mats": []
+ },
+ {
+  "label": "chair_27",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 400,
+    "y": -160.09194946289062,
+    "z": -46.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 179.9999542236328,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_chair_01a.SM_chair_01a",
+  "mats": []
+ },
+ {
+  "label": "chair_28",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -151.9489288330078,
+    "y": 140.09243774414062,
+    "z": -46.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 0,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_chair_01a.SM_chair_01a",
+  "mats": []
+ },
+ {
+  "label": "chair_30",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -251.30697631835938,
+    "y": 140.09243774414062,
+    "z": -46.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 0,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_chair_01a.SM_chair_01a",
+  "mats": []
+ },
+ {
+  "label": "chair_34",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -800,
+    "y": 139.90805053710938,
+    "z": -46.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 0,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_chair_01a.SM_chair_01a",
+  "mats": []
+ },
+ {
+  "label": "chair_37",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -850,
+    "y": -160.09194946289062,
+    "z": -46.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -179.9999237060547,
+    "roll": -0.10393088310956956
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_chair_01a.SM_chair_01a",
+  "mats": []
+ },
+ {
+  "label": "chair_41",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -249.11428833007812,
+    "y": -159.2566680908203,
+    "z": -46.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -179.9999237060547,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_chair_01a.SM_chair_01a",
+  "mats": []
+ },
+ {
+  "label": "chair_44",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -400.0001220703125,
+    "y": -110.09194946289062,
+    "z": -46.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 89.99987030029297,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_chair_01b.SM_chair_01b",
+  "mats": []
+ },
+ {
+  "label": "chair_45",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -400,
+    "y": -60.09194564819336,
+    "z": -46.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 89.99987030029297,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_chair_01a.SM_chair_01a",
+  "mats": []
+ },
+ {
+  "label": "chair_48",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -400.0001220703125,
+    "y": 89.90805053710938,
+    "z": -46.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 89.99987030029297,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_chair_01a.SM_chair_01a",
+  "mats": []
+ },
+ {
+  "label": "chair_49",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -400,
+    "y": 139.90805053710938,
+    "z": -46.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 89.99987030029297,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_chair_01b.SM_chair_01b",
+  "mats": []
+ },
+ {
+  "label": "chair_51",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -400,
+    "y": 39.90805435180664,
+    "z": -46.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -89.99984741210938,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_chair_01a.SM_chair_01a",
+  "mats": []
+ },
+ {
+  "label": "chair_52",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 800,
+    "y": -160.09197998046875,
+    "z": -46.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -89.99984741210938,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_chair_01a.SM_chair_01a",
+  "mats": []
+ },
+ {
+  "label": "chair_53",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 800,
+    "y": -110.09194946289062,
+    "z": -46.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -89.99984741210938,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_chair_01a.SM_chair_01a",
+  "mats": []
+ },
+ {
+  "label": "chair_42",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -200,
+    "y": -159.2566680908203,
+    "z": -46.332550048828125
+   },
+   "rotation": {
+    "pitch": 0.7060980796813966,
+    "yaw": -179.99989318847656,
+    "roll": 1.1957311016885799e-06
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_chair_01b.SM_chair_01b",
+  "mats": []
+ },
+ {
+  "label": "chair_43",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -299.1142883300781,
+    "y": -159.2566680908203,
+    "z": -46.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -179.9999237060547,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_chair_01b.SM_chair_01b",
+  "mats": []
+ },
+ {
+  "label": "chair_21",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 199.9998779296875,
+    "y": -60.09194564819336,
+    "z": -46.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 90.00021362304688,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_chair_01a.SM_chair_01a",
+  "mats": []
+ },
+ {
+  "label": "chair_5",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 199.9998779296875,
+    "y": 39.90805435180664,
+    "z": -46.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -90.00006103515625,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_chair_01a.SM_chair_01a",
+  "mats": []
+ },
+ {
+  "label": "chair_8",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 199.9998779296875,
+    "y": 89.90805053710938,
+    "z": -46.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 90.00021362304688,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_chair_01b.SM_chair_01b",
+  "mats": []
+ },
+ {
+  "label": "chair_7",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 199.999755859375,
+    "y": 139.90805053710938,
+    "z": -46.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 90.00021362304688,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_chair_01b.SM_chair_01b",
+  "mats": []
+ },
+ {
+  "label": "chair_29",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -201.7351837158203,
+    "y": 140.09243774414062,
+    "z": -46.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 0,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_chair_01b.SM_chair_01b",
+  "mats": []
+ },
+ {
+  "label": "chair_6",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 200,
+    "y": 89.90805053710938,
+    "z": -46.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -90.00006103515625,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_chair_01b.SM_chair_01b",
+  "mats": []
+ },
+ {
+  "label": "chair_31",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -500,
+    "y": 139.90805053710938,
+    "z": -46.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 0,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_chair_01a.SM_chair_01a",
+  "mats": []
+ },
+ {
+  "label": "chair_32",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -550,
+    "y": 139.90805053710938,
+    "z": -46.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 0,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_chair_01b.SM_chair_01b",
+  "mats": []
+ },
+ {
+  "label": "chair_35",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -850,
+    "y": 139.90805053710938,
+    "z": -46.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 0,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_chair_01b.SM_chair_01b",
+  "mats": []
+ },
+ {
+  "label": "chair_33",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -750,
+    "y": 139.90805053710938,
+    "z": -46.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 0,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_chair_01b.SM_chair_01b",
+  "mats": []
+ },
+ {
+  "label": "chair_38",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -800,
+    "y": -160.09194946289062,
+    "z": -46.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -179.9999237060547,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_chair_01b.SM_chair_01b",
+  "mats": []
+ },
+ {
+  "label": "chair_36",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -900.0001220703125,
+    "y": -160.09243774414062,
+    "z": -46.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -179.9999237060547,
+    "roll": -0.6052550077438356
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_chair_01b.SM_chair_01b",
+  "mats": []
+ },
+ {
+  "label": "wall_window_200_18",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 600,
+    "y": 139.90805053710938,
+    "z": -41.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 0.00013299999409355223,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_int_floor_300_01.SM_int_floor_300_01",
+  "mats": []
+ },
+ {
+  "label": "wall_window_200_19",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 300,
+    "y": 139.90805053710938,
+    "z": -41.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 0.00013299999409355223,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_int_floor_300_01.SM_int_floor_300_01",
+  "mats": []
+ },
+ {
+  "label": "wall_window_200_20",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 0,
+    "y": 139.90805053710938,
+    "z": -41.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 0.00013299999409355223,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_int_floor_300_01.SM_int_floor_300_01",
+  "mats": []
+ },
+ {
+  "label": "wall_window_200_32",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -300,
+    "y": 139.90805053710938,
+    "z": -41.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 0.00013299999409355223,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_int_floor_300_01.SM_int_floor_300_01",
+  "mats": []
+ },
+ {
+  "label": "wall_window_200_51",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -600,
+    "y": 139.90805053710938,
+    "z": -41.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 0.00013299999409355223,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_int_floor_300_01.SM_int_floor_300_01",
+  "mats": []
+ },
+ {
+  "label": "wall_window_200_7",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 499,
+    "y": 115,
+    "z": 209
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 0.00013299999409355223,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_int_ceiling_300_01.SM_int_ceiling_300_01",
+  "mats": []
+ },
+ {
+  "label": "wall_window_200_23",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 199,
+    "y": 115,
+    "z": 209
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 0.00013299999409355223,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_int_ceiling_300_01.SM_int_ceiling_300_01",
+  "mats": []
+ },
+ {
+  "label": "wall_window_200_47",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -401,
+    "y": 115,
+    "z": 209
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 0.00013299999409355223,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_int_ceiling_300_01.SM_int_ceiling_300_01",
+  "mats": []
+ },
+ {
+  "label": "wallposter_01",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -300,
+    "y": -160.09194946289062,
+    "z": -41.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -179.9998779296875,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Props/SM_wallposter_01.SM_wallposter_01",
+  "mats": [
+   "/Game/SubwayTrain/Materials/Instances/MI_Ads_02c.MI_Ads_02c",
+   "None"
+  ]
+ },
+ {
+  "label": "wallposter_2",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 300,
+    "y": -160.09194946289062,
+    "z": -41.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -179.9998779296875,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Props/SM_wallposter_01.SM_wallposter_01",
+  "mats": [
+   "None",
+   "None",
+   "None"
+  ]
+ },
+ {
+  "label": "wallposter_3",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -150,
+    "y": 139.90805053710938,
+    "z": -41.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 0.0006820000126026572,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Props/SM_wallposter_01.SM_wallposter_01",
+  "mats": [
+   "/Game/SubwayTrain/Materials/Instances/MI_Ads_02b.MI_Ads_02b",
+   "None"
+  ]
+ },
+ {
+  "label": "wall_window_200_70",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -900,
+    "y": 124.90805053710938,
+    "z": -41.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -0.00024414062499999995,
+    "roll": 0
+   },
+   "scale": {
+    "x": 0.1636659950017929,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_wall_end_01.SM_wall_end_01",
+  "mats": []
+ },
+ {
+  "label": "wallposter_4",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 450,
+    "y": 139.90805053710938,
+    "z": -41.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 0.0006820000126026572,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Props/SM_wallposter_01.SM_wallposter_01",
+  "mats": [
+   "/Game/SubwayTrain/Materials/Instances/MI_Ads_02d.MI_Ads_02d",
+   "None"
+  ]
+ },
+ {
+  "label": "wallposter_5",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 755,
+    "y": 139.90805053710938,
+    "z": -41.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 0.0006820000126026572,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Props/SM_wallposter_01.SM_wallposter_01",
+  "mats": [
+   "/Game/SubwayTrain/Materials/Instances/MI_Ads_02a.MI_Ads_02a",
+   "None"
+  ]
+ },
+ {
+  "label": "wall_speaker_01",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 34.31890869140625,
+    "y": 137.1917724609375,
+    "z": 103.73713684082031
+   },
+   "rotation": {
+    "pitch": 1.400000019202707e-05,
+    "yaw": 4.0999999328050756e-05,
+    "roll": -3.7270507812499996
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Props/SM_wall_speaker_01.SM_wall_speaker_01",
+  "mats": []
+ },
+ {
+  "label": "wall_speaker_3",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 250,
+    "y": 64.90805053710938,
+    "z": 208.66744995117188
+   },
+   "rotation": {
+    "pitch": -0.00079345703125,
+    "yaw": -179.9999542236328,
+    "roll": -179.9999542236328
+   },
+   "scale": {
+    "x": 1.2845410108566284,
+    "y": 1.2845410108566284,
+    "z": 1.2845410108566284
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Props/SM_wall_speaker_02.SM_wall_speaker_02",
+  "mats": []
+ },
+ {
+  "label": "wall_speaker_6",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 645,
+    "y": -85.09194946289062,
+    "z": 208.66744995117188
+   },
+   "rotation": {
+    "pitch": -0.00079345703125,
+    "yaw": -179.9999542236328,
+    "roll": -179.9999542236328
+   },
+   "scale": {
+    "x": 1.2845410108566284,
+    "y": 1.2845410108566284,
+    "z": 1.2845410108566284
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Props/SM_wall_speaker_02.SM_wall_speaker_02",
+  "mats": []
+ },
+ {
+  "label": "endwall_01",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 800,
+    "y": -160.09194946289062,
+    "z": -41.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -90.00006103515625,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_int_wall_end_01.SM_int_wall_end_01",
+  "mats": [
+   "None",
+   "/Game/SubwayTrain/Materials/Instances/MI_Metal_02.MI_Metal_02"
+  ]
+ },
+ {
+  "label": "wall_corner_01",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 750.00048828125,
+    "y": 140.01846313476562,
+    "z": -41.33251953125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -89.99999999999999,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_wall_corner_01.SM_wall_corner_01",
+  "mats": []
+ },
+ {
+  "label": "wall_corner_3",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -900.0601196289062,
+    "y": 139.94076538085938,
+    "z": -41.33251953125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 0,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_wall_corner_01.SM_wall_corner_01",
+  "mats": []
+ },
+ {
+  "label": "wallposter_6",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -750.6685791015625,
+    "y": 139.90777587890625,
+    "z": -41.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 0.0006820000126026572,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Props/SM_wallposter_01.SM_wallposter_01",
+  "mats": [
+   "/Game/SubwayTrain/Materials/Instances/MI_Ads_02c.MI_Ads_02c",
+   "None"
+  ]
+ },
+ {
+  "label": "glassposter_3",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -899.8665771484375,
+    "y": 51.70869064331055,
+    "z": 169.4442596435547
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 89.99988555908203,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Props/SM_wall_speaker_03.SM_wall_speaker_03",
+  "mats": []
+ },
+ {
+  "label": "glassposter_01",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 749.8182373046875,
+    "y": 68.91404724121094,
+    "z": 93.55708312988281
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -90.00012207031249,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Props/SM_wallposter_03.SM_wallposter_03",
+  "mats": []
+ },
+ {
+  "label": "glassposter_2",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -899.8665771484375,
+    "y": 107.73162841796875,
+    "z": 81.04078674316406
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 89.99988555908203,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Props/SM_wallposter_03.SM_wallposter_03",
+  "mats": []
+ },
+ {
+  "label": "wall_window_200_40",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -750.5415649414062,
+    "y": 129.90745544433594,
+    "z": 183.66744995117188
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -0.00024414062499999995,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_int_wall_curverdmarquee_150_01.SM_int_wall_curverdmarquee_150_01",
+  "mats": [
+   "None",
+   "/Game/SubwayTrain/Materials/Instances/MI_Ads_01e.MI_Ads_01e"
+  ]
+ },
+ {
+  "label": "pole_16",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 75.000244140625,
+    "y": 19.90732192993164,
+    "z": -41.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -0.00045776367187499995,
+    "roll": 0
+   },
+   "scale": {
+    "x": -1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_pole_01.SM_pole_01",
+  "mats": []
+ },
+ {
+  "label": "pole_14",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -599.999755859375,
+    "y": 19.90732192993164,
+    "z": -41.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -0.00045776367187499995,
+    "roll": 0
+   },
+   "scale": {
+    "x": -1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_pole_01.SM_pole_01",
+  "mats": []
+ },
+ {
+  "label": "pole_17",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 410.000244140625,
+    "y": -40.09267807006836,
+    "z": -41.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -0.00045776367187499995,
+    "roll": 0
+   },
+   "scale": {
+    "x": -1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_pole_01.SM_pole_01",
+  "mats": []
+ },
+ {
+  "label": "chair_metalring_01",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 200,
+    "y": 49.90805435180664,
+    "z": -46.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 90.00000762939452,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_chair_metalring_01.SM_chair_metalring_01",
+  "mats": []
+ },
+ {
+  "label": "chair_metalring_2",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 200,
+    "y": -150.09194946289062,
+    "z": -46.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 90.00000762939452,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_chair_metalring_01.SM_chair_metalring_01",
+  "mats": []
+ },
+ {
+  "label": "chair_metalring_3",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -400,
+    "y": 49.90805435180664,
+    "z": -46.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 90.00000762939452,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_chair_metalring_01.SM_chair_metalring_01",
+  "mats": [
+   "/Game/SubwayTrain/Materials/Instances/MI_Metal_02.MI_Metal_02"
+  ]
+ },
+ {
+  "label": "wallposter_02",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -900,
+    "y": -60.09194564819336,
+    "z": 72.66744995117188
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 89.99974822998047,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Props/SM_wallposter_02.SM_wallposter_02",
+  "mats": []
+ },
+ {
+  "label": "chair_24",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 50,
+    "y": -160.09194946289062,
+    "z": -46.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 179.9999542236328,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_chair_01a.SM_chair_01a",
+  "mats": []
+ },
+ {
+  "label": "chair_40",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -550,
+    "y": -160.09194946289062,
+    "z": -46.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -179.9999237060547,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_chair_01a.SM_chair_01a",
+  "mats": []
+ },
+ {
+  "label": "chair_50",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -400.0001220703125,
+    "y": 89.90805053710938,
+    "z": -46.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -89.99984741210938,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_chair_01b.SM_chair_01b",
+  "mats": []
+ },
+ {
+  "label": "chair_20",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 199.9998779296875,
+    "y": -110.09194946289062,
+    "z": -46.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -90.00006103515625,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_chair_01b.SM_chair_01b",
+  "mats": []
+ },
+ {
+  "label": "chair_19",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 199.999755859375,
+    "y": -160.09194946289062,
+    "z": -46.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -90.00006103515625,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_chair_01b.SM_chair_01b",
+  "mats": []
+ },
+ {
+  "label": "chair_23",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -6.103515625e-05,
+    "y": -160.09194946289062,
+    "z": -46.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 179.9999542236328,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_chair_01b.SM_chair_01b",
+  "mats": []
+ },
+ {
+  "label": "chair_39",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -600,
+    "y": -160.09194946289062,
+    "z": -46.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -179.9999237060547,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_chair_01b.SM_chair_01b",
+  "mats": []
+ },
+ {
+  "label": "chair_47",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -400,
+    "y": -160.09194946289062,
+    "z": -46.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -89.99984741210938,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_chair_01b.SM_chair_01b",
+  "mats": []
+ },
+ {
+  "label": "chair_46",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -400.0001220703125,
+    "y": -110.09194946289062,
+    "z": -46.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -89.99984741210938,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_chair_01b.SM_chair_01b",
+  "mats": []
+ },
+ {
+  "label": "plane_01",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -475,
+    "y": -120.09194946289062,
+    "z": -41.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 90.0000228881836,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Misc/SM_polyplane_01.SM_polyplane_01",
+  "mats": [
+   "/Game/SubwayTrain/Materials/Instances/MI_Panel_01.MI_Panel_01"
+  ]
+ },
+ {
+  "label": "plane_2",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 715.5504150390625,
+    "y": -99.35289001464844,
+    "z": -41.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -179.99996948242188,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1.0082371234893799,
+    "y": 1.0082371234893799,
+    "z": 1.0082371234893799
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Misc/SM_polyplane_01.SM_polyplane_01",
+  "mats": [
+   "/Game/SubwayTrain/Materials/Instances/MI_Panel_01.MI_Panel_01"
+  ]
+ },
+ {
+  "label": "wall_speaker_2",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 22.84442138671875,
+    "y": 134.05856323242188,
+    "z": 147.6968536376953
+   },
+   "rotation": {
+    "pitch": 1.400000019202707e-05,
+    "yaw": 4.0999999328050756e-05,
+    "roll": -3.7270507812499996
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Props/SM_wall_light_01.SM_wall_light_01",
+  "mats": []
+ },
+ {
+  "label": "wall_speaker_4",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -560,
+    "y": -85.09194946289062,
+    "z": 208.66744995117188
+   },
+   "rotation": {
+    "pitch": -0.00079345703125,
+    "yaw": -179.9999542236328,
+    "roll": -179.9999542236328
+   },
+   "scale": {
+    "x": 1.2845410108566284,
+    "y": 1.2845410108566284,
+    "z": 1.2845410108566284
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Props/SM_wall_speaker_02.SM_wall_speaker_02",
+  "mats": []
+ },
+ {
+  "label": "wall_speaker_5",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -355,
+    "y": 64.90805053710938,
+    "z": 208.66744995117188
+   },
+   "rotation": {
+    "pitch": -0.00079345703125,
+    "yaw": -179.9999542236328,
+    "roll": -179.9999542236328
+   },
+   "scale": {
+    "x": 1.2845410108566284,
+    "y": 1.2845410108566284,
+    "z": 1.2845410108566284
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Props/SM_wall_speaker_02.SM_wall_speaker_02",
+  "mats": []
+ },
+ {
+  "label": "chair_metalring_4",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -400,
+    "y": -150.09194946289062,
+    "z": -46.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 90.00000762939452,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_chair_metalring_01.SM_chair_metalring_01",
+  "mats": []
+ },
+ {
+  "label": "wall_window_200_11",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 199.00006103515625,
+    "y": -135,
+    "z": 209
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -179.99989318847656,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_int_ceiling_300_01.SM_int_ceiling_300_01",
+  "mats": []
+ },
+ {
+  "label": "wall_window_200_24",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -100.99993896484375,
+    "y": -135,
+    "z": 209
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -179.99989318847656,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_int_ceiling_300_01.SM_int_ceiling_300_01",
+  "mats": []
+ },
+ {
+  "label": "wall_window_200_43",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -400.99993896484375,
+    "y": -135,
+    "z": 209
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -179.99989318847656,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_int_ceiling_300_01.SM_int_ceiling_300_01",
+  "mats": []
+ },
+ {
+  "label": "wall_window_200_42",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -101,
+    "y": 115,
+    "z": 209
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 0.00013299999409355223,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_int_ceiling_300_01.SM_int_ceiling_300_01",
+  "mats": []
+ },
+ {
+  "label": "wall_window_200_48",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -701,
+    "y": -135,
+    "z": 209
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -179.99989318847656,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_int_ceiling_300_01.SM_int_ceiling_300_01",
+  "mats": []
+ },
+ {
+  "label": "wall_speaker_02",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 45,
+    "y": -85.09194946289062,
+    "z": 208.66744995117188
+   },
+   "rotation": {
+    "pitch": -0.00079345703125,
+    "yaw": -179.9999542236328,
+    "roll": -179.9999542236328
+   },
+   "scale": {
+    "x": 1.2845410108566284,
+    "y": 1.2845410108566284,
+    "z": 1.2845410108566284
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Props/SM_wall_speaker_02.SM_wall_speaker_02",
+  "mats": []
+ },
+ {
+  "label": "MI_Decal_Donotholdthedoor5",
+  "class": "/Script/Engine.DecalActor",
+  "xf": {
+   "location": {
+    "x": -898,
+    "y": 48.61558532714844,
+    "z": 113.94686889648438
+   },
+   "rotation": {
+    "pitch": 0.0004579999949783086,
+    "yaw": 179.99964904785156,
+    "roll": 89.99981689453125
+   },
+   "scale": {
+    "x": 0.03254200145602226,
+    "y": 0.045848000794649124,
+    "z": 0.045506998896598816
+   }
+  },
+  "decal": "/Game/SubwayTrain/Materials/Instances_Decals/MI_Decal_Noexit.MI_Decal_Noexit",
+  "size": {
+   "x": 128,
+   "y": 256,
+   "z": 256
+  }
+ },
+ {
+  "label": "MI_Decal_Nosmoking",
+  "class": "/Script/Engine.DecalActor",
+  "xf": {
+   "location": {
+    "x": 16,
+    "y": -150.09194946289062,
+    "z": 131.66744995117188
+   },
+   "rotation": {
+    "pitch": -0.0006103515625002992,
+    "yaw": -89.99975585937501,
+    "roll": 89.9998779296875
+   },
+   "scale": {
+    "x": 0.08102100342512131,
+    "y": 0.029961999505758286,
+    "z": 0.029364999383687973
+   }
+  },
+  "decal": "/Game/SubwayTrain/Materials/Instances_Decals/MI_Decal_Nosmoking.MI_Decal_Nosmoking",
+  "size": {
+   "x": 128,
+   "y": 256,
+   "z": 256
+  }
+ },
+ {
+  "label": "MI_Decal_Nosmoking2",
+  "class": "/Script/Engine.DecalActor",
+  "xf": {
+   "location": {
+    "x": 749,
+    "y": 97.90805053710938,
+    "z": 75.66744995117188
+   },
+   "rotation": {
+    "pitch": -0.0006103515624999999,
+    "yaw": 7.724761962890632e-05,
+    "roll": 89.99994659423828
+   },
+   "scale": {
+    "x": 0.08102100342512131,
+    "y": 0.029961999505758286,
+    "z": 0.06423977017402649
+   }
+  },
+  "decal": "/Game/SubwayTrain/Materials/Instances_Decals/MI_Decal_Priorityseating.MI_Decal_Priorityseating",
+  "size": {
+   "x": 128,
+   "y": 256,
+   "z": 256
+  }
+ },
+ {
+  "label": "MI_Decal_Nosmoking3",
+  "class": "/Script/Engine.DecalActor",
+  "xf": {
+   "location": {
+    "x": 748,
+    "y": 73.90805053710938,
+    "z": 167.66744995117188
+   },
+   "rotation": {
+    "pitch": -0.0006103515625,
+    "yaw": -0.00027465820312499995,
+    "roll": 89.99994659423828
+   },
+   "scale": {
+    "x": 0.08102100342512131,
+    "y": 0.02216700091958046,
+    "z": 0.05582556128501892
+   }
+  },
+  "decal": "/Game/SubwayTrain/Materials/Instances_Decals/MI_Decal_8805_a.MI_Decal_8805_a",
+  "size": {
+   "x": 128,
+   "y": 256,
+   "z": 256
+  }
+ },
+ {
+  "label": "MI_Decal_Nosmoking4",
+  "class": "/Script/Engine.DecalActor",
+  "xf": {
+   "location": {
+    "x": 0,
+    "y": -150.09194946289062,
+    "z": 175.66744995117188
+   },
+   "rotation": {
+    "pitch": -0.0006103515625002992,
+    "yaw": -89.99975585937501,
+    "roll": 89.9998779296875
+   },
+   "scale": {
+    "x": 0.05438400059938431,
+    "y": 0.01664399914443493,
+    "z": 0.016047000885009766
+   }
+  },
+  "decal": "/Game/SubwayTrain/Materials/Instances_Decals/MI_Decal_R9.MI_Decal_R9",
+  "size": {
+   "x": 128,
+   "y": 256,
+   "z": 256
+  }
+ },
+ {
+  "label": "MI_Decal_Donotholdthedoor13",
+  "class": "/Script/Engine.DecalActor",
+  "xf": {
+   "location": {
+    "x": -399.2452392578125,
+    "y": -161.2720489501953,
+    "z": 126.81910705566406
+   },
+   "rotation": {
+    "pitch": 40.0005226135254,
+    "yaw": -90.00027465820312,
+    "roll": 89.99935150146486
+   },
+   "scale": {
+    "x": 0.05000000074505806,
+    "y": 0.012152000330388546,
+    "z": 0.05250300094485283
+   }
+  },
+  "decal": "/Game/SubwayTrain/Materials/Instances_Decals/MI_Decal_airconditioned.MI_Decal_airconditioned",
+  "size": {
+   "x": 128,
+   "y": 256,
+   "z": 256
+  }
+ },
+ {
+  "label": "MI_Decal_Donotholdthedoor15",
+  "class": "/Script/Engine.DecalActor",
+  "xf": {
+   "location": {
+    "x": 802,
+    "y": -70.5177230834961,
+    "z": 120.66744995117188
+   },
+   "rotation": {
+    "pitch": 0.0004579999949783087,
+    "yaw": -0.0005493164062500002,
+    "roll": 89.99981689453128
+   },
+   "scale": {
+    "x": 0.03254200145602226,
+    "y": 0.045848000794649124,
+    "z": 0.045506998896598816
+   }
+  },
+  "decal": "/Game/SubwayTrain/Materials/Instances_Decals/MI_Decal_Noexit.MI_Decal_Noexit",
+  "size": {
+   "x": 128,
+   "y": 256,
+   "z": 256
+  }
+ },
+ {
+  "label": "MI_Decal_Nosmoking5",
+  "class": "/Script/Engine.DecalActor",
+  "xf": {
+   "location": {
+    "x": -150.81985473632812,
+    "y": 129.90805053710938,
+    "z": 175.66744995117188
+   },
+   "rotation": {
+    "pitch": -0.0006103515624971186,
+    "yaw": 90.00027465820312,
+    "roll": 89.99981689453125
+   },
+   "scale": {
+    "x": 0.05438400059938431,
+    "y": 0.01664399914443493,
+    "z": 0.016047000885009766
+   }
+  },
+  "decal": "/Game/SubwayTrain/Materials/Instances_Decals/MI_Decal_R9.MI_Decal_R9",
+  "size": {
+   "x": 128,
+   "y": 256,
+   "z": 256
+  }
+ },
+ {
+  "label": "MI_Decal_Nosmoking6",
+  "class": "/Script/Engine.DecalActor",
+  "xf": {
+   "location": {
+    "x": 757.9351806640625,
+    "y": 71.84713745117188,
+    "z": 75.96638488769531
+   },
+   "rotation": {
+    "pitch": -0.0006103515625000001,
+    "yaw": 0.0003239999932702631,
+    "roll": 89.99988555908205
+   },
+   "scale": {
+    "x": 0.08102100342512131,
+    "y": 0.029961999505758286,
+    "z": 0.029364999383687973
+   }
+  },
+  "decal": "/Game/SubwayTrain/Materials/Instances_Decals/MI_Decal_Nosmoking.MI_Decal_Nosmoking",
+  "size": {
+   "x": 128,
+   "y": 256,
+   "z": 256
+  }
+ },
+ {
+  "label": "MI_Decal_Nosmoking7",
+  "class": "/Script/Engine.DecalActor",
+  "xf": {
+   "location": {
+    "x": 19.245574951171875,
+    "y": 134.646484375,
+    "z": 96.77699279785156
+   },
+   "rotation": {
+    "pitch": -0.0006103515624971186,
+    "yaw": 90.00027465820312,
+    "roll": 89.99981689453125
+   },
+   "scale": {
+    "x": 0.061604999005794525,
+    "y": 0.02025499939918518,
+    "z": 0.019657999277114868
+   }
+  },
+  "decal": "/Game/SubwayTrain/Materials/Instances_Decals/MI_Decal_Presstotalk.MI_Decal_Presstotalk",
+  "size": {
+   "x": 128,
+   "y": 256,
+   "z": 256
+  }
+ },
+ {
+  "label": "MI_Decal_Nosmoking8",
+  "class": "/Script/Engine.DecalActor",
+  "xf": {
+   "location": {
+    "x": 794.507568359375,
+    "y": -67.67750549316406,
+    "z": 191.89413452148438
+   },
+   "rotation": {
+    "pitch": -0.0006147170206531883,
+    "yaw": -0.0002956389798782766,
+    "roll": 89.9999465942383
+   },
+   "scale": {
+    "x": 0.06389299780130386,
+    "y": 0.013602999970316887,
+    "z": 0.029307089745998383
+   }
+  },
+  "decal": "/Game/SubwayTrain/Materials/Instances_Decals/MI_Decal_C30.MI_Decal_C30",
+  "size": {
+   "x": 128,
+   "y": 256,
+   "z": 256
+  }
+ },
+ {
+  "label": "MI_Decal_Nosmoking9",
+  "class": "/Script/Engine.DecalActor",
+  "xf": {
+   "location": {
+    "x": -894.8929443359375,
+    "y": -79.87886047363281,
+    "z": 188.9266357421875
+   },
+   "rotation": {
+    "pitch": -0.0006103515625,
+    "yaw": 179.9999542236328,
+    "roll": 89.9999542236328
+   },
+   "scale": {
+    "x": 0.08102100342512131,
+    "y": 0.02216700091958046,
+    "z": 0.05030030384659767
+   }
+  },
+  "decal": "/Game/SubwayTrain/Materials/Instances_Decals/MI_Decal_8805_a.MI_Decal_8805_a",
+  "size": {
+   "x": 128,
+   "y": 256,
+   "z": 256
+  }
+ },
+ {
+  "label": "MI_Decal_Nosmoking10",
+  "class": "/Script/Engine.DecalActor",
+  "xf": {
+   "location": {
+    "x": -898.56591796875,
+    "y": 73.25875854492188,
+    "z": 188.72079467773438
+   },
+   "rotation": {
+    "pitch": -0.0006103515625,
+    "yaw": 179.9999542236328,
+    "roll": 89.9999542236328
+   },
+   "scale": {
+    "x": 0.08102100342512131,
+    "y": 0.02805900014936924,
+    "z": 0.061162929981946945
+   }
+  },
+  "decal": "/Game/SubwayTrain/Materials/Instances_Decals/MI_Decal_Inmetrostation.MI_Decal_Inmetrostation",
+  "size": {
+   "x": 128,
+   "y": 256,
+   "z": 256
+  }
+ },
+ {
+  "label": "MI_Decal_Nosmoking11",
+  "class": "/Script/Engine.DecalActor",
+  "xf": {
+   "location": {
+    "x": 804.0576171875,
+    "y": -96.43023681640625,
+    "z": 188.72079467773438
+   },
+   "rotation": {
+    "pitch": -0.0006147170206531882,
+    "yaw": -0.00026607513427734386,
+    "roll": 89.9999465942383
+   },
+   "scale": {
+    "x": 0.08102100342512131,
+    "y": 0.02805900014936924,
+    "z": 0.07361652702093124
+   }
+  },
+  "decal": "/Game/SubwayTrain/Materials/Instances_Decals/MI_Decal_Inmetrostation.MI_Decal_Inmetrostation",
+  "size": {
+   "x": 128,
+   "y": 256,
+   "z": 256
+  }
+ },
+ {
+  "label": "glassposter_4",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 800.13037109375,
+    "y": -72.26144409179688,
+    "z": 164.85910034179688
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -90.00012207031249,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Props/SM_wall_speaker_03.SM_wall_speaker_03",
+  "mats": []
+ },
+ {
+  "label": "trash_bottle_02",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 745,
+    "y": 114.90805053710938,
+    "z": -41.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 0,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Props/SM_trash_bottle_02.SM_trash_bottle_02",
+  "mats": []
+ },
+ {
+  "label": "trash_cup_04",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 372.9029541015625,
+    "y": 109.90805053710938,
+    "z": -41.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 79.99993896484375,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1.3270150423049927,
+    "y": 1.3270150423049927,
+    "z": 1.3270150423049927
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Props/SM_trash_cup_04.SM_trash_cup_04",
+  "mats": []
+ },
+ {
+  "label": "trash_can_01",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 785,
+    "y": -140.09194946289062,
+    "z": -41.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 0,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Props/SM_trash_can_01.SM_trash_can_01",
+  "mats": []
+ },
+ {
+  "label": "trash_cup_01",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -455.004150390625,
+    "y": 134.90647888183594,
+    "z": -19.432479858398438
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 0,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Props/SM_trash_cup_01.SM_trash_cup_01",
+  "mats": []
+ },
+ {
+  "label": "trash_bottle_03",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -883.4479370117188,
+    "y": -138.14886474609375,
+    "z": -37.305721282958984
+   },
+   "rotation": {
+    "pitch": 3.1805546814635168e-15,
+    "yaw": -65.00003051757812,
+    "roll": 89.9999465942383
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Props/SM_trash_bottle_03.SM_trash_bottle_03",
+  "mats": []
+ },
+ {
+  "label": "trash_bottle_01",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 161.74969482421875,
+    "y": -147.02394104003906,
+    "z": -38.49766540527344
+   },
+   "rotation": {
+    "pitch": -90,
+    "yaw": 15.000061035156254,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1.1194829940795898,
+    "y": 1.1194829940795898,
+    "z": 1.1194829940795898
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Props/SM_trash_bottle_01.SM_trash_bottle_01",
+  "mats": []
+ },
+ {
+  "label": "trash_bottle_3",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 739.8665771484375,
+    "y": 124.53726196289062,
+    "z": -41.33254623413086
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 120.00000762939455,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Props/SM_trash_bottle_02.SM_trash_bottle_02",
+  "mats": []
+ },
+ {
+  "label": "trash_bottle_4",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 739.8665771484375,
+    "y": 118.02955627441406,
+    "z": -38.89627456665039
+   },
+   "rotation": {
+    "pitch": 59.99954223632815,
+    "yaw": 64.9999237060547,
+    "roll": 89.9999694824219
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Props/SM_trash_bottle_02.SM_trash_bottle_02",
+  "mats": []
+ },
+ {
+  "label": "trash_paper_ticket_01",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -439.2021789550781,
+    "y": 57.85531997680664,
+    "z": 8.684650421142578
+   },
+   "rotation": {
+    "pitch": -2.8807067871093754,
+    "yaw": -45.00003051757813,
+    "roll": 8.548538517233208e-07
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Props/SM_trash_paper_ticket_01.SM_trash_paper_ticket_01",
+  "mats": []
+ },
+ {
+  "label": "trash_paper_ticket_03",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -758.1296997070312,
+    "y": -135.53231811523438,
+    "z": -41.332542419433594
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 0,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Props/SM_trash_paper_ticket_03.SM_trash_paper_ticket_03",
+  "mats": []
+ },
+ {
+  "label": "trash_paper_ticket_04",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -859.9052124023438,
+    "y": 91.78321838378906,
+    "z": -41.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -90.00009155273436,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Props/SM_trash_paper_ticket_04.SM_trash_paper_ticket_04",
+  "mats": []
+ },
+ {
+  "label": "trash_paper_ticket_02",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 8.247650146484375,
+    "y": -145.38858032226562,
+    "z": -41.33256530761719
+   },
+   "rotation": {
+    "pitch": -4.094055175781249,
+    "yaw": 125.10263824462888,
+    "roll": -2.872772216796874
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Props/SM_trash_paper_ticket_02.SM_trash_paper_ticket_02",
+  "mats": []
+ },
+ {
+  "label": "trash_paper_ticket_5",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 174.5103759765625,
+    "y": -129.02171325683594,
+    "z": -41.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 0,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Props/SM_trash_paper_ticket_04.SM_trash_paper_ticket_04",
+  "mats": []
+ },
+ {
+  "label": "trash_paper_ticket_4",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 653.1101684570312,
+    "y": -130.06988525390625,
+    "z": -41.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 0,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Props/SM_trash_paper_ticket_03.SM_trash_paper_ticket_03",
+  "mats": []
+ },
+ {
+  "label": "trash_paper_ticket_3",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 606.4501953125,
+    "y": 120.35218811035156,
+    "z": -41.33256530761719
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -114.99986267089842,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Props/SM_trash_paper_ticket_02.SM_trash_paper_ticket_02",
+  "mats": []
+ },
+ {
+  "label": "trash_paper_ticket_6",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 439.73809814453125,
+    "y": 120.78094482421875,
+    "z": -41.27002716064453
+   },
+   "rotation": {
+    "pitch": 2.8842730522155766,
+    "yaw": 74.98028564453125,
+    "roll": -0.7735595703125003
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Props/SM_trash_paper_ticket_04.SM_trash_paper_ticket_04",
+  "mats": []
+ },
+ {
+  "label": "trash_paper_ticket_7",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 220.03387451171875,
+    "y": 114.19197082519531,
+    "z": -41.332557678222656
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -173.84170532226562,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Props/SM_trash_paper_ticket_03.SM_trash_paper_ticket_03",
+  "mats": []
+ },
+ {
+  "label": "trash_paper_wrapper_01",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 332.80267333984375,
+    "y": 118.80929565429688,
+    "z": -41.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 0,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Props/SM_trash_paper_wrapper_01.SM_trash_paper_wrapper_01",
+  "mats": []
+ },
+ {
+  "label": "trash_paper_wrapper_02",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -183.0028076171875,
+    "y": -141.21009826660156,
+    "z": -41.332557678222656
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 0,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Props/SM_trash_paper_wrapper_02.SM_trash_paper_wrapper_02",
+  "mats": []
+ },
+ {
+  "label": "trash_paper_wrapper_03",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -884.19970703125,
+    "y": 118.95335388183594,
+    "z": -41.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -114.14491271972656,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Props/SM_trash_paper_wrapper_03.SM_trash_paper_wrapper_03",
+  "mats": []
+ },
+ {
+  "label": "trash_paper_06",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -250.15444946289062,
+    "y": -132.736572265625,
+    "z": -41.33253479003906
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 74.63372802734375,
+    "roll": 0
+   },
+   "scale": {
+    "x": 0.5445610284805298,
+    "y": 0.5445610284805298,
+    "z": 0.5445610284805298
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Props/SM_trash_paper_06.SM_trash_paper_06",
+  "mats": []
+ },
+ {
+  "label": "trash_paper_wrapper_04",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -378.355224609375,
+    "y": 99.66868591308594,
+    "z": -41.50546646118164
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -133.18325805664062,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Props/SM_trash_paper_wrapper_07.SM_trash_paper_wrapper_07",
+  "mats": []
+ },
+ {
+  "label": "trash_paper_wrapper_05",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -850.4630737304688,
+    "y": 110.58126831054688,
+    "z": -41.0974006652832
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 74.48948669433594,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Props/SM_trash_paper_wrapper_05.SM_trash_paper_wrapper_05",
+  "mats": []
+ },
+ {
+  "label": "trash_paper_02",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -836.9234619140625,
+    "y": -130.16452026367188,
+    "z": -41.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -62.08816528320312,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Props/SM_trash_paper_02.SM_trash_paper_02",
+  "mats": []
+ },
+ {
+  "label": "trash_paper_04",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 660.9168701171875,
+    "y": 113.22108459472656,
+    "z": -42.15226745605469
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -161.8833465576172,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Props/SM_trash_paper_04.SM_trash_paper_04",
+  "mats": []
+ },
+ {
+  "label": "trash_cup_02",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 381.4561767578125,
+    "y": -146.8810272216797,
+    "z": -38.450233459472656
+   },
+   "rotation": {
+    "pitch": -81.7914428710938,
+    "yaw": 7.966825962066654,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1.1712039709091187,
+    "y": 1.1712039709091187,
+    "z": 1.1712039709091187
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Props/SM_trash_cup_02.SM_trash_cup_02",
+  "mats": []
+ },
+ {
+  "label": "trash_paper_wrapper_2",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 352.7401123046875,
+    "y": -143.2586669921875,
+    "z": -41.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 0,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Props/SM_trash_paper_wrapper_01.SM_trash_paper_wrapper_01",
+  "mats": []
+ },
+ {
+  "label": "trash_cigs_01",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 79.05426025390625,
+    "y": -139.96876525878906,
+    "z": -41.332557678222656
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 42.29206085205078,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Props/SM_trash_cigs_01.SM_trash_cigs_01",
+  "mats": []
+ },
+ {
+  "label": "trash_can_2",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 794.8922119140625,
+    "y": -101.93092346191406,
+    "z": -38.81581115722656
+   },
+   "rotation": {
+    "pitch": 7.000000094469689e-06,
+    "yaw": -30.028472900390625,
+    "roll": -90.8955078125
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Props/SM_trash_bottle_03.SM_trash_bottle_03",
+  "mats": []
+ },
+ {
+  "label": "trash_can_3",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -417.19873046875,
+    "y": -144.29351806640625,
+    "z": -41.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 0,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Props/SM_trash_can_01.SM_trash_can_01",
+  "mats": []
+ },
+ {
+  "label": "trash_paper_01",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -521.6846923828125,
+    "y": -122.72145080566406,
+    "z": 10.753387451171875
+   },
+   "rotation": {
+    "pitch": 1.3338265419006348,
+    "yaw": 76.2896957397461,
+    "roll": -0.4854688048362731
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Props/SM_trash_paper_01.SM_trash_paper_01",
+  "mats": []
+ },
+ {
+  "label": "trash_cup_2",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 637.4862060546875,
+    "y": -141.4228515625,
+    "z": -41.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 0,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Props/SM_trash_cup_01.SM_trash_cup_01",
+  "mats": []
+ },
+ {
+  "label": "trash_lid_2",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 421.72589111328125,
+    "y": 117.517333984375,
+    "z": -41.33253479003906
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 0,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Props/SM_trash_lid_01.SM_trash_lid_01",
+  "mats": []
+ },
+ {
+  "label": "trash_paper_5",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -882.320068359375,
+    "y": 119.76153564453125,
+    "z": -41.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -121.88348388671875,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Props/SM_trash_paper_04.SM_trash_paper_04",
+  "mats": []
+ },
+ {
+  "label": "corner_unit_01",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -900,
+    "y": -156.09194946289062,
+    "z": 180.66744995117188
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -179.99989318847656,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_int_wall_cornerunit_01.SM_int_wall_cornerunit_01",
+  "mats": []
+ },
+ {
+  "label": "wall_window_200_71",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -900,
+    "y": -159.24217224121094,
+    "z": -41.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -0.00024414062499999995,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1.100000023841858,
+    "y": -1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_wall_end_01.SM_wall_end_01",
+  "mats": []
+ },
+ {
+  "label": "wall_corner_4",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 750.00048828125,
+    "y": 140.01846313476562,
+    "z": 64.14485931396484
+   },
+   "rotation": {
+    "pitch": -4.134063720703125,
+    "yaw": -89.99987792968751,
+    "roll": 9.999999978154268e-07
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1.1533299684524536
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_wall_corner_01.SM_wall_corner_01",
+  "mats": []
+ },
+ {
+  "label": "ext_roof_200",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -900,
+    "y": -160.09194946289062,
+    "z": -41.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 0,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_ext_roof_200_01.SM_ext_roof_200_01",
+  "mats": []
+ },
+ {
+  "label": "ext_roof_201",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -700,
+    "y": -160.09194946289062,
+    "z": -41.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 0,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_ext_roof_200_01.SM_ext_roof_200_01",
+  "mats": []
+ },
+ {
+  "label": "ext_roof_202",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -500,
+    "y": -160.09194946289062,
+    "z": -41.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 0,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_ext_roof_200_01.SM_ext_roof_200_01",
+  "mats": []
+ },
+ {
+  "label": "ext_roof_203",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -300,
+    "y": -160.09194946289062,
+    "z": -41.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 0,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_ext_roof_200_01.SM_ext_roof_200_01",
+  "mats": []
+ },
+ {
+  "label": "ext_roof_204",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -100,
+    "y": -160.09194946289062,
+    "z": -41.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 0,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_ext_roof_200_01.SM_ext_roof_200_01",
+  "mats": []
+ },
+ {
+  "label": "ext_roof_205",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 100,
+    "y": -160.09194946289062,
+    "z": -41.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 0,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_ext_roof_200_01.SM_ext_roof_200_01",
+  "mats": []
+ },
+ {
+  "label": "ext_roof_206",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 300,
+    "y": -160.09194946289062,
+    "z": -41.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 0,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_ext_roof_200_01.SM_ext_roof_200_01",
+  "mats": []
+ },
+ {
+  "label": "ext_roof_207",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 500,
+    "y": -160.09194946289062,
+    "z": -41.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 0,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_ext_roof_200_01.SM_ext_roof_200_01",
+  "mats": []
+ },
+ {
+  "label": "ext_roof_208",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 700,
+    "y": -160.09194946289062,
+    "z": -41.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 0,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_ext_roof_100_01.SM_ext_roof_100_01",
+  "mats": []
+ },
+ {
+  "label": "wall_window_200_22",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 800,
+    "y": 139.90805053710938,
+    "z": -41.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 0.00013299999409355223,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_int_floor_150_01.SM_int_floor_150_01",
+  "mats": []
+ },
+ {
+  "label": "ext_floor_200",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -695,
+    "y": 139.90805053710938,
+    "z": -41.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 179.9999542236328,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_ext_floor_300_01.SM_ext_floor_300_01",
+  "mats": []
+ },
+ {
+  "label": "ext_floor_201",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -395,
+    "y": 139.90805053710938,
+    "z": -41.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 179.9999542236328,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_ext_floor_300_01.SM_ext_floor_300_01",
+  "mats": []
+ },
+ {
+  "label": "ext_floor_202",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -95,
+    "y": 139.90805053710938,
+    "z": -41.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 179.9999542236328,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_ext_floor_300_01.SM_ext_floor_300_01",
+  "mats": []
+ },
+ {
+  "label": "ext_floor_203",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 205,
+    "y": 139.90805053710938,
+    "z": -41.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 179.9999542236328,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_ext_floor_300_01.SM_ext_floor_300_01",
+  "mats": []
+ },
+ {
+  "label": "ext_floor_204",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 505,
+    "y": 139.90805053710938,
+    "z": -41.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 179.9999542236328,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_ext_floor_300_01.SM_ext_floor_300_01",
+  "mats": [
+   "/Game/SubwayTrain/Materials/Instances/MI_Metal_Dull_01.MI_Metal_Dull_01"
+  ]
+ },
+ {
+  "label": "ext_floor_207",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -695,
+    "y": -160.09194946289062,
+    "z": -41.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 0.0002789999998640269,
+    "roll": 0
+   },
+   "scale": {
+    "x": 0.69097501039505,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_ext_floor_300_01.SM_ext_floor_300_01",
+  "mats": []
+ },
+ {
+  "label": "ext_floor_205",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 805,
+    "y": 139.90805053710938,
+    "z": -41.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 179.9999542236328,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_ext_floor_200_01.SM_ext_floor_200_01",
+  "mats": []
+ },
+ {
+  "label": "endcorner_2",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 800,
+    "y": 139.90805053710938,
+    "z": -41.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 5.800000144517981e-05,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_ext_wall_50.SM_ext_wall_50",
+  "mats": []
+ },
+ {
+  "label": "pole_02",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 449.7591552734375,
+    "y": 74.90805053710938,
+    "z": -11.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 0,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_pole_02.SM_pole_02",
+  "mats": []
+ },
+ {
+  "label": "pole_3",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 599.8460693359375,
+    "y": 74.90805053710938,
+    "z": -11.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 0,
+    "roll": 0
+   },
+   "scale": {
+    "x": -1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_pole_02.SM_pole_02",
+  "mats": []
+ },
+ {
+  "label": "pole_8",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 600,
+    "y": -95.09194946289062,
+    "z": -11.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 179.9999542236328,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_pole_02.SM_pole_02",
+  "mats": []
+ },
+ {
+  "label": "pole_4",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -1,
+    "y": 74.90805053710938,
+    "z": -11.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 0,
+    "roll": 0
+   },
+   "scale": {
+    "x": -1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_pole_02.SM_pole_02",
+  "mats": []
+ },
+ {
+  "label": "pole_5",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -149,
+    "y": 74.90805053710938,
+    "z": -11.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 0,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_pole_02.SM_pole_02",
+  "mats": []
+ },
+ {
+  "label": "pole_7",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 0,
+    "y": -95.09194946289062,
+    "z": -11.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 179.9999542236328,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_pole_02.SM_pole_02",
+  "mats": []
+ },
+ {
+  "label": "pole_6",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -149,
+    "y": -95.09194946289062,
+    "z": -11.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 179.9999237060547,
+    "roll": 0
+   },
+   "scale": {
+    "x": -1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_pole_02.SM_pole_02",
+  "mats": []
+ },
+ {
+  "label": "pole_11",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -600,
+    "y": -95.09194946289062,
+    "z": -11.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 179.9999542236328,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_pole_02.SM_pole_02",
+  "mats": []
+ },
+ {
+  "label": "pole_10",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -749,
+    "y": -95.09194946289062,
+    "z": -11.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 179.9999237060547,
+    "roll": 0
+   },
+   "scale": {
+    "x": -1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_pole_02.SM_pole_02",
+  "mats": []
+ },
+ {
+  "label": "pole_12",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -600.999755859375,
+    "y": 74.90731811523438,
+    "z": -11.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -0.00045776367187499995,
+    "roll": 0
+   },
+   "scale": {
+    "x": -1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_pole_02.SM_pole_02",
+  "mats": []
+ },
+ {
+  "label": "pole_13",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -750,
+    "y": 74.90805053710938,
+    "z": -11.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -0.00045776367187499995,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_pole_02.SM_pole_02",
+  "mats": []
+ },
+ {
+  "label": "pole_9",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 450,
+    "y": -95.09194946289062,
+    "z": -11.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 179.9999542236328,
+    "roll": 0
+   },
+   "scale": {
+    "x": -1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_pole_02.SM_pole_02",
+  "mats": []
+ },
+ {
+  "label": "pole_18",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -219.999755859375,
+    "y": -40.09267807006836,
+    "z": -41.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -0.00045776367187499995,
+    "roll": 0
+   },
+   "scale": {
+    "x": -1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_pole_01.SM_pole_01",
+  "mats": []
+ },
+ {
+  "label": "wall_window_200_59",
+  "class": "/Game/SubwayTrain/Blueprints/BP_Interior_ceiling_marquee_150.BP_Interior_ceiling_marquee_150_C",
+  "xf": {
+   "location": {
+    "x": -850,
+    "y": -150.09194946289062,
+    "z": 183.66744995117188
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -179.99989318847656,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  }
+ },
+ {
+  "label": "MI_Decal_Noeating",
+  "class": "/Script/Engine.DecalActor",
+  "xf": {
+   "location": {
+    "x": 54,
+    "y": 132,
+    "z": 170
+   },
+   "rotation": {
+    "pitch": 3.2603974342346143,
+    "yaw": 89.9999465942383,
+    "roll": -89.99987792968751
+   },
+   "scale": {
+    "x": 0.05266593396663666,
+    "y": -0.054107069969177246,
+    "z": -0.11309652030467987
+   }
+  },
+  "decal": "/Game/SubwayTrain/Materials/Instances_Decals/MI_Decal_Noeating.MI_Decal_Noeating",
+  "size": {
+   "x": 64.57951354980469,
+   "y": 129.15902709960938,
+   "z": 129.15902709960938
+  }
+ },
+ {
+  "label": "MI_Decal_Noeating2",
+  "class": "/Script/Engine.DecalActor",
+  "xf": {
+   "location": {
+    "x": 54,
+    "y": -153,
+    "z": 170
+   },
+   "rotation": {
+    "pitch": 3.2603974342346174,
+    "yaw": -89.99987792968751,
+    "roll": -89.99981689453126
+   },
+   "scale": {
+    "x": 0.05266600102186203,
+    "y": -0.054106999188661575,
+    "z": -0.11309699714183807
+   }
+  },
+  "decal": "/Game/SubwayTrain/Materials/Instances_Decals/MI_Decal_Noeating.MI_Decal_Noeating",
+  "size": {
+   "x": 64.57951354980469,
+   "y": 129.15902709960938,
+   "z": 129.15902709960938
+  }
+ },
+ {
+  "label": "MI_Decal_Noeating3",
+  "class": "/Script/Engine.DecalActor",
+  "xf": {
+   "location": {
+    "x": -523,
+    "y": -153,
+    "z": 170
+   },
+   "rotation": {
+    "pitch": 3.2603969573974605,
+    "yaw": -89.9998779296875,
+    "roll": -89.99981689453126
+   },
+   "scale": {
+    "x": 0.05266600102186203,
+    "y": -0.054106999188661575,
+    "z": -0.11309699714183807
+   }
+  },
+  "decal": "/Game/SubwayTrain/Materials/Instances_Decals/MI_Decal_Noeating.MI_Decal_Noeating",
+  "size": {
+   "x": 64.57951354980469,
+   "y": 129.15902709960938,
+   "z": 129.15902709960938
+  }
+ },
+ {
+  "label": "MI_Decal_Nosmoking12",
+  "class": "/Script/Engine.DecalActor",
+  "xf": {
+   "location": {
+    "x": -516,
+    "y": -150.09194946289062,
+    "z": 131.66744995117188
+   },
+   "rotation": {
+    "pitch": -0.0006103515625002992,
+    "yaw": -89.99975585937501,
+    "roll": 89.9998779296875
+   },
+   "scale": {
+    "x": 0.08102100342512131,
+    "y": 0.029961999505758286,
+    "z": 0.029364999383687973
+   }
+  },
+  "decal": "/Game/SubwayTrain/Materials/Instances_Decals/MI_Decal_Nosmoking.MI_Decal_Nosmoking",
+  "size": {
+   "x": 128,
+   "y": 256,
+   "z": 256
+  }
+ },
+ {
+  "label": "SM_vent_02",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -688,
+    "y": -47,
+    "z": 204
+   },
+   "rotation": {
+    "pitch": -90,
+    "yaw": 89.99940490722658,
+    "roll": 0
+   },
+   "scale": {
+    "x": 0.6285509467124939,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Props/SM_vent_02.SM_vent_02",
+  "mats": []
+ },
+ {
+  "label": "SM_vent_3",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -657,
+    "y": 26,
+    "z": 204
+   },
+   "rotation": {
+    "pitch": -90,
+    "yaw": -90.00081443786621,
+    "roll": 0
+   },
+   "scale": {
+    "x": 0.6285509467124939,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Props/SM_vent_02.SM_vent_02",
+  "mats": []
+ },
+ {
+  "label": "SM_vent_5",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -380,
+    "y": -47,
+    "z": 203.7673797607422
+   },
+   "rotation": {
+    "pitch": -90,
+    "yaw": 89.99940490722658,
+    "roll": 0
+   },
+   "scale": {
+    "x": 0.33864912390708923,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Props/SM_vent_02.SM_vent_02",
+  "mats": []
+ },
+ {
+  "label": "SM_vent_6",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -349,
+    "y": 26,
+    "z": 203.7673797607422
+   },
+   "rotation": {
+    "pitch": -90,
+    "yaw": -90.00079345703125,
+    "roll": 0
+   },
+   "scale": {
+    "x": 0.33864912390708923,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Props/SM_vent_02.SM_vent_02",
+  "mats": []
+ },
+ {
+  "label": "SM_vent_7",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -82.00311279296875,
+    "y": -46.99658966064453,
+    "z": 203.75990295410156
+   },
+   "rotation": {
+    "pitch": -90,
+    "yaw": 89.99940490722658,
+    "roll": 0
+   },
+   "scale": {
+    "x": 0.33864912390708923,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Props/SM_vent_02.SM_vent_02",
+  "mats": []
+ },
+ {
+  "label": "SM_vent_8",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -51.00421142578125,
+    "y": 25.99957275390625,
+    "z": 203.75730895996094
+   },
+   "rotation": {
+    "pitch": -90,
+    "yaw": -90.00079345703125,
+    "roll": 0
+   },
+   "scale": {
+    "x": 0.33864912390708923,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Props/SM_vent_02.SM_vent_02",
+  "mats": []
+ },
+ {
+  "label": "SM_vent_9",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 201.992431640625,
+    "y": -46.99432373046875,
+    "z": 203.7550048828125
+   },
+   "rotation": {
+    "pitch": -90,
+    "yaw": 89.99940490722658,
+    "roll": 0
+   },
+   "scale": {
+    "x": 0.33864912390708923,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Props/SM_vent_02.SM_vent_02",
+  "mats": []
+ },
+ {
+  "label": "SM_vent_10",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 232.99176025390625,
+    "y": 25.999618530273438,
+    "z": 203.75082397460938
+   },
+   "rotation": {
+    "pitch": -90,
+    "yaw": -90.00079345703125,
+    "roll": 0
+   },
+   "scale": {
+    "x": 0.33864912390708923,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Props/SM_vent_02.SM_vent_02",
+  "mats": []
+ },
+ {
+  "label": "SM_vent_11",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 497.9898681640625,
+    "y": -46.99220275878906,
+    "z": 203.7506561279297
+   },
+   "rotation": {
+    "pitch": -90,
+    "yaw": 89.99940490722658,
+    "roll": 0
+   },
+   "scale": {
+    "x": 0.33864912390708923,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Props/SM_vent_02.SM_vent_02",
+  "mats": []
+ },
+ {
+  "label": "SM_vent_12",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 528.9898681640625,
+    "y": 25.99957275390625,
+    "z": 203.74440002441406
+   },
+   "rotation": {
+    "pitch": -90,
+    "yaw": -90.00079345703125,
+    "roll": 0
+   },
+   "scale": {
+    "x": 0.33864912390708923,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Props/SM_vent_02.SM_vent_02",
+  "mats": []
+ },
+ {
+  "label": "SM_vent_01",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -890,
+    "y": -104,
+    "z": 185
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 90.00011444091797,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Props/SM_vent_01.SM_vent_01",
+  "mats": []
+ },
+ {
+  "label": "SM_vent_2",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -900,
+    "y": -98,
+    "z": -27
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 0,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Props/SM_vent_01.SM_vent_01",
+  "mats": []
+ },
+ {
+  "label": "SM_vent_13",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -900,
+    "y": 112.71760559082031,
+    "z": -27
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 0,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Props/SM_vent_01.SM_vent_01",
+  "mats": []
+ },
+ {
+  "label": "wall_window_200_27",
+  "class": "/Game/SubwayTrain/Blueprints/BP_wall_100_01.BP_wall_100_01_C",
+  "xf": {
+   "location": {
+    "x": 0,
+    "y": -160.09194946289062,
+    "z": -41.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -179.99989318847656,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  }
+ },
+ {
+  "label": "wall_window_200_33",
+  "class": "/Game/SubwayTrain/Blueprints/BP_wall_100_01.BP_wall_100_01_C",
+  "xf": {
+   "location": {
+    "x": -600,
+    "y": -160.09194946289062,
+    "z": -41.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -179.99989318847656,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  }
+ },
+ {
+  "label": "wall_window_200_62",
+  "class": "/Game/SubwayTrain/Blueprints/BP_wall_100_01.BP_wall_100_01_C",
+  "xf": {
+   "location": {
+    "x": 100,
+    "y": 139.90692138671875,
+    "z": -41.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -0.00024414061044808474,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  }
+ },
+ {
+  "label": "wall_window_200_66",
+  "class": "/Game/SubwayTrain/Blueprints/BP_wall_100_01.BP_wall_100_01_C",
+  "xf": {
+   "location": {
+    "x": -500,
+    "y": 139.90692138671875,
+    "z": -41.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -0.00024414061044808474,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  }
+ },
+ {
+  "label": "wall_window_200_17",
+  "class": "/Game/SubwayTrain/Blueprints/BP_wall_150_01.BP_wall_150_01_C",
+  "xf": {
+   "location": {
+    "x": 300,
+    "y": -160.09194946289062,
+    "z": -41.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -179.99989318847656,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  }
+ },
+ {
+  "label": "wall_window_200_29",
+  "class": "/Game/SubwayTrain/Blueprints/BP_wall_150_01.BP_wall_150_01_C",
+  "xf": {
+   "location": {
+    "x": -300,
+    "y": -160.09194946289062,
+    "z": -41.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -179.99989318847656,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  }
+ },
+ {
+  "label": "wall_window_200_58",
+  "class": "/Game/SubwayTrain/Blueprints/BP_wall_150_01.BP_wall_150_01_C",
+  "xf": {
+   "location": {
+    "x": 750,
+    "y": 139.90692138671875,
+    "z": -41.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -0.00024414061044808474,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  }
+ },
+ {
+  "label": "wall_window_200_60",
+  "class": "/Game/SubwayTrain/Blueprints/BP_wall_150_01.BP_wall_150_01_C",
+  "xf": {
+   "location": {
+    "x": 450,
+    "y": 139.90692138671875,
+    "z": -41.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -0.00024414061044808474,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  }
+ },
+ {
+  "label": "wall_window_200_64",
+  "class": "/Game/SubwayTrain/Blueprints/BP_wall_150_01.BP_wall_150_01_C",
+  "xf": {
+   "location": {
+    "x": -150,
+    "y": 139.90692138671875,
+    "z": -41.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -0.00024414061044808474,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  }
+ },
+ {
+  "label": "wall_window_200_68",
+  "class": "/Game/SubwayTrain/Blueprints/BP_wall_150_01.BP_wall_150_01_C",
+  "xf": {
+   "location": {
+    "x": -750,
+    "y": 139.90692138671875,
+    "z": -41.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -0.00024414061044808474,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  }
+ },
+ {
+  "label": "MI_Decal_Noeating4",
+  "class": "/Script/Engine.DecalActor",
+  "xf": {
+   "location": {
+    "x": 802.4094848632812,
+    "y": -97.22201538085938,
+    "z": 170
+   },
+   "rotation": {
+    "pitch": 3.2603974342346196,
+    "yaw": 0.00029064674163221883,
+    "roll": -89.99975585937504
+   },
+   "scale": {
+    "x": 0.05266600102186203,
+    "y": -0.054106999188661575,
+    "z": -0.11309699714183807
+   }
+  },
+  "decal": "/Game/SubwayTrain/Materials/Instances_Decals/MI_Decal_Noeating.MI_Decal_Noeating",
+  "size": {
+   "x": 64.57951354980469,
+   "y": 129.15902709960938,
+   "z": 129.15902709960938
+  }
+ },
+ {
+  "label": "SM_trash_plastic_bag_01",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -417.09716796875,
+    "y": 94.38988494873047,
+    "z": -41.332542419433594
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 0,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Props/SM_trash_plastic_bag_01.SM_trash_plastic_bag_01",
+  "mats": []
+ },
+ {
+  "label": "SM_trash_paper_ticket_01",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -407.916259765625,
+    "y": -133.56573486328125,
+    "z": -41.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -20.000041961669922,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Props/SM_trash_paper_ticket_01.SM_trash_paper_ticket_01",
+  "mats": []
+ },
+ {
+  "label": "SM_trash_paper_02",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -364.49798583984375,
+    "y": -133.64590454101562,
+    "z": -41.332557678222656
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 70.00007629394531,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Props/SM_trash_paper_02.SM_trash_paper_02",
+  "mats": []
+ },
+ {
+  "label": "SM_trash_can_02",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 84.13124084472656,
+    "y": 112.10792541503906,
+    "z": -41.33254623413086
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 0,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Props/SM_trash_can_02.SM_trash_can_02",
+  "mats": []
+ },
+ {
+  "label": "SM_trash_paper_wrapper_03",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 151.3809814453125,
+    "y": 108.92789459228516,
+    "z": -41.33253860473633
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -30.00008201599121,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Props/SM_trash_paper_wrapper_03.SM_trash_paper_wrapper_03",
+  "mats": []
+ },
+ {
+  "label": "SM_trash_paper_ticket_03",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -881.10595703125,
+    "y": -85.85716247558594,
+    "z": -41.63553237915039
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 0,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Props/SM_trash_paper_ticket_03.SM_trash_paper_ticket_03",
+  "mats": []
+ },
+ {
+  "label": "SM_trash_paper_ticket_2",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -205.62225341796875,
+    "y": 52.314517974853516,
+    "z": -41.90714645385742
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 40.00006866455079,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Props/SM_trash_paper_ticket_01.SM_trash_paper_ticket_01",
+  "mats": []
+ },
+ {
+  "label": "SM_trash_paper_ticket_04",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 407.8912353515625,
+    "y": -105.31997680664062,
+    "z": -41.33254623413086
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 40.00006866455079,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Props/SM_trash_paper_ticket_04.SM_trash_paper_ticket_04",
+  "mats": []
+ },
+ {
+  "label": "wall_window_200_15",
+  "class": "/Game/SubwayTrain/Blueprints/BP_Window_01.BP_Window_01_C",
+  "xf": {
+   "location": {
+    "x": 599.9998779296875,
+    "y": -160.09097290039062,
+    "z": -41.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -179.99989318847656,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  }
+ },
+ {
+  "label": "wall_window_200_26",
+  "class": "/Game/SubwayTrain/Blueprints/BP_Window_01.BP_Window_01_C",
+  "xf": {
+   "location": {
+    "x": 100,
+    "y": -160.09194946289062,
+    "z": -41.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -179.99989318847656,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  }
+ },
+ {
+  "label": "wall_window_200_61",
+  "class": "/Game/SubwayTrain/Blueprints/BP_Window_01.BP_Window_01_C",
+  "xf": {
+   "location": {
+    "x": 300,
+    "y": 139.90692138671875,
+    "z": -41.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -0.00024414061044808474,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  }
+ },
+ {
+  "label": "wall_window_200_65",
+  "class": "/Game/SubwayTrain/Blueprints/BP_Window_01.BP_Window_01_C",
+  "xf": {
+   "location": {
+    "x": -300,
+    "y": 139.90692138671875,
+    "z": -41.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -0.00024414061044808474,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  }
+ },
+ {
+  "label": "wall_window_200_54",
+  "class": "/Game/SubwayTrain/Blueprints/BP_Window_150_01.BP_Window_150_01_C",
+  "xf": {
+   "location": {
+    "x": -900.0001220703125,
+    "y": -160.09097290039062,
+    "z": -41.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -179.99989318847656,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  }
+ },
+ {
+  "label": "endwall_door_2",
+  "class": "/Game/SubwayTrain/Blueprints/BP_Door_End_01.BP_Door_End_01_C",
+  "xf": {
+   "location": {
+    "x": 820,
+    "y": -55.091949462890625,
+    "z": -41.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -89.99959564208986,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  }
+ },
+ {
+  "label": "endwall_door_3",
+  "class": "/Game/SubwayTrain/Blueprints/BP_Door_End_01.BP_Door_End_01_C",
+  "xf": {
+   "location": {
+    "x": -920,
+    "y": 34.90805435180664,
+    "z": -41.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 90.00041198730469,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  }
+ },
+ {
+  "label": "SM_wall_lock_01",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 793.287353515625,
+    "y": 49.49620056152344,
+    "z": -9.109329223632812
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 0,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1.4602774381637573,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Props/SM_wall_lock_01.SM_wall_lock_01",
+  "mats": []
+ },
+ {
+  "label": "MI_Decal_Donotholdthedoor16",
+  "class": "/Script/Engine.DecalActor",
+  "xf": {
+   "location": {
+    "x": 775.889404296875,
+    "y": 50.20973205566406,
+    "z": 148.801025390625
+   },
+   "rotation": {
+    "pitch": 0.00045762263471830014,
+    "yaw": 89.99951934814455,
+    "roll": 89.99981689453126
+   },
+   "scale": {
+    "x": 0.06624918431043625,
+    "y": 0.037338580936193466,
+    "z": 0.062367502599954605
+   }
+  },
+  "decal": "/Game/SubwayTrain/Materials/Instances_Decals/MI_Decal_CCA_02.MI_Decal_CCA_02",
+  "size": {
+   "x": 128,
+   "y": 256,
+   "z": 256
+  }
+ },
+ {
+  "label": "wall_speaker_8",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -579.907958984375,
+    "y": 134.0587158203125,
+    "z": 147.6968536376953
+   },
+   "rotation": {
+    "pitch": 1.400000019202707e-05,
+    "yaw": 4.0999999328050756e-05,
+    "roll": -3.7270507812499996
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Props/SM_wall_light_01.SM_wall_light_01",
+  "mats": []
+ },
+ {
+  "label": "wall_speaker_9",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -582.3259887695312,
+    "y": -154.2042999267578,
+    "z": 147.6968536376953
+   },
+   "rotation": {
+    "pitch": 1.3660377589985727e-05,
+    "yaw": -179.99977111816406,
+    "roll": -3.7270507812499996
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Props/SM_wall_light_01.SM_wall_light_01",
+  "mats": []
+ },
+ {
+  "label": "wall_speaker_10",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 311.30902099609375,
+    "y": -154.1833953857422,
+    "z": 147.6968536376953
+   },
+   "rotation": {
+    "pitch": 1.3660377589985727e-05,
+    "yaw": -179.99977111816406,
+    "roll": -3.7270507812499996
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Props/SM_wall_light_01.SM_wall_light_01",
+  "mats": []
+ },
+ {
+  "label": "MI_Decal_Break",
+  "class": "/Script/Engine.DecalActor",
+  "xf": {
+   "location": {
+    "x": 738.8656005859375,
+    "y": 70.5671157836914,
+    "z": 201.85702514648438
+   },
+   "rotation": {
+    "pitch": -0.0006078868173062801,
+    "yaw": -0.0002752913860604167,
+    "roll": 90.00000762939452
+   },
+   "scale": {
+    "x": 0.06904298812150955,
+    "y": 0.01863880641758442,
+    "z": 0.04085554555058479
+   }
+  },
+  "decal": "/Game/SubwayTrain/Materials/Instances_Decals/MI_Decal_ebrake.MI_Decal_ebrake",
+  "size": {
+   "x": 128,
+   "y": 256,
+   "z": 256
+  }
+ },
+ {
+  "label": "BP_Underbody_01",
+  "class": "/Game/SubwayTrain/Blueprints/BP_Underbody_01.BP_Underbody_01_C",
+  "xf": {
+   "location": {
+    "x": -875,
+    "y": -15,
+    "z": -120
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 0,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  }
+ },
+ {
+  "label": "wall_doorway_door_01",
+  "class": "/Game/SubwayTrain/Blueprints/BP_Door_double_01.BP_Door_double_01_C",
+  "xf": {
+   "location": {
+    "x": -750,
+    "y": -160.09194946289062,
+    "z": -41.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -179.9999237060547,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  }
+ },
+ {
+  "label": "wall_doorway_door_11",
+  "class": "/Game/SubwayTrain/Blueprints/BP_Door_double_01.BP_Door_double_01_C",
+  "xf": {
+   "location": {
+    "x": -599.999755859375,
+    "y": 139.90740966796875,
+    "z": -41.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -0.00024414061044808474,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  }
+ },
+ {
+  "label": "wall_doorway_door_3",
+  "class": "/Game/SubwayTrain/Blueprints/BP_Door_double_01.BP_Door_double_01_C",
+  "xf": {
+   "location": {
+    "x": -150,
+    "y": -160.09194946289062,
+    "z": -41.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -179.9999237060547,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  }
+ },
+ {
+  "label": "wall_doorway_door_5",
+  "class": "/Game/SubwayTrain/Blueprints/BP_Door_double_01.BP_Door_double_01_C",
+  "xf": {
+   "location": {
+    "x": 450,
+    "y": -160.09194946289062,
+    "z": -41.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -179.9999237060547,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  }
+ },
+ {
+  "label": "wall_doorway_door_7",
+  "class": "/Game/SubwayTrain/Blueprints/BP_Door_double_01.BP_Door_double_01_C",
+  "xf": {
+   "location": {
+    "x": 600.000244140625,
+    "y": 139.90740966796875,
+    "z": -41.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -0.00024414061044808474,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  }
+ },
+ {
+  "label": "wall_doorway_door_9",
+  "class": "/Game/SubwayTrain/Blueprints/BP_Door_double_01.BP_Door_double_01_C",
+  "xf": {
+   "location": {
+    "x": 0.000244140625,
+    "y": 139.90740966796875,
+    "z": -41.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -0.00024414061044808474,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  }
+ },
+ {
+  "label": "MI_Decal_Donotholdthedoor17",
+  "class": "/Script/Engine.DecalActor",
+  "xf": {
+   "location": {
+    "x": 774.2481079101562,
+    "y": 50.209747314453125,
+    "z": 116.15562438964844
+   },
+   "rotation": {
+    "pitch": 0.0004579999949776185,
+    "yaw": 89.99951934814455,
+    "roll": 89.99981689453128
+   },
+   "scale": {
+    "x": 0.056788425892591476,
+    "y": 0.015778526663780212,
+    "z": 0.03185296803712845
+   }
+  },
+  "decal": "/Game/SubwayTrain/Materials/Instances_Decals/MI_Decal_Fireex.MI_Decal_Fireex",
+  "size": {
+   "x": 128,
+   "y": 256,
+   "z": 256
+  }
+ },
+ {
+  "label": "endcorner_01",
+  "class": "/Game/SubwayTrain/Blueprints/BP_int_cornerwall_01.BP_int_cornerwall_01_C",
+  "xf": {
+   "location": {
+    "x": 800,
+    "y": 49.90805435180664,
+    "z": -41.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -90.00005340576172,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  }
+ },
+ {
+  "label": "MI_Decal_Donotholdthedoor18",
+  "class": "/Script/Engine.DecalActor",
+  "xf": {
+   "location": {
+    "x": 815.158203125,
+    "y": -9.121405601501465,
+    "z": -12.347602844238281
+   },
+   "rotation": {
+    "pitch": -0.00021362304687499995,
+    "yaw": -0.0006103515624999999,
+    "roll": 89.99935150146484
+   },
+   "scale": {
+    "x": 0.042459167540073395,
+    "y": 0.0967024490237236,
+    "z": 0.16379331052303314
+   }
+  },
+  "decal": "/Game/SubwayTrain/Materials/Instances_Decals/MI_Door_scratches.MI_Door_scratches",
+  "size": {
+   "x": 128,
+   "y": 256,
+   "z": 256
+  }
+ },
+ {
+  "label": "wall_window_200_55",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 499,
+    "y": 115,
+    "z": 209
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -0.00024414062499999995,
+    "roll": 0
+   },
+   "scale": {
+    "x": -1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_int_ceiling_300_02.SM_int_ceiling_300_02",
+  "mats": []
+ },
+ {
+  "label": "wall_window_200_56",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 499,
+    "y": -135,
+    "z": 209
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -179.9999542236328,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_int_ceiling_300_02.SM_int_ceiling_300_02",
+  "mats": []
+ },
+ {
+  "label": "PointLight6",
+  "class": "/Script/Engine.PointLight",
+  "xf": {
+   "location": {
+    "x": 791.6239013671875,
+    "y": -9.646955490112305,
+    "z": 204.25442504882812
+   },
+   "rotation": {
+    "pitch": -90,
+    "yaw": -90.00009155273438,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "light": {
+   "Intensity": 65,
+   "LightColor": {
+    "r": 0.9725490808486938,
+    "g": 0.9803922176361084,
+    "b": 1,
+    "a": 1
+   },
+   "AttenuationRadius": 450,
+   "OuterConeAngle": null,
+   "InnerConeAngle": null,
+   "SourceRadius": 1.113271951675415
+  }
+ },
+ {
+  "label": "SpotLight2",
+  "class": "/Script/Engine.SpotLight",
+  "xf": {
+   "location": {
+    "x": 778.3750610351562,
+    "y": -7.758106231689453,
+    "z": 201.8253631591797
+   },
+   "rotation": {
+    "pitch": -60.075794219970696,
+    "yaw": -0.0003621535724960269,
+    "roll": -179.99224853515625
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "light": {
+   "Intensity": 5,
+   "LightColor": {
+    "r": 0.8862745761871338,
+    "g": 1,
+    "b": 1,
+    "a": 1
+   },
+   "AttenuationRadius": 750,
+   "OuterConeAngle": 80,
+   "InnerConeAngle": 0,
+   "SourceRadius": 0
+  }
+ },
+ {
+  "label": "wall_window_200_49",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -701,
+    "y": 115,
+    "z": 209
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 0.00013299999409355223,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_int_ceiling_200_01.SM_int_ceiling_200_01",
+  "mats": []
+ },
+ {
+  "label": "wall_window_200_50",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": -701,
+    "y": -135,
+    "z": 209
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -179.99989318847656,
+    "roll": 0
+   },
+   "scale": {
+    "x": -1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Structure/SM_int_ceiling_200_01.SM_int_ceiling_200_01",
+  "mats": []
+ },
+ {
+  "label": "wall_window_200_31",
+  "class": "/Game/SubwayTrain/Blueprints/BP_Window_02.BP_Window_02_C",
+  "xf": {
+   "location": {
+    "x": -500,
+    "y": -160.09194946289062,
+    "z": -41.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -179.99989318847656,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  }
+ },
+ {
+  "label": "SpotLight",
+  "class": "/Script/Engine.SpotLight",
+  "xf": {
+   "location": {
+    "x": -379.0971984863281,
+    "y": -152.894775390625,
+    "z": 143.2956085205078
+   },
+   "rotation": {
+    "pitch": -18.5877685546875,
+    "yaw": 89.99965667724612,
+    "roll": -89.99914550781253
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "light": {
+   "Intensity": 4500,
+   "LightColor": {
+    "r": 1,
+    "g": 0.6196078658103943,
+    "b": 0.40392160415649414,
+    "a": 1
+   },
+   "AttenuationRadius": 125,
+   "OuterConeAngle": 85,
+   "InnerConeAngle": 0,
+   "SourceRadius": 0
+  }
+ },
+ {
+  "label": "wall_window_200_25",
+  "class": "/Game/SubwayTrain/Blueprints/BP_Interior_ceiling_marquee_300.BP_Interior_ceiling_marquee_300_C",
+  "xf": {
+   "location": {
+    "x": 200,
+    "y": -150.09194946289062,
+    "z": 183.66744995117188
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -179.99989318847656,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  }
+ },
+ {
+  "label": "wall_window_200_30",
+  "class": "/Game/SubwayTrain/Blueprints/BP_Interior_ceiling_marquee_300.BP_Interior_ceiling_marquee_300_C",
+  "xf": {
+   "location": {
+    "x": -400,
+    "y": -150.09194946289062,
+    "z": 183.66744995117188
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -179.99989318847656,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  }
+ },
+ {
+  "label": "wall_window_200_34",
+  "class": "/Game/SubwayTrain/Blueprints/BP_Interior_ceiling_marquee_300.BP_Interior_ceiling_marquee_300_C",
+  "xf": {
+   "location": {
+    "x": 500,
+    "y": -150.09194946289062,
+    "z": 183.66744995117188
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -179.99989318847656,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  }
+ },
+ {
+  "label": "wall_window_200_36",
+  "class": "/Game/SubwayTrain/Blueprints/BP_Interior_ceiling_marquee_300.BP_Interior_ceiling_marquee_300_C",
+  "xf": {
+   "location": {
+    "x": 449.67694091796875,
+    "y": 129.90745544433594,
+    "z": 183.66744995117188
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -0.00024414061044808474,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  }
+ },
+ {
+  "label": "wall_window_200_37",
+  "class": "/Game/SubwayTrain/Blueprints/BP_Interior_ceiling_marquee_300.BP_Interior_ceiling_marquee_300_C",
+  "xf": {
+   "location": {
+    "x": 149.35385131835938,
+    "y": 129.90745544433594,
+    "z": 183.66744995117188
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -0.00024414061044808474,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  }
+ },
+ {
+  "label": "wall_window_200_38",
+  "class": "/Game/SubwayTrain/Blueprints/BP_Interior_ceiling_marquee_300.BP_Interior_ceiling_marquee_300_C",
+  "xf": {
+   "location": {
+    "x": -150.64614868164062,
+    "y": 129.90745544433594,
+    "z": 183.66744995117188
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -0.00024414061044808474,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  }
+ },
+ {
+  "label": "wall_window_200_39",
+  "class": "/Game/SubwayTrain/Blueprints/BP_Interior_ceiling_marquee_300.BP_Interior_ceiling_marquee_300_C",
+  "xf": {
+   "location": {
+    "x": -450.54156494140625,
+    "y": 129.90745544433594,
+    "z": 183.66744995117188
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -0.00024414061044808474,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  }
+ },
+ {
+  "label": "wall_window_200_41",
+  "class": "/Game/SubwayTrain/Blueprints/BP_Interior_ceiling_marquee_300.BP_Interior_ceiling_marquee_300_C",
+  "xf": {
+   "location": {
+    "x": 749.677001953125,
+    "y": 129.90745544433594,
+    "z": 183.66744995117188
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -0.00024414061044808474,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  }
+ },
+ {
+  "label": "wall_window_200_44",
+  "class": "/Game/SubwayTrain/Blueprints/BP_Interior_ceiling_marquee_300.BP_Interior_ceiling_marquee_300_C",
+  "xf": {
+   "location": {
+    "x": -100,
+    "y": -150.09194946289062,
+    "z": 183.66744995117188
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -179.99989318847656,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  }
+ },
+ {
+  "label": "wall_window_200_69",
+  "class": "/Game/SubwayTrain/Blueprints/BP_Interior_ceiling_marquee_300.BP_Interior_ceiling_marquee_300_C",
+  "xf": {
+   "location": {
+    "x": -700,
+    "y": -150.09194946289062,
+    "z": 183.66744995117188
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -179.99989318847656,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  }
+ },
+ {
+  "label": "PointLight3",
+  "class": "/Script/Engine.PointLight",
+  "xf": {
+   "location": {
+    "x": 516.6154174804688,
+    "y": -8.286365509033203,
+    "z": 149.0341033935547
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 0,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "light": {
+   "Intensity": 400,
+   "LightColor": {
+    "r": 1,
+    "g": 1,
+    "b": 1,
+    "a": 1
+   },
+   "AttenuationRadius": 800,
+   "OuterConeAngle": null,
+   "InnerConeAngle": null,
+   "SourceRadius": 0
+  }
+ },
+ {
+  "label": "PointLight4",
+  "class": "/Script/Engine.PointLight",
+  "xf": {
+   "location": {
+    "x": -75.89129638671875,
+    "y": -8.286937713623047,
+    "z": 152.84701538085938
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 0,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "light": {
+   "Intensity": 400,
+   "LightColor": {
+    "r": 1,
+    "g": 1,
+    "b": 1,
+    "a": 1
+   },
+   "AttenuationRadius": 800,
+   "OuterConeAngle": null,
+   "InnerConeAngle": null,
+   "SourceRadius": 0
+  }
+ },
+ {
+  "label": "PointLight5",
+  "class": "/Script/Engine.PointLight",
+  "xf": {
+   "location": {
+    "x": -663.8383178710938,
+    "y": -13.617883682250977,
+    "z": 147.94869995117188
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 0,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "light": {
+   "Intensity": 450,
+   "LightColor": {
+    "r": 1,
+    "g": 1,
+    "b": 1,
+    "a": 1
+   },
+   "AttenuationRadius": 850,
+   "OuterConeAngle": null,
+   "InnerConeAngle": null,
+   "SourceRadius": 0
+  }
+ },
+ {
+  "label": "SpotLight3",
+  "class": "/Script/Engine.SpotLight",
+  "xf": {
+   "location": {
+    "x": -893.97021484375,
+    "y": 399.0877990722656,
+    "z": 444.5152282714844
+   },
+   "rotation": {
+    "pitch": -51.61611938476564,
+    "yaw": -54.999786376953146,
+    "roll": 99.07920074462895
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "light": {
+   "Intensity": 9957.96875,
+   "LightColor": {
+    "r": 1,
+    "g": 0.4745098352432251,
+    "b": 0.16862745583057404,
+    "a": 1
+   },
+   "AttenuationRadius": 1000,
+   "OuterConeAngle": 80,
+   "InnerConeAngle": 0,
+   "SourceRadius": 0
+  }
+ },
+ {
+  "label": "SpotLight5",
+  "class": "/Script/Engine.SpotLight",
+  "xf": {
+   "location": {
+    "x": -49.37713623046875,
+    "y": 443.6221618652344,
+    "z": 388.4350280761719
+   },
+   "rotation": {
+    "pitch": -37.21078491210938,
+    "yaw": -86.43318939208986,
+    "roll": 110.76201629638672
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "light": {
+   "Intensity": 3562.29541015625,
+   "LightColor": {
+    "r": 1,
+    "g": 0.4745098352432251,
+    "b": 0.16862745583057404,
+    "a": 1
+   },
+   "AttenuationRadius": 1000,
+   "OuterConeAngle": 80,
+   "InnerConeAngle": 0,
+   "SourceRadius": 0
+  }
+ },
+ {
+  "label": "SpotLight7",
+  "class": "/Script/Engine.SpotLight",
+  "xf": {
+   "location": {
+    "x": 685.361328125,
+    "y": 409.0748291015625,
+    "z": 444.5152282714844
+   },
+   "rotation": {
+    "pitch": -51.61343002319335,
+    "yaw": -113.6946792602539,
+    "roll": 99.08098602294923
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "light": {
+   "Intensity": 6459.79638671875,
+   "LightColor": {
+    "r": 1,
+    "g": 0.4745098352432251,
+    "b": 0.16862745583057404,
+    "a": 1
+   },
+   "AttenuationRadius": 750,
+   "OuterConeAngle": 60,
+   "InnerConeAngle": 0,
+   "SourceRadius": 0
+  }
+ },
+ {
+  "label": "SpotLight4",
+  "class": "/Script/Engine.SpotLight",
+  "xf": {
+   "location": {
+    "x": 651.6923828125,
+    "y": -528.3773193359375,
+    "z": 444.5152282714844
+   },
+   "rotation": {
+    "pitch": -51.61456298828125,
+    "yaw": 110.117431640625,
+    "roll": 99.08027648925781
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "light": {
+   "Intensity": 6951.48095703125,
+   "LightColor": {
+    "r": 1,
+    "g": 0.5411764979362488,
+    "b": 0.1882353127002716,
+    "a": 1
+   },
+   "AttenuationRadius": 1000,
+   "OuterConeAngle": 80,
+   "InnerConeAngle": 0,
+   "SourceRadius": 0
+  }
+ },
+ {
+  "label": "SpotLight6",
+  "class": "/Script/Engine.SpotLight",
+  "xf": {
+   "location": {
+    "x": 2.114990234375,
+    "y": -486.1683349609375,
+    "z": 388.4350280761719
+   },
+   "rotation": {
+    "pitch": -38.18853759765624,
+    "yaw": 106.86913299560547,
+    "roll": 110.39031219482423
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "light": {
+   "Intensity": 4039.150390625,
+   "LightColor": {
+    "r": 1,
+    "g": 0.5137255191802979,
+    "b": 0.2039215862751007,
+    "a": 1
+   },
+   "AttenuationRadius": 1000,
+   "OuterConeAngle": 80,
+   "InnerConeAngle": 0,
+   "SourceRadius": 0
+  }
+ },
+ {
+  "label": "SpotLight8",
+  "class": "/Script/Engine.SpotLight",
+  "xf": {
+   "location": {
+    "x": -751.638671875,
+    "y": -441.9251708984375,
+    "z": 444.5152282714844
+   },
+   "rotation": {
+    "pitch": -51.614379882812514,
+    "yaw": 84.33683776855469,
+    "roll": 99.08084869384766
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "light": {
+   "Intensity": 1678.0853271484375,
+   "LightColor": {
+    "r": 1,
+    "g": 0.4862745404243469,
+    "b": 0.19215688109397888,
+    "a": 1
+   },
+   "AttenuationRadius": 1000,
+   "OuterConeAngle": 80,
+   "InnerConeAngle": 0,
+   "SourceRadius": 0
+  }
+ },
+ {
+  "label": "SpotLight10",
+  "class": "/Script/Engine.SpotLight",
+  "xf": {
+   "location": {
+    "x": 891.361328125,
+    "y": -768.9251708984375,
+    "z": -24.484771728515625
+   },
+   "rotation": {
+    "pitch": -2.1709289550781263,
+    "yaw": 155.78355407714844,
+    "roll": 94.76919555664061
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "light": {
+   "Intensity": 6459.79052734375,
+   "LightColor": {
+    "r": 1,
+    "g": 0.8431373238563538,
+    "b": 0.8117647767066956,
+    "a": 1
+   },
+   "AttenuationRadius": 1500,
+   "OuterConeAngle": 80,
+   "InnerConeAngle": 0,
+   "SourceRadius": 0
+  }
+ },
+ {
+  "label": "SpotLight11",
+  "class": "/Script/Engine.SpotLight",
+  "xf": {
+   "location": {
+    "x": 891.361328125,
+    "y": 419.0748291015625,
+    "z": 657.5152587890625
+   },
+   "rotation": {
+    "pitch": -21.896789550781246,
+    "yaw": -139.32992553710938,
+    "roll": 86.73062896728516
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "light": {
+   "Intensity": 6951.48095703125,
+   "LightColor": {
+    "r": 1,
+    "g": 0.8431373238563538,
+    "b": 0.8117647767066956,
+    "a": 1
+   },
+   "AttenuationRadius": 1500,
+   "OuterConeAngle": 80,
+   "InnerConeAngle": 0,
+   "SourceRadius": 0
+  }
+ },
+ {
+  "label": "SpotLight12",
+  "class": "/Script/Engine.SpotLight",
+  "xf": {
+   "location": {
+    "x": -49.37713623046875,
+    "y": 823.6221923828125,
+    "z": -9.564971923828125
+   },
+   "rotation": {
+    "pitch": 14.186254501342768,
+    "yaw": -87.07012939453124,
+    "roll": 113.63798522949217
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "light": {
+   "Intensity": 16844.076171875,
+   "LightColor": {
+    "r": 1,
+    "g": 0.8117647767066956,
+    "b": 0.6470588445663452,
+    "a": 1
+   },
+   "AttenuationRadius": 1000,
+   "OuterConeAngle": 80,
+   "InnerConeAngle": 0,
+   "SourceRadius": 0
+  }
+ },
+ {
+  "label": "PointLight9",
+  "class": "/Script/Engine.PointLight",
+  "xf": {
+   "location": {
+    "x": -0.017242431640625,
+    "y": -583,
+    "z": 14
+   },
+   "rotation": {
+    "pitch": -90,
+    "yaw": 0,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "light": {
+   "Intensity": 7500,
+   "LightColor": {
+    "r": 1,
+    "g": 0.8823530077934265,
+    "b": 0.8509804606437683,
+    "a": 1
+   },
+   "AttenuationRadius": 1187.803466796875,
+   "OuterConeAngle": null,
+   "InnerConeAngle": null,
+   "SourceRadius": 22.54337501525879
+  }
+ },
+ {
+  "label": "PointLight10",
+  "class": "/Script/Engine.PointLight",
+  "xf": {
+   "location": {
+    "x": -0.01724199950695038,
+    "y": 571,
+    "z": 42
+   },
+   "rotation": {
+    "pitch": -90,
+    "yaw": 0,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "light": {
+   "Intensity": 7500,
+   "LightColor": {
+    "r": 1,
+    "g": 0.9294118285179138,
+    "b": 0.8549020290374756,
+    "a": 1
+   },
+   "AttenuationRadius": 1107.6082763671875,
+   "OuterConeAngle": null,
+   "InnerConeAngle": null,
+   "SourceRadius": 37.165069580078125
+  }
+ },
+ {
+  "label": "SpotLight13",
+  "class": "/Script/Engine.SpotLight",
+  "xf": {
+   "location": {
+    "x": -1161.4375,
+    "y": -775.298095703125,
+    "z": 93.51522827148438
+   },
+   "rotation": {
+    "pitch": -2.170837402343752,
+    "yaw": 55.74514389038087,
+    "roll": 94.76911163330081
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "light": {
+   "Intensity": 8442.3955078125,
+   "LightColor": {
+    "r": 1,
+    "g": 0.8431373238563538,
+    "b": 0.8117647767066956,
+    "a": 1
+   },
+   "AttenuationRadius": 1500,
+   "OuterConeAngle": 80,
+   "InnerConeAngle": 0,
+   "SourceRadius": 0
+  }
+ },
+ {
+  "label": "SpotLight18",
+  "class": "/Script/Engine.SpotLight",
+  "xf": {
+   "location": {
+    "x": 719,
+    "y": 103,
+    "z": 175
+   },
+   "rotation": {
+    "pitch": -49.54673767089845,
+    "yaw": 82.92028808593751,
+    "roll": -89.9988250732422
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "light": {
+   "Intensity": 5,
+   "LightColor": {
+    "r": 1,
+    "g": 1,
+    "b": 1,
+    "a": 1
+   },
+   "AttenuationRadius": 200,
+   "OuterConeAngle": 80,
+   "InnerConeAngle": 0,
+   "SourceRadius": 0
+  }
+ },
+ {
+  "label": "SpotLight19",
+  "class": "/Script/Engine.SpotLight",
+  "xf": {
+   "location": {
+    "x": 758,
+    "y": -130,
+    "z": 175
+   },
+   "rotation": {
+    "pitch": -49.54605102539061,
+    "yaw": -64.38339233398435,
+    "roll": -89.99850463867185
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "light": {
+   "Intensity": 5,
+   "LightColor": {
+    "r": 1,
+    "g": 1,
+    "b": 1,
+    "a": 1
+   },
+   "AttenuationRadius": 200,
+   "OuterConeAngle": 80,
+   "InnerConeAngle": 0,
+   "SourceRadius": 0
+  }
+ },
+ {
+  "label": "SpotLight24",
+  "class": "/Script/Engine.SpotLight",
+  "xf": {
+   "location": {
+    "x": -863,
+    "y": 105,
+    "z": 175
+   },
+   "rotation": {
+    "pitch": -36.351902008056655,
+    "yaw": 97.32688140869143,
+    "roll": -86.24076080322268
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "light": {
+   "Intensity": 5,
+   "LightColor": {
+    "r": 1,
+    "g": 1,
+    "b": 1,
+    "a": 1
+   },
+   "AttenuationRadius": 200,
+   "OuterConeAngle": 80,
+   "InnerConeAngle": 0,
+   "SourceRadius": 0
+  }
+ },
+ {
+  "label": "SpotLight20",
+  "class": "/Script/Engine.SpotLight",
+  "xf": {
+   "location": {
+    "x": -830,
+    "y": -129,
+    "z": 175
+   },
+   "rotation": {
+    "pitch": -49.54505157470704,
+    "yaw": -103.1564483642578,
+    "roll": -89.99798583984376
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "light": {
+   "Intensity": 6,
+   "LightColor": {
+    "r": 1,
+    "g": 1,
+    "b": 1,
+    "a": 1
+   },
+   "AttenuationRadius": 200,
+   "OuterConeAngle": 80,
+   "InnerConeAngle": 0,
+   "SourceRadius": 0
+  }
+ },
+ {
+  "label": "PointLight11",
+  "class": "/Script/Engine.PointLight",
+  "xf": {
+   "location": {
+    "x": -1187.53369140625,
+    "y": -9.42724609375,
+    "z": -41.604835510253906
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 0,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "light": {
+   "Intensity": 7500,
+   "LightColor": {
+    "r": 1,
+    "g": 1,
+    "b": 1,
+    "a": 1
+   },
+   "AttenuationRadius": 650,
+   "OuterConeAngle": null,
+   "InnerConeAngle": null,
+   "SourceRadius": 0
+  }
+ },
+ {
+  "label": "PointLight12",
+  "class": "/Script/Engine.PointLight",
+  "xf": {
+   "location": {
+    "x": 1084.46630859375,
+    "y": -9.42724609375,
+    "z": -41.604835510253906
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 0,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "light": {
+   "Intensity": 7500,
+   "LightColor": {
+    "r": 1,
+    "g": 1,
+    "b": 1,
+    "a": 1
+   },
+   "AttenuationRadius": 650,
+   "OuterConeAngle": null,
+   "InnerConeAngle": null,
+   "SourceRadius": 0
+  }
+ },
+ {
+  "label": "ceilinglight_300_10",
+  "class": "/Game/SubwayTrain/Blueprints/BP_Overheadlight_01.BP_Overheadlight_01_C",
+  "xf": {
+   "location": {
+    "x": 624,
+    "y": -10.09194564819336,
+    "z": 208.66744995117188
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 0,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  }
+ },
+ {
+  "label": "ceilinglight_300_12",
+  "class": "/Game/SubwayTrain/Blueprints/BP_Overheadlight_01.BP_Overheadlight_01_C",
+  "xf": {
+   "location": {
+    "x": -276,
+    "y": -10.09194564819336,
+    "z": 208.66744995117188
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 0,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  }
+ },
+ {
+  "label": "ceilinglight_300_13",
+  "class": "/Game/SubwayTrain/Blueprints/BP_Overheadlight_01.BP_Overheadlight_01_C",
+  "xf": {
+   "location": {
+    "x": 24,
+    "y": -10.09194564819336,
+    "z": 208.66744995117188
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 0,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  }
+ },
+ {
+  "label": "ceilinglight_300_15",
+  "class": "/Game/SubwayTrain/Blueprints/BP_Overheadlight_01.BP_Overheadlight_01_C",
+  "xf": {
+   "location": {
+    "x": -576,
+    "y": -10.09194564819336,
+    "z": 208.66744995117188
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 0,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  }
+ },
+ {
+  "label": "ceilinglight_300_8",
+  "class": "/Game/SubwayTrain/Blueprints/BP_Overheadlight_01.BP_Overheadlight_01_C",
+  "xf": {
+   "location": {
+    "x": 499,
+    "y": -10.09194564819336,
+    "z": 208.66744995117188
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 0,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  }
+ },
+ {
+  "label": "ceilinglight_300_4",
+  "class": "/Game/SubwayTrain/Blueprints/BP_Overheadlight_01.BP_Overheadlight_01_C",
+  "xf": {
+   "location": {
+    "x": 324,
+    "y": -10.09194564819336,
+    "z": 208.66744995117188
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 0,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  }
+ },
+ {
+  "label": "ceilinglight_300_11",
+  "class": "/Game/SubwayTrain/Blueprints/BP_Overheadlight_01.BP_Overheadlight_01_C",
+  "xf": {
+   "location": {
+    "x": 199,
+    "y": -10.09194564819336,
+    "z": 208.66744995117188
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 0,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  }
+ },
+ {
+  "label": "ceilinglight_300_14",
+  "class": "/Game/SubwayTrain/Blueprints/BP_Overheadlight_01.BP_Overheadlight_01_C",
+  "xf": {
+   "location": {
+    "x": -701,
+    "y": -10.09194564819336,
+    "z": 208.66744995117188
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 0,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  }
+ },
+ {
+  "label": "ceilinglight_300_6",
+  "class": "/Game/SubwayTrain/Blueprints/BP_Overheadlight_01.BP_Overheadlight_01_C",
+  "xf": {
+   "location": {
+    "x": -101,
+    "y": -10.09194564819336,
+    "z": 208.66744995117188
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 0,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  }
+ },
+ {
+  "label": "ceilinglight_300_9",
+  "class": "/Game/SubwayTrain/Blueprints/BP_Overheadlight_01.BP_Overheadlight_01_C",
+  "xf": {
+   "location": {
+    "x": -401,
+    "y": -10.09194564819336,
+    "z": 208.66744995117188
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 0,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  }
+ },
+ {
+  "label": "ceilinglight_300_16",
+  "class": "/Game/SubwayTrain/Blueprints/BP_Overheadlight_01.BP_Overheadlight_01_C",
+  "xf": {
+   "location": {
+    "x": -101,
+    "y": -10.09194564819336,
+    "z": 208.66744995117188
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 0,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  }
+ },
+ {
+  "label": "PointLight7",
+  "class": "/Script/Engine.PointLight",
+  "xf": {
+   "location": {
+    "x": 702.6154174804688,
+    "y": -8.28636646270752,
+    "z": 149.0341033935547
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 0,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "light": {
+   "Intensity": 250,
+   "LightColor": {
+    "r": 1,
+    "g": 1,
+    "b": 1,
+    "a": 1
+   },
+   "AttenuationRadius": 400,
+   "OuterConeAngle": null,
+   "InnerConeAngle": null,
+   "SourceRadius": 0
+  }
+ },
+ {
+  "label": "MI_Graffiti_01",
+  "class": "/Script/Engine.DecalActor",
+  "xf": {
+   "location": {
+    "x": -898,
+    "y": 93,
+    "z": 43
+   },
+   "rotation": {
+    "pitch": -0.5953369140624996,
+    "yaw": -176.78118896484375,
+    "roll": 81.80696868896484
+   },
+   "scale": {
+    "x": 0.05237142741680145,
+    "y": 0.07772746682167053,
+    "z": 0.09512060880661011
+   }
+  },
+  "decal": "/Game/SubwayTrain/Materials/Instances_Decals/MI_Graffiti_01.MI_Graffiti_01",
+  "size": {
+   "x": 128,
+   "y": 256,
+   "z": 256
+  }
+ },
+ {
+  "label": "MI_Graffiti_2",
+  "class": "/Script/Engine.DecalActor",
+  "xf": {
+   "location": {
+    "x": -898.0763549804688,
+    "y": -102.99980163574219,
+    "z": 36
+   },
+   "rotation": {
+    "pitch": -1.1717834472656254,
+    "yaw": -178.92555236816406,
+    "roll": 92.29781341552736
+   },
+   "scale": {
+    "x": 0.03193901106715202,
+    "y": 0.06968173384666443,
+    "z": 0.16269218921661377
+   }
+  },
+  "decal": "/Game/SubwayTrain/Materials/Instances_Decals/MI_Graffiti_02.MI_Graffiti_02",
+  "size": {
+   "x": 128,
+   "y": 256,
+   "z": 256
+  }
+ },
+ {
+  "label": "MI_Graffiti_3",
+  "class": "/Script/Engine.DecalActor",
+  "xf": {
+   "location": {
+    "x": -898.8116455078125,
+    "y": -98,
+    "z": 32
+   },
+   "rotation": {
+    "pitch": -1.2711791992187502,
+    "yaw": -176.98321533203125,
+    "roll": 94.16961669921876
+   },
+   "scale": {
+    "x": -0.010188482701778412,
+    "y": 0.11111804842948914,
+    "z": 0.16587647795677185
+   }
+  },
+  "decal": "/Game/SubwayTrain/Materials/Instances_Decals/MI_Graffiti_03.MI_Graffiti_03",
+  "size": {
+   "x": 128,
+   "y": 256,
+   "z": 256
+  }
+ },
+ {
+  "label": "MI_Graffiti_4",
+  "class": "/Script/Engine.DecalActor",
+  "xf": {
+   "location": {
+    "x": -569,
+    "y": -157,
+    "z": 78
+   },
+   "rotation": {
+    "pitch": 3.9005842208862314,
+    "yaw": -91.42214965820312,
+    "roll": 94.04132843017577
+   },
+   "scale": {
+    "x": 0.05237099900841713,
+    "y": 0.05614277720451355,
+    "z": 0.07310847193002701
+   }
+  },
+  "decal": "/Game/SubwayTrain/Materials/Instances_Decals/MI_Graffiti_03.MI_Graffiti_03",
+  "size": {
+   "x": 128,
+   "y": 256,
+   "z": 256
+  }
+ },
+ {
+  "label": "MI_Graffiti_5",
+  "class": "/Script/Engine.DecalActor",
+  "xf": {
+   "location": {
+    "x": -354,
+    "y": -165,
+    "z": 24
+   },
+   "rotation": {
+    "pitch": 0.9910125732421876,
+    "yaw": -98.68844604492188,
+    "roll": 74.1840362548828
+   },
+   "scale": {
+    "x": 0.05237099900841713,
+    "y": 0.05614300072193146,
+    "z": 0.08733907341957092
+   }
+  },
+  "decal": "/Game/SubwayTrain/Materials/Instances_Decals/MI_Graffiti_04.MI_Graffiti_04",
+  "size": {
+   "x": 128,
+   "y": 256,
+   "z": 256
+  }
+ },
+ {
+  "label": "MI_Graffiti_6",
+  "class": "/Script/Engine.DecalActor",
+  "xf": {
+   "location": {
+    "x": 801,
+    "y": -132,
+    "z": 79
+   },
+   "rotation": {
+    "pitch": 0.9909989237785337,
+    "yaw": 1.5164067745208745,
+    "roll": 74.18279266357423
+   },
+   "scale": {
+    "x": 0.05237099900841713,
+    "y": 0.05614300072193146,
+    "z": 0.08733899891376495
+   }
+  },
+  "decal": "/Game/SubwayTrain/Materials/Instances_Decals/MI_Graffiti_04.MI_Graffiti_04",
+  "size": {
+   "x": 128,
+   "y": 256,
+   "z": 256
+  }
+ },
+ {
+  "label": "MI_Graffiti_7",
+  "class": "/Script/Engine.DecalActor",
+  "xf": {
+   "location": {
+    "x": 814,
+    "y": -17,
+    "z": 48
+   },
+   "rotation": {
+    "pitch": 1.323717951774597,
+    "yaw": -4.611907958984375,
+    "roll": 78.26426696777345
+   },
+   "scale": {
+    "x": 0.05237099900841713,
+    "y": 0.06825928390026093,
+    "z": 0.12383992224931717
+   }
+  },
+  "decal": "/Game/SubwayTrain/Materials/Instances_Decals/MI_Graffiti_08.MI_Graffiti_08",
+  "size": {
+   "x": 128,
+   "y": 256,
+   "z": 256
+  }
+ },
+ {
+  "label": "MI_Graffiti_8",
+  "class": "/Script/Engine.DecalActor",
+  "xf": {
+   "location": {
+    "x": 801,
+    "y": -97,
+    "z": 83
+   },
+   "rotation": {
+    "pitch": 1.3237110376358032,
+    "yaw": 0.14187946915626534,
+    "roll": 78.26351928710938
+   },
+   "scale": {
+    "x": 0.05237099900841713,
+    "y": 0.09165192395448685,
+    "z": 0.11882248520851135
+   }
+  },
+  "decal": "/Game/SubwayTrain/Materials/Instances_Decals/MI_Graffiti_09.MI_Graffiti_09",
+  "size": {
+   "x": 128,
+   "y": 256,
+   "z": 256
+  }
+ },
+ {
+  "label": "MI_Graffiti_9",
+  "class": "/Script/Engine.DecalActor",
+  "xf": {
+   "location": {
+    "x": 56,
+    "y": 139,
+    "z": 74
+   },
+   "rotation": {
+    "pitch": 1.3235881328582764,
+    "yaw": 101.59912872314452,
+    "roll": 78.25514221191405
+   },
+   "scale": {
+    "x": 0.05237099900841713,
+    "y": 0.03431046009063721,
+    "z": 0.07681891322135925
+   }
+  },
+  "decal": "/Game/SubwayTrain/Materials/Instances_Decals/MI_Graffiti_07.MI_Graffiti_07",
+  "size": {
+   "x": 128,
+   "y": 256,
+   "z": 256
+  }
+ },
+ {
+  "label": "MI_Graffiti_10",
+  "class": "/Script/Engine.DecalActor",
+  "xf": {
+   "location": {
+    "x": -469,
+    "y": 144,
+    "z": 53
+   },
+   "rotation": {
+    "pitch": -0.7594299316406224,
+    "yaw": 101.64950561523438,
+    "roll": 88.35452270507812
+   },
+   "scale": {
+    "x": 0.05237099900841713,
+    "y": 0.02658514678478241,
+    "z": 0.04623325169086456
+   }
+  },
+  "decal": "/Game/SubwayTrain/Materials/Instances_Decals/MI_Graffiti_06.MI_Graffiti_06",
+  "size": {
+   "x": 128,
+   "y": 256,
+   "z": 256
+  }
+ },
+ {
+  "label": "MI_sticker_03",
+  "class": "/Script/Engine.DecalActor",
+  "xf": {
+   "location": {
+    "x": 799.451416015625,
+    "y": -146.99591064453125,
+    "z": 94.54798126220703
+   },
+   "rotation": {
+    "pitch": 0.00023222641902975743,
+    "yaw": 0.0005265231593511998,
+    "roll": 119.99974822998045
+   },
+   "scale": {
+    "x": 0.08526187390089035,
+    "y": 0.021057553589344025,
+    "z": 0.01985284686088562
+   }
+  },
+  "decal": "/Game/SubwayTrain/Materials/Instances_Decals/MI_sticker_03.MI_sticker_03",
+  "size": {
+   "x": 128,
+   "y": 256,
+   "z": 256
+  }
+ },
+ {
+  "label": "MI_sticker_4",
+  "class": "/Script/Engine.DecalActor",
+  "xf": {
+   "location": {
+    "x": 799.451416015625,
+    "y": -65.2535400390625,
+    "z": 73.53031158447266
+   },
+   "rotation": {
+    "pitch": 0.0003961509501095862,
+    "yaw": 0.000381170102627948,
+    "roll": 99.99964904785159
+   },
+   "scale": {
+    "x": 0.0852620005607605,
+    "y": 0.01335186418145895,
+    "z": 0.012839151546359062
+   }
+  },
+  "decal": "/Game/SubwayTrain/Materials/Instances_Decals/MI_sticker_02.MI_sticker_02",
+  "size": {
+   "x": 128,
+   "y": 256,
+   "z": 256
+  }
+ },
+ {
+  "label": "MI_Graffiti_11",
+  "class": "/Script/Engine.DecalActor",
+  "xf": {
+   "location": {
+    "x": -898,
+    "y": 115.09059143066406,
+    "z": 78.34042358398438
+   },
+   "rotation": {
+    "pitch": -1.7755417823791502,
+    "yaw": -177.24952697753906,
+    "roll": 104.1604232788086
+   },
+   "scale": {
+    "x": 0.05237099900841713,
+    "y": 0.01637452095746994,
+    "z": 0.015772096812725067
+   }
+  },
+  "decal": "/Game/SubwayTrain/Materials/Instances_Decals/MI_sticker_01.MI_sticker_01",
+  "size": {
+   "x": 128,
+   "y": 256,
+   "z": 256
+  }
+ },
+ {
+  "label": "MI_Graffiti_12",
+  "class": "/Script/Engine.DecalActor",
+  "xf": {
+   "location": {
+    "x": 89.02904510498047,
+    "y": 139,
+    "z": 70.8974838256836
+   },
+   "rotation": {
+    "pitch": 1.3235880136489833,
+    "yaw": 101.59912872314453,
+    "roll": 78.25514221191406
+   },
+   "scale": {
+    "x": 0.05237099900841713,
+    "y": 0.018587233498692513,
+    "z": 0.019597256556153297
+   }
+  },
+  "decal": "/Game/SubwayTrain/Materials/Instances_Decals/MI_sticker_04.MI_sticker_04",
+  "size": {
+   "x": 128,
+   "y": 256,
+   "z": 256
+  }
+ },
+ {
+  "label": "MI_Graffiti_13",
+  "class": "/Script/Engine.DecalActor",
+  "xf": {
+   "location": {
+    "x": 38.565731048583984,
+    "y": 139.0002899169922,
+    "z": 71.53363037109375
+   },
+   "rotation": {
+    "pitch": -0.6965332031250059,
+    "yaw": 101.65294647216797,
+    "roll": 88.04955291748047
+   },
+   "scale": {
+    "x": 0.05237099900841713,
+    "y": 0.022811228409409523,
+    "z": 0.02599891647696495
+   }
+  },
+  "decal": "/Game/SubwayTrain/Materials/Instances_Decals/MI_Graffiti_05.MI_Graffiti_05",
+  "size": {
+   "x": 128,
+   "y": 256,
+   "z": 256
+  }
+ },
+ {
+  "label": "MI_Graffiti_14",
+  "class": "/Script/Engine.DecalActor",
+  "xf": {
+   "location": {
+    "x": -366.4781799316406,
+    "y": -160.43727111816406,
+    "z": 21.44820785522461
+   },
+   "rotation": {
+    "pitch": 1.3235881328582733,
+    "yaw": -88.40057373046875,
+    "roll": 78.2545394897461
+   },
+   "scale": {
+    "x": 0.05237099900841713,
+    "y": 0.010939865373075008,
+    "z": 0.019596999511122704
+   }
+  },
+  "decal": "/Game/SubwayTrain/Materials/Instances_Decals/MI_sticker_05.MI_sticker_05",
+  "size": {
+   "x": 128,
+   "y": 256,
+   "z": 256
+  }
+ },
+ {
+  "label": "ext_endwall_01",
+  "class": "/Game/SubwayTrain/Blueprints/BP_Train_ext_end_01.BP_Train_ext_end_01_C",
+  "xf": {
+   "location": {
+    "x": -899.9492797851562,
+    "y": 139.90805053710938,
+    "z": -41.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": -179.9999237060547,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  }
+ },
+ {
+  "label": "ext_endwall_2",
+  "class": "/Game/SubwayTrain/Blueprints/BP_Train_ext_end_01.BP_Train_ext_end_01_C",
+  "xf": {
+   "location": {
+    "x": 800,
+    "y": -160.09194946289062,
+    "z": -41.332550048828125
+   },
+   "rotation": {
+    "pitch": 0,
+    "yaw": 0.00030599994352087384,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  }
+ },
+ {
+  "label": "SM_GodRay_Plane",
+  "class": "/Script/Engine.StaticMeshActor",
+  "xf": {
+   "location": {
+    "x": 794.0260009765625,
+    "y": -6.465907096862793,
+    "z": 205.0780487060547
+   },
+   "rotation": {
+    "pitch": 90,
+    "yaw": 0.00045776367187577493,
+    "roll": 0
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "mesh": "/Game/SubwayTrain/Meshes/Misc/SM_Fog_Plane.SM_Fog_Plane",
+  "mats": []
+ },
+ {
+  "label": "SpotLight9",
+  "class": "/Script/Engine.SpotLight",
+  "xf": {
+   "location": {
+    "x": -898.5563354492188,
+    "y": 541.7210693359375,
+    "z": -10.578292846679688
+   },
+   "rotation": {
+    "pitch": 6.03013467788696,
+    "yaw": -116.16302490234372,
+    "roll": 48.15544509887694
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "light": {
+   "Intensity": 5,
+   "LightColor": {
+    "r": 1,
+    "g": 1,
+    "b": 1,
+    "a": 1
+   },
+   "AttenuationRadius": 1107.6151123046875,
+   "OuterConeAngle": 44,
+   "InnerConeAngle": 0,
+   "SourceRadius": 0
+  }
+ },
+ {
+  "label": "SpotLight14",
+  "class": "/Script/Engine.SpotLight",
+  "xf": {
+   "location": {
+    "x": -951.5198974609375,
+    "y": 383.4825439453125,
+    "z": 334.30194091796875
+   },
+   "rotation": {
+    "pitch": -29.55499839782714,
+    "yaw": -60.461856842041,
+    "roll": 67.1715850830078
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "light": {
+   "Intensity": 10,
+   "LightColor": {
+    "r": 1,
+    "g": 1,
+    "b": 1,
+    "a": 1
+   },
+   "AttenuationRadius": 1107.6151123046875,
+   "OuterConeAngle": 44,
+   "InnerConeAngle": 0,
+   "SourceRadius": 0
+  }
+ },
+ {
+  "label": "SpotLight15",
+  "class": "/Script/Engine.SpotLight",
+  "xf": {
+   "location": {
+    "x": 1557.331787109375,
+    "y": -141.193359375,
+    "z": 443.02069091796875
+   },
+   "rotation": {
+    "pitch": 13.712341308593748,
+    "yaw": 156.85079956054688,
+    "roll": 37.892868041992195
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "light": {
+   "Intensity": 1,
+   "LightColor": {
+    "r": 1,
+    "g": 1,
+    "b": 1,
+    "a": 1
+   },
+   "AttenuationRadius": 16384,
+   "OuterConeAngle": 37.47704315185547,
+   "InnerConeAngle": 0,
+   "SourceRadius": 0
+  }
+ },
+ {
+  "label": "SpotLight16",
+  "class": "/Script/Engine.SpotLight",
+  "xf": {
+   "location": {
+    "x": 3471.5185546875,
+    "y": -161.36541748046875,
+    "z": 284.87164306640625
+   },
+   "rotation": {
+    "pitch": 21.916423797607422,
+    "yaw": 153.6751708984375,
+    "roll": 33.36363220214843
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "light": {
+   "Intensity": 1,
+   "LightColor": {
+    "r": 1,
+    "g": 1,
+    "b": 1,
+    "a": 1
+   },
+   "AttenuationRadius": 16384,
+   "OuterConeAngle": 41.82566833496094,
+   "InnerConeAngle": 0,
+   "SourceRadius": 0
+  }
+ },
+ {
+  "label": "SpotLight17",
+  "class": "/Script/Engine.SpotLight",
+  "xf": {
+   "location": {
+    "x": 3471.513671875,
+    "y": -169.3424072265625,
+    "z": -127.81605529785156
+   },
+   "rotation": {
+    "pitch": 21.916423797607422,
+    "yaw": 153.6751708984375,
+    "roll": 33.36363220214843
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "light": {
+   "Intensity": 1,
+   "LightColor": {
+    "r": 1,
+    "g": 1,
+    "b": 1,
+    "a": 1
+   },
+   "AttenuationRadius": 16384,
+   "OuterConeAngle": 41.82566833496094,
+   "InnerConeAngle": 0,
+   "SourceRadius": 0
+  }
+ },
+ {
+  "label": "SpotLight21",
+  "class": "/Script/Engine.SpotLight",
+  "xf": {
+   "location": {
+    "x": -874.463134765625,
+    "y": -610.573486328125,
+    "z": 357.6583557128906
+   },
+   "rotation": {
+    "pitch": -20.011444091796875,
+    "yaw": 91.25467681884766,
+    "roll": 32.463661193847656
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "light": {
+   "Intensity": 0.5,
+   "LightColor": {
+    "r": 1,
+    "g": 1,
+    "b": 1,
+    "a": 1
+   },
+   "AttenuationRadius": 16384,
+   "OuterConeAngle": 51.972469329833984,
+   "InnerConeAngle": 0,
+   "SourceRadius": 0
+  }
+ },
+ {
+  "label": "SpotLight22",
+  "class": "/Script/Engine.SpotLight",
+  "xf": {
+   "location": {
+    "x": -1132.1334228515625,
+    "y": 541.7210083007812,
+    "z": -10.578292846679688
+   },
+   "rotation": {
+    "pitch": 6.030134677886958,
+    "yaw": -87.85504150390624,
+    "roll": 48.15410232543945
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "light": {
+   "Intensity": 3,
+   "LightColor": {
+    "r": 1,
+    "g": 1,
+    "b": 1,
+    "a": 1
+   },
+   "AttenuationRadius": 1107.6151123046875,
+   "OuterConeAngle": 44,
+   "InnerConeAngle": 0,
+   "SourceRadius": 0
+  }
+ },
+ {
+  "label": "SpotLight23",
+  "class": "/Script/Engine.SpotLight",
+  "xf": {
+   "location": {
+    "x": -1013.326171875,
+    "y": 467.5360107421875,
+    "z": 350.46148681640625
+   },
+   "rotation": {
+    "pitch": -29.55532836914062,
+    "yaw": -120.26995849609372,
+    "roll": 67.17047882080078
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "light": {
+   "Intensity": 5,
+   "LightColor": {
+    "r": 1,
+    "g": 1,
+    "b": 1,
+    "a": 1
+   },
+   "AttenuationRadius": 1107.6151123046875,
+   "OuterConeAngle": 44,
+   "InnerConeAngle": 0,
+   "SourceRadius": 0
+  }
+ },
+ {
+  "label": "SpotLight25",
+  "class": "/Script/Engine.SpotLight",
+  "xf": {
+   "location": {
+    "x": 254.82684326171875,
+    "y": -181.0252685546875,
+    "z": 481.3043518066406
+   },
+   "rotation": {
+    "pitch": -29.554443359375007,
+    "yaw": -139.6730499267578,
+    "roll": 67.17327880859376
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "light": {
+   "Intensity": 1,
+   "LightColor": {
+    "r": 1,
+    "g": 1,
+    "b": 1,
+    "a": 1
+   },
+   "AttenuationRadius": 2603.216552734375,
+   "OuterConeAngle": 51.73393630981445,
+   "InnerConeAngle": 0,
+   "SourceRadius": 0
+  }
+ },
+ {
+  "label": "SpotLight26",
+  "class": "/Script/Engine.SpotLight",
+  "xf": {
+   "location": {
+    "x": 1908.67724609375,
+    "y": -181.0189208984375,
+    "z": 706.521484375
+   },
+   "rotation": {
+    "pitch": -36.28647232055664,
+    "yaw": -145.35868835449222,
+    "roll": 77.59571838378908
+   },
+   "scale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  "light": {
+   "Intensity": 5,
+   "LightColor": {
+    "r": 1,
+    "g": 1,
+    "b": 1,
+    "a": 1
+   },
+   "AttenuationRadius": 2603.216552734375,
+   "OuterConeAngle": 51.73393630981445,
+   "InnerConeAngle": 0,
+   "SourceRadius": 0
+  }
+ }
+]
